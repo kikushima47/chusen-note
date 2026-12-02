@@ -341,7 +341,7 @@ ul,ol{padding-left:1.4em}
 .empty button{margin-top:18px;background:var(--brand-soft);border:1px solid #cfdbf0;color:var(--brand-2);font-size:.8rem;font-weight:800;border-radius:9px;padding:9px 18px}
 
 /* ---------- section ---------- */
-.section{margin-top:44px;scroll-margin-top:150px}
+.section{margin-top:44px;scroll-margin-top:186px}
 .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--brand);}
 .section-head h2{display:flex;align-items:center;gap:9px;margin:0;font-size:1.16rem;font-weight:800;color:var(--brand);letter-spacing:.01em}
 .section-head h2 svg{width:19px;height:19px;color:var(--accent)}
@@ -507,7 +507,7 @@ td a.official-link{font-size:.72rem;font-weight:800;white-space:nowrap;color:var
 .article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 30px 30px}
 .article tbody th{background:#faf7f0;color:var(--muted);font-size:.72rem;font-weight:800;white-space:nowrap;width:7.5em;border-bottom:1px solid var(--line-2)}
 .card-list{scroll-margin-top:170px}
-#list{scroll-margin-top:150px}
+#list{scroll-margin-top:178px}
 .article h2{margin:38px 0 14px;padding:0 0 8px;border-bottom:2px solid var(--brand);font-size:1.24rem;font-weight:800;color:var(--brand);scroll-margin-top:140px}
 .article h2:first-child{margin-top:0}
 .article h3{margin:26px 0 8px;font-size:1.02rem;font-weight:800;color:var(--ink);scroll-margin-top:140px}
