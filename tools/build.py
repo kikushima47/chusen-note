@@ -1,0 +1,772 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+抽選ノート — 静的サイト生成スクリプト
+
+  python3 tools/build.py
+
+・data/lotteries.json を読み、トップページ（index.html）の
+  ヒーロー／抽選カード／比較表／必要なもの早見表／サイドバーを生成する
+・tools/pages/*.html の断片（<main> の中身）を共通ヘッダー・フッターで包んで
+  articles/ や固定ページとして書き出す
+・sitemap.xml もここで更新する
+
+抽選データを更新したら、このスクリプトを実行するだけでサイト全体が揃う。
+"""
+import json
+import os
+import re
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JST = timezone(timedelta(hours=9))
+NOW = datetime.now(JST)
+SITE = "抽選ノート"
+SITE_SUB = "限定品・新作ホビーの抽選＆再販カレンダー"
+BASE_URL = "https://kikushima47.github.io/chusen-note/"
+WDAYS = "月火水木金土日"
+
+# 公式で確認した最終確認日時（データの verified_at から採る）
+def load_data():
+    with open(os.path.join(ROOT, "data", "lotteries.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+DATA = load_data()
+ITEMS = DATA["lotteries"]
+VERIFIED = datetime.fromisoformat(DATA["generated_at"]).astimezone(JST)
+
+# ---------------------------------------------------------------
+# 表示用の補助データ（JSON に持たせていない「読みやすさ」の部分）
+#   price      : カード・表に出す価格表記
+#   price_min  : 並び替え用（最安値）
+#   result     : 結果発表の表記（result_at が複数・未発表のものを補う）
+#   purchase   : 購入期限の表記（購入開始日があるもの・未定のものを補う）
+#   receipt    : 受け取り方法
+#   short      : 短い商品名（ヒーロー・サイドバー用）
+#   need       : 必要なもの（短いチップ表記）
+#   note       : カードに出す「ひとこと注意」
+# ---------------------------------------------------------------
+DETAIL = {
+    "geo-20261203": dict(
+        short="ポケカ「ハドウシーカー」ほか3商品",
+        price="5,940円／10,791円", price_min=5940,
+        result="12/17(木) 当選メール", purchase="12/19(土)〜12/20(日)",
+        receipt="店頭・当選者本人",
+        need=["Pontaカード（レンタル会員）", "GEO ID連携", "本人確認書類"],
+        note="3商品のうち1点だけ応募できます。購入時にシュリンクを開封し、BOXは店舗が回収します。",
+    ),
+    "hbst-20261203": dict(
+        short="ポケカ「ニンジャスピナー」ほか再販",
+        price="5,400円／6,000円", price_min=5400,
+        result="12/10(木)・12/11(金)", purchase="12/7(月)〜12/13(日)",
+        receipt="店頭（郵送不可）",
+        need=["LivePocket会員", "マイナンバーカード"],
+        note="応募できるのは対象店舗のうち1店舗だけ。氏名は本人確認書類と一致させてください。",
+    ),
+    "pbandai-20261207": dict(
+        short="HG 1/144 ガンダムアシュタロン",
+        price="3,960円", price_min=3960,
+        result="12月上旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレミアムバンダイ会員", "プレバンPayは要チャージ"],
+        note="1人1個まで。プレバンPayで応募する場合は商品代＋送料の事前チャージが必要です。",
+    ),
+    "pco-20261207": dict(
+        short="ポケカ30周年記念商品 3種",
+        price="6,200〜27,500円", price_min=6200,
+        result="12/16(水)・12/17(木)", purchase="12/21(月)・12/22(火) 16:59",
+        receipt="自宅発送（2027年1〜9月）",
+        need=["プレイヤーズクラブ本人認証", "登録メールアドレスの一致"],
+        note="当選数の大半は本人認証済み枠。認証状況と違う枠に応募すると落選対象です。",
+    ),
+    "dmm-20261208": dict(
+        short="クリスマスホビー抽選（OP-18 ほか）",
+        price="商品ページ参照", price_min=None,
+        result="12/10(木)から4日以内にメール", purchase="当選メールに記載の期限",
+        receipt="オンライン購入",
+        need=["クレジットカード決済のみ"],
+        note="1商品につき1人1点まで。申し込み後のキャンセルはできません。",
+    ),
+    "atmos-20261210": dict(
+        short='AIR JORDAN 11 RETRO OG "Space Jam"',
+        price="35,200円", price_min=35200,
+        result="12/12(土) 9:00", purchase="発売日 12/12(土)から発送",
+        receipt="自宅発送（12/12〜12/17）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="当選メールは届きません。マイページの「抽選応募履歴」で結果を確認します。",
+    ),
+    "edion-20261220": dict(
+        short="エンタメ福袋 全7種",
+        price="13,530〜35,800円", price_min=13530,
+        result="12/25(金)（SMSのみ）", purchase="12/25(金)〜12/27(日) 23:59",
+        receipt="自宅発送（2027年1月3日以降）",
+        need=["エディオン会員", "5,000円以上の購入履歴", "SMS認証"],
+        note="当選連絡はSMSのみ。転売目的・複数応募と判断されると全応募が無効になります。",
+    ),
+}
+
+CATS = {
+    "pokemon-card": ("ポケカ", "#cf4620", "#fdeae2"),
+    "onepiece-card": ("ワンピカード", "#a02b32", "#fae9ea"),
+    "gunpla": ("ガンプラ", "#2a5aa8", "#e8eff9"),
+    "sneaker": ("スニーカー", "#1f7a5e", "#e3f2ec"),
+    "fukubukuro": ("福袋", "#9c7418", "#fbf2d9"),
+}
+
+# サイドバー・カレンダーで使う短い店舗名
+SHOP_SHORT = {
+    "ゲオ": "ゲオ",
+    "ホビーステーション": "ホビーステーション",
+    "プレミアムバンダイ（ガンダムベースオンラインショップ）": "プレミアムバンダイ",
+    "ポケモンセンターオンライン": "ポケモンセンター",
+    "DMM通販": "DMM通販",
+    "atmos": "atmos",
+    "エディオンネットショップ": "エディオン",
+}
+
+# 比較表に出す「必要なもの」の短縮表記
+NEED_TABLE = {
+    "geo-20261203": "Ponta（レンタル会員）／GEO ID",
+    "hbst-20261203": "LivePocket／マイナンバー",
+    "pbandai-20261207": "プレバン会員／要チャージ",
+    "pco-20261207": "本人認証（プレイヤーズクラブ）／メール一致",
+    "dmm-20261208": "クレジットカードのみ",
+    "atmos-20261210": "atmos会員（無料）",
+    "edion-20261220": "エディオン会員／5,000円の購入履歴",
+}
+
+# 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
+NEED_MATRIX = [
+    ("ゲオ", "Pontaカード（店舗レンタル会員）＋GEO ID連携",
+     "購入時に本人確認書類・店舗購入画面", "店頭・当選者本人",
+     "店頭でレンタル会員の追加手続きが必要", "warn"),
+    ("ホビーステーション", "LivePocket会員（氏名は身分証と一致）",
+     "マイナンバーカード（購入時）", "店頭のみ",
+     "応募は対象店舗から1店舗だけ", "warn"),
+    ("プレミアムバンダイ", "プレミアムバンダイ会員",
+     "会員情報のみ（本人確認書類の提示は不要）", "自宅発送",
+     "プレバンPayは事前チャージ", "ok"),
+    ("ポケモンセンターオンライン", "プレイヤーズクラブの本人認証＋両サイトのメール一致",
+     "マイナンバーカード（本人認証）", "自宅発送",
+     "当選の大半が認証済み枠。枠違いは落選対象", "heavy"),
+    ("DMM通販", "DMMアカウント＋クレジットカード",
+     "なし（カード決済のみ）", "オンライン購入",
+     "申込後のキャンセル不可", "ok"),
+    ("atmos", "atmos会員（無料）",
+     "なし（会員登録情報）", "自宅発送",
+     "当選メールなし。履歴で確認", "ok"),
+    ("エディオンネットショップ", "エディオン各種会員＋5,000円以上の購入履歴",
+     "SMS認証（携帯番号）", "自宅発送・事前決済",
+     "購入履歴がないと応募できない", "heavy"),
+]
+
+
+# ---------------------------------------------------------------
+# ユーティリティ
+# ---------------------------------------------------------------
+def esc(s):
+    return (str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;"))
+
+
+def dt(iso):
+    return datetime.fromisoformat(iso).astimezone(JST)
+
+
+def md(d):
+    return f"{d.month}/{d.day}({WDAYS[d.weekday()]})"
+
+
+def md_long(d):
+    return f"{d.month}月{d.day}日({WDAYS[d.weekday()]})"
+
+
+def remaining(end):
+    diff = (end - NOW).total_seconds()
+    if diff <= 0:
+        return ("受付終了", "ended")
+    hours = diff / 3600
+    if hours < 1:
+        return (f"あと{max(1, int(diff // 60))}分", "urgent")
+    if hours < 24:
+        return (f"あと{int(hours)}時間", "urgent")
+    days = max(1, round(hours / 24))
+    if days <= 3:
+        return (f"あと{days}日", "urgent")
+    if days <= 14:
+        return (f"あと{days}日", "soon")
+    return (f"あと{days}日", "normal")
+
+
+def sort_items():
+    return sorted(ITEMS, key=lambda i: dt(i["apply_end"]))
+
+
+def search_text(item):
+    d = DETAIL[item["id"]]
+    parts = [item["title"], d["short"], item["shop"], CATS[item["category"]][0],
+             d["price"], d["result"], d["purchase"], d["receipt"], d["note"],
+             " ".join(d["need"]), " ".join(item.get("requirements", []))]
+    return esc(" ".join(parts).lower())
+
+
+def price_sort(item):
+    p = DETAIL[item["id"]]["price_min"]
+    return "" if p is None else str(p)
+
+
+# ---------------------------------------------------------------
+# 共通パーツ
+# ---------------------------------------------------------------
+FAVICON = (
+    "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E"
+    "%3Crect width='48' height='48' rx='11' fill='%231c2b4a'/%3E"
+    "%3Cpath d='M13 15h22v18H13z' fill='none' stroke='%23faf7f1' stroke-width='2.6' stroke-linejoin='round'/%3E"
+    "%3Cpath d='M20 15v18' stroke='%23faf7f1' stroke-width='2.6' stroke-dasharray='3 3'/%3E"
+    "%3Ccircle cx='28.5' cy='21.5' r='3.6' fill='%23dd4f2e'/%3E"
+    "%3Cpath d='M24 29h6' stroke='%23faf7f1' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E"
+)
+
+BRAND_SVG = """<svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect width="48" height="48" rx="11" fill="#1c2b4a"/>
+        <path d="M13 15h22v18H13z" fill="none" stroke="#faf7f1" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M20 15v18" stroke="#faf7f1" stroke-width="2.6" stroke-dasharray="3 3"/>
+        <circle cx="28.5" cy="21.5" r="3.6" fill="#dd4f2e"/>
+        <path d="M24 29h6" stroke="#faf7f1" stroke-width="2.6" stroke-linecap="round"/>
+      </svg>"""
+
+FOOTER_SVG = """<svg viewBox="0 0 48 48" aria-hidden="true">
+            <rect width="48" height="48" rx="11" fill="#ffffff" opacity=".12"/>
+            <path d="M13 15h22v18H13z" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M20 15v18" stroke="#ffffff" stroke-width="2.6" stroke-dasharray="3 3"/>
+            <circle cx="28.5" cy="21.5" r="3.6" fill="#dd4f2e"/>
+            <path d="M24 29h6" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>"""
+
+NAV = [
+    ("#list", "抽選一覧", "list"),
+    ("#compare", "比較表", "compare"),
+    ("#needs", "必要なもの", "needs"),
+    ("#articles", "新着記事", "articles"),
+    ("#about", "サイトについて", "about"),
+]
+
+
+def header(prefix="", active=""):
+    links = []
+    for href, label, key in NAV:
+        cur = ' aria-current="page"' if key == active else ""
+        links.append(f'      <a href="{prefix}index.html{href}"{cur}>{label}</a>')
+    return f"""<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{prefix}index.html" aria-label="{SITE} トップページ">
+      {BRAND_SVG}
+      <span class="brand-text">
+        <span class="brand-name">抽選ノート</span>
+        <span class="brand-sub">CHUSEN NOTE</span>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="globalNav">メニュー</button>
+    <nav class="global-nav" id="globalNav" aria-label="メインナビゲーション">
+{chr(10).join(links)}
+    </nav>
+    <span class="header-meta"><span class="live-dot" aria-hidden="true"></span>最終確認 {VERIFIED.strftime('%Y.%m.%d')}</span>
+  </div>
+</header>"""
+
+
+def footer(prefix=""):
+    return f"""<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">{FOOTER_SVG} 抽選ノート</div>
+        <p>限定品・新作ホビーの抽選を「締切」だけでなく「当選したあとの期限」まで整理する早見表サイトです。価格・期間・条件は各社の公式ページで確認し、確認日を明記しています。</p>
+      </div>
+      <div>
+        <h3>コンテンツ</h3>
+        <ul>
+          <li><a href="{prefix}index.html#list">抽選一覧</a></li>
+          <li><a href="{prefix}index.html#compare">比較表</a></li>
+          <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
+          <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>サイト情報</h3>
+        <ul>
+          <li><a href="{prefix}about.html">サイトについて・編集方針</a></li>
+          <li><a href="{prefix}privacy.html">プライバシーポリシー</a></li>
+          <li><a href="{prefix}terms.html">利用規約・免責事項</a></li>
+          <li><a href="{prefix}contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 抽選ノート</span>
+      <span>掲載情報の最終確認：{VERIFIED.strftime('%Y年%-m月%-d日 %H:%M')} ／ 抽選の期間・条件は変更されることがあります</span>
+    </div>
+  </div>
+</footer>"""
+
+
+def layout(title, description, main_html, prefix="", og_type="website", active="", canonical="", extra_head="", og_image=True):
+    url = BASE_URL + canonical
+    image_meta = ""
+    if og_image:
+        image_meta = f'''
+<meta property="og:image" content="{BASE_URL}assets/img/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">'''
+    else:
+        image_meta = '<meta name="twitter:card" content="summary">'
+    return f"""<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta name="theme-color" content="#1c2b4a">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="{SITE}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{url}">
+<meta property="og:locale" content="ja_JP">{image_meta}
+<link rel="icon" href="{FAVICON}">
+<link rel="stylesheet" href="{prefix}assets/css/site.css">{extra_head}
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+{header(prefix, active)}
+<main id="main">
+{main_html}
+</main>
+{footer(prefix)}
+<script src="{prefix}assets/js/site.js" defer></script>
+</body>
+</html>
+"""
+
+
+# ---------------------------------------------------------------
+# トップページ
+# ---------------------------------------------------------------
+def ad_slot(kind, label, size):
+    return f"""<div class="ad-slot {kind}" aria-hidden="true"><strong>広告枠</strong><span>{label}（{size}）</span></div>"""
+
+
+def card_html(item):
+    d = DETAIL[item["id"]]
+    cat_label, cat_color, cat_soft = CATS[item["category"]]
+    end = dt(item["apply_end"])
+    r_text, r_level = remaining(end)
+    badge_title = f"{VERIFIED.strftime('%Y年%-m月%-d日 %H:%M')}時点の残り時間"
+
+    needs = "".join(f'<span class="chip-s">{esc(n)}</span>' for n in d["need"])
+
+    return f"""    <article class="tcard" data-id="{item['id']}" data-cat="{item['category']}" data-shop="{esc(item['shop'])}" data-price="{price_sort(item)}" data-end="{item['apply_end']}" data-search="{search_text(item)}" style="--cat:{cat_color};--cat-soft:{cat_soft}">
+      <div class="tcard-head">
+        <span class="tag tag-cat">{cat_label}</span>
+        <span class="tag tag-shop">{esc(item['shop'])}</span>
+        <span class="pill pill-verified">公式で確認</span>
+        <span class="badge badge--{r_level}" data-badge title="{badge_title}">{r_text}</span>
+      </div>
+      <h3 class="tcard-title">{esc(item['title'])}</h3>
+      <div class="deadline">
+        <span class="deadline-label">応募締切</span>
+        <span class="deadline-date">{end.month}月{end.day}日<span class="wd">({WDAYS[end.weekday()]})</span> <b>{end.strftime('%H:%M')}</b></span>
+      </div>
+      <dl class="facts">
+        <div><dt>価格</dt><dd>{esc(d['price'])}</dd></div>
+        <div><dt>受け取り</dt><dd>{esc(d['receipt'])}</dd></div>
+        <div><dt>結果発表</dt><dd>{esc(d['result'])}</dd></div>
+        <div><dt>購入期限</dt><dd>{esc(d['purchase'])}</dd></div>
+      </dl>
+      <p class="req"><span class="req-label">必要なもの</span>{needs}</p>
+      <p class="caution"><b>ひとこと：</b>{esc(d['note'])}</p>
+      <div class="tcard-foot">
+        <span class="verified"><b>確認日：</b>{VERIFIED.strftime('%Y年%-m月%-d日 %H:%M')}<br><b>出典：</b>{esc(item['shop'])} 公式ページ</span>
+        <a class="btn-official" href="{esc(item['entry_url'])}" target="_blank" rel="noopener noreferrer">公式ページを見る
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+        </a>
+      </div>
+    </article>"""
+
+
+def table_row(item):
+    d = DETAIL[item["id"]]
+    cat_label, cat_color, cat_soft = CATS[item["category"]]
+    end = dt(item["apply_end"])
+    r_text, _ = remaining(end)
+    return f"""        <tr data-cat="{item['category']}" data-shop="{esc(item['shop'])}" data-price="{price_sort(item)}" data-end="{item['apply_end']}" data-search="{search_text(item)}">
+          <td class="td-date">{md(end)} <b>{end.strftime('%H:%M')}</b><small>{r_text}</small></td>
+          <td><span class="prod">{esc(d['short'])}</span><span class="tcat" style="--cat:{cat_color};--cat-soft:{cat_soft}">{cat_label}</span> <span class="shopname">{esc(item['shop'])}</span></td>
+          <td class="td-price">{esc(d['price'])}</td>
+          <td class="td-result"><span class="mini"><i>結果</i>{esc(d['result'])}</span><span class="mini"><i>購入</i>{esc(d['purchase'])}</span></td>
+          <td>{esc(NEED_TABLE[item['id']])}</td>
+          <td><a class="official-link" href="{esc(item['entry_url'])}" target="_blank" rel="noopener noreferrer">公式↗</a></td>
+        </tr>"""
+
+
+def need_cards():
+    out = []
+    for shop, account, ident, receipt, tag, level in NEED_MATRIX:
+        out.append(f"""      <div class="need-card">
+        <div class="need-head"><h3>{esc(shop)}</h3><span class="who who-{level}">{esc(tag)}</span></div>
+        <dl>
+          <div><dt>アカウント</dt><dd>{esc(account)}</dd></div>
+          <div><dt>本人確認</dt><dd>{esc(ident)}</dd></div>
+          <div><dt>受け取り</dt><dd>{esc(receipt)}</dd></div>
+        </dl>
+      </div>""")
+    return "\n".join(out)
+
+
+def index_main():
+    items = sort_items()
+    total = len(items)
+    next_item = items[0]
+    nd = DETAIL[next_item["id"]]
+    nend = dt(next_item["apply_end"])
+    nr_text, nr_level = remaining(nend)
+    week_count = sum(1 for i in items if (dt(i["apply_end"]) - NOW).days < 7)
+
+    cards = "\n".join(card_html(i) for i in items)
+    rows = "\n".join(table_row(i) for i in items)
+
+    chips = [f'<button class="chip" type="button" data-cat="all" aria-pressed="true">すべて<span class="num">{total}</span></button>']
+    for key, (label, color, _soft) in CATS.items():
+        n = sum(1 for i in items if i["category"] == key)
+        chips.append(f'<button class="chip" type="button" data-cat="{key}" aria-pressed="false"><span class="swatch" style="background:{color}"></span>{label}<span class="num">{n}</span></button>')
+
+    shops = {}
+    for i in items:
+        shops[i["shop"]] = shops.get(i["shop"], 0) + 1
+    shop_btns = "\n".join(
+        f'            <li><button type="button" data-shop="{esc(s)}">{esc(SHOP_SHORT.get(s, s))}<span class="n">{n}</span></button></li>'
+        for s, n in shops.items())
+
+    cal = "\n".join(
+        f'            <li><span class="d">{md(dt(i["apply_end"]))}</span><span class="t">{esc(DETAIL[i["id"]]["short"])}<span class="s">{esc(SHOP_SHORT.get(i["shop"], i["shop"]))}</span></span></li>'
+        for i in items)
+
+    return f"""<div id="top"></div>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot" aria-hidden="true"></span>2026年12月 保存版・公式確認済み</p>
+      <h1>締切の先まで、<br><span class="mark">見えている</span>抽選ノート。</h1>
+      <p class="hero-lead">ポケカ・ガンプラ・スニーカー・福袋。いま応募できる抽選を、締切・結果発表・購入期限・必要な本人確認まで並べました。当選したのに買い逃す、をなくすための一覧です。</p>
+      <ul class="hero-stats">
+        <li><b>{total}</b><span class="u">件</span>を収録</li>
+        <li><b>{total}</b><span class="u">件</span>が公式確認済み</li>
+        <li><b>{week_count}</b><span class="u">件</span>が7日以内に締切</li>
+        <li>最終確認 <b>{VERIFIED.strftime('%-m/%-d %H:%M')}</b></li>
+      </ul>
+    </div>
+    <aside class="hero-ticket" aria-label="いちばん近い締切">
+      <div class="ticket">
+        <p class="ticket-eye">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          いちばん近い締切
+        </p>
+        <p class="ticket-date">{md_long(nend)} {nend.strftime('%H:%M')} まで</p>
+        <h2 class="ticket-title">{esc(nd['short'])}</h2>
+        <p class="ticket-shop">{esc(next_item['shop'])}／{esc(nd['price'])}</p>
+        <div class="ticket-cut" aria-hidden="true"></div>
+        <div class="ticket-foot">
+          <span class="ticket-count" data-hero-count data-end="{next_item['apply_end']}">
+            <b class="js-count-num">{re.sub(r'[^0-9]', '', nr_text) or '—'}</b>
+            <span class="small js-count-unit">{'時間後' if '時間' in nr_text else ('日後' if '日' in nr_text else nr_text)}</span>
+          </span>
+          <a class="ticket-link" href="#list">一覧で見る ↓</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="toolbar" aria-label="抽選の絞り込みと検索">
+  <div class="wrap">
+    <div class="search-row">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label class="sr-only" for="searchInput">キーワードで検索</label>
+        <input id="searchInput" type="search" placeholder="商品名・店舗で検索（例：ポケカ、atmos、ガンプラ）" autocomplete="off">
+        <button class="clear-btn" id="clearBtn" type="button" aria-label="検索をクリア">×</button>
+      </div>
+      <div class="select-wrap">
+        <label class="sr-only" for="sortSelect">並び替え</label>
+        <select class="sort-select" id="sortSelect">
+          <option value="soon">締切が近い順</option>
+          <option value="price">価格が安い順</option>
+          <option value="shop">販売店名順</option>
+        </select>
+        <svg viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg>
+      </div>
+    </div>
+    <div class="chips" id="catChips" role="group" aria-label="カテゴリで絞り込む">
+      <span class="chips-label">カテゴリ</span>
+      {' '.join(chips)}
+    </div>
+  </div>
+</section>
+
+<div class="wrap layout">
+  <div class="content">
+    {ad_slot('ad-leader', 'AdSense レスポンシブ', '目次上')}
+
+    <div id="list"></div>
+
+    <div class="result-bar">
+      <p class="result-count" id="resultCount" aria-live="polite"><b>{total}</b> 件を表示 <span>／ 全{total}件</span></p>
+      <p class="result-note">価格は税込・公式ページの表示にもとづきます</p>
+    </div>
+
+    <div class="card-list" id="lotteryList">
+{cards}
+    </div>
+
+    <div class="empty" id="emptyState" hidden>
+      <strong>条件に合う抽選が見つかりませんでした</strong>
+      キーワードを短くするか、カテゴリの絞り込みを解除してみてください。
+      <br><button type="button" id="resetBtn">すべての条件をリセット</button>
+    </div>
+
+    {ad_slot('ad-infeed', 'AdSense レスポンシブ', '一覧の途中')}
+
+    <section class="section" id="compare">
+      <div class="section-head">
+        <h2>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          締切・結果発表・購入期限の比較表
+        </h2>
+        <p>表示中の抽選を一覧表で確認できます（スマホは横にスクロール）</p>
+      </div>
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="compare-table">
+            <thead>
+              <tr><th>応募締切</th><th>商品／販売店</th><th>価格（税込）</th><th>結果発表／購入期限</th><th>必要なもの</th><th>公式</th></tr>
+            </thead>
+            <tbody id="compareBody">
+{rows}
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">※「結果発表」「購入期限」は各社公式ページの記載にもとづきます。当選後の注文期限は短いものが多いため、結果発表日をカレンダーに登録しておくのがおすすめです。</p>
+      </div>
+    </section>
+
+    <section class="section" id="needs">
+      <div class="section-head">
+        <h2>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.4 7.8-8 9-4.6-1.2-8-4-8-9V7l8-4z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg>
+          応募前にそろえるもの 早見表
+        </h2>
+        <p>店舗ごとに必要なアカウントと本人確認を整理しました</p>
+      </div>
+      <div class="need-grid">
+{need_cards()}
+      </div>
+      <p class="table-note" style="margin-top:12px">※本人確認の方法・必要書類は各社の案内で変わることがあります。応募前に公式ページでご確認ください。詳しくは<a href="articles/2026-12-02-lottery-summary.html#checklist">初回まとめ記事のチェックリスト</a>にまとめています。</p>
+    </section>
+
+    <section class="section" id="articles">
+      <div class="section-head">
+        <h2>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>
+          新着記事
+        </h2>
+        <p>抽選の探し方から当選後の流れまで</p>
+      </div>
+      <a class="article-card" href="articles/2026-12-02-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">02</span>
+          <span class="num">全7件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">初回まとめ</span>
+          <h3>【2026年12月2日】いま応募できる抽選まとめ｜ポケカ30周年・ガンダムアシュタロン・エアジョーダン11など7件</h3>
+          <p>締切が近い順に7件を、結果発表日・購入期限・応募条件まで整理。当日の朝に何を用意すればいいかのチェックリストと、よくある質問もまとめています。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about-box">
+        <h2>抽選ノートについて</h2>
+        <p>「抽選ノート」は、限定品・新作ホビーの抽選情報を、締切だけでなく<strong>当選したあとの期限</strong>まで確認できる形でまとめる個人運営のサイトです。2026年12月2日時点で、掲載7件すべてを各社の公式ページで確認しています。</p>
+        <ul>
+          <li><b>公式で確認した情報だけ:</b> 日付・価格・条件は各社公式ページの記載にもとづき、確認日を各カードに表示しています。</li>
+          <li><b>未発表は「未発表」:</b> 結果発表日などが公表されていないものは、推測で埋めずに「未発表」と書いています。</li>
+          <li><b>転売を目的とした案内はしません:</b> 定価で応募できる情報を整理するサイトです。各社が転売目的の応募を無効としている点も、そのままお伝えします。</li>
+        </ul>
+        <p class="callout"><b>ご注意：</b>抽選の期間・条件は予告なく変更されることがあります。応募の直前に、必ずリンク先の公式ページで最新の案内をご確認ください。当サイトは各社・各ブランドとは関係のない個人運営サイトです。</p>
+        <p style="margin-top:14px;font-size:.8rem"><a href="about.html">サイトについて・編集方針を読む →</a></p>
+      </div>
+    </section>
+  </div>
+
+  <aside class="sidebar" aria-label="サイドバー">
+    {ad_slot('ad-side', 'AdSense', '300×250')}
+
+    <div class="side-box">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+        店舗から探す
+      </h2>
+      <ul class="shop-list" id="shopList">
+{shop_btns}
+      </ul>
+    </div>
+
+    <div class="side-box">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        今月の締切
+      </h2>
+      <ul class="cal-list">
+{cal}
+      </ul>
+    </div>
+
+    <div class="side-box">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5l3 2"/></svg>
+        更新情報
+      </h2>
+      <ul class="update-list">
+        <li><time datetime="2026-12-02">12/02</time><span>受付中の抽選7件を公開（各社公式ページで確認）</span></li>
+        <li><time datetime="2026-12-02">12/02</time><span>比較表・必要なもの早見表を追加</span></li>
+        <li><time datetime="2026-12-02">12/02</time><span>初回まとめ記事を公開</span></li>
+      </ul>
+    </div>
+
+    <div class="side-box">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l9 4.5v5c0 5-3.8 8.2-9 9.5-5.2-1.3-9-4.5-9-9.5v-5L12 3z"/></svg>
+        情報の見方
+      </h2>
+      <p class="notice"><b>掲載日は{VERIFIED.strftime('%Y年%-m月%-d日')}時点。</b>価格・期間・条件は変更されることがあります。応募前に必ず公式ページをご確認ください。「結果発表」が未発表のものは、推測で日付を書いていません。</p>
+    </div>
+
+    {ad_slot('ad-side tall', 'AdSense', '300×600')}
+  </aside>
+</div>"""
+
+
+# ---------------------------------------------------------------
+# 書き出し
+# ---------------------------------------------------------------
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+    print("wrote", path, len(content), "bytes")
+
+
+def build_index():
+    title = f"{SITE}｜{SITE_SUB}"
+    desc = ("いま応募できる限定品・新作ホビーの抽選を、締切・結果発表日・購入期限・必要な本人確認まで"
+            "公式確認日つきで一覧化。ポケカ・ガンプラ・スニーカー・福袋の抽選カレンダーです。")
+    extra = f"""
+<script type="application/ld+json">
+{{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{SITE}",
+  "alternateName": "抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
+  "url": "{BASE_URL}",
+  "description": "{desc}",
+  "inLanguage": "ja"
+}}
+</script>
+<script type="application/ld+json">
+{{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "{SITE}｜{SITE_SUB}",
+  "url": "{BASE_URL}",
+  "inLanguage": "ja",
+  "isPartOf": {{ "@type": "WebSite", "url": "{BASE_URL}" }},
+  "about": "限定品・新作ホビーの抽選情報"
+}}
+</script>"""
+    write("index.html", layout(title, desc, index_main(), prefix="", active="list", canonical="", extra_head=extra))
+
+
+def build_fragment_pages():
+    pages = [
+        # (fragment, out, title, desc, prefix, og_type, active)
+        ("about.html", "about.html",
+         f"サイトについて・編集方針｜{SITE}",
+         "抽選ノートの運営方針、情報の確認方法、編集方針、免責事項についてまとめています。",
+         "", "website", "about"),
+        ("privacy.html", "privacy.html",
+         f"プライバシーポリシー｜{SITE}",
+         "抽選ノートのプライバシーポリシー。広告配信（Google AdSense）、アクセス解析、Cookie の扱いについて記載しています。",
+         "", "website", ""),
+        ("terms.html", "terms.html",
+         f"利用規約・免責事項｜{SITE}",
+         "抽選ノートの利用規約と免責事項。掲載情報の扱い、禁止事項、著作権について記載しています。",
+         "", "website", ""),
+        ("contact.html", "contact.html",
+         f"お問い合わせ｜{SITE}",
+         "抽選ノートへのお問い合わせ方法についてのご案内です。掲載情報の訂正依頼もこちらから。",
+         "", "website", ""),
+        ("404.html", "404.html",
+         f"ページが見つかりません｜{SITE}",
+         "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
+         "", "website", ""),
+        ("articles/2026-12-02-lottery-summary.html", "articles/2026-12-02-lottery-summary.html",
+         "【2026年12月2日】いま応募できる抽選まとめ｜ポケカ30周年・ガンダムアシュタロン・エアジョーダン11など7件",
+         "2026年12月2日時点で応募を受け付けている抽選7件を、締切・結果発表・購入期限・応募条件までまとめました。必要なもののチェックリストとよくある質問つき。",
+         "../", "article", ""),
+    ]
+    for frag, out, title, desc, prefix, og_type, active in pages:
+        src = os.path.join(ROOT, "tools", "pages", frag)
+        with open(src, encoding="utf-8") as f:
+            body = f.read()
+        write(out, layout(title, desc, body, prefix=prefix, og_type=og_type, active=active,
+                          canonical=out, og_image=(out != "404.html")))
+
+
+def build_sitemap():
+    urls = [
+        ("", "1.0", "2026-12-02"),
+        ("articles/2026-12-02-lottery-summary.html", "0.9", "2026-12-02"),
+        ("about.html", "0.4", "2026-12-02"),
+        ("contact.html", "0.3", "2026-12-02"),
+        ("privacy.html", "0.3", "2026-12-02"),
+        ("terms.html", "0.3", "2026-12-02"),
+    ]
+    body = "\n".join(
+        f"""  <url>
+    <loc>{BASE_URL}{p}</loc>
+    <lastmod>{d}</lastmod>
+    <changefreq>{"daily" if p == "" else "weekly"}</changefreq>
+    <priority>{pr}</priority>
+  </url>""" for p, pr, d in urls)
+    write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{body}
+</urlset>
+""")
+
+
+if __name__ == "__main__":
+    build_index()
+    build_fragment_pages()
+    build_sitemap()
+    print("done")

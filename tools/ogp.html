@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>OGP image</title>
+<style>
+  @page { size: 1200px 630px; margin: 0; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    width:1200px;height:630px;overflow:hidden;
+    font-family:"Hiragino Sans","Noto Sans JP","IPAGothic",sans-serif;
+    background:
+      radial-gradient(700px 340px at 6% -12%, #e3ecfb 0%, rgba(227,236,251,0) 64%),
+      radial-gradient(620px 320px at 98% -6%, #fde3d2 0%, rgba(253,227,210,0) 62%),
+      #faf7f1;
+    color:#161a24;position:relative;
+  }
+  .grid{position:absolute;inset:0;opacity:.55;
+    background-image:repeating-linear-gradient(135deg,rgba(28,43,74,.05) 0 1px,transparent 1px 12px);
+    mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 74%);
+    -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 74%);}
+  .inner{position:relative;padding:64px 76px;height:100%;display:flex;flex-direction:column;justify-content:space-between}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand svg{width:62px;height:62px}
+  .brand .n{font-size:34px;font-weight:800;letter-spacing:.06em;color:#1c2b4a;line-height:1.1}
+  .brand .s{font-size:12px;letter-spacing:.34em;color:#6d7686;font-weight:700;margin-top:5px}
+  h1{font-size:62px;line-height:1.26;font-weight:800;letter-spacing:-.01em;color:#1c2b4a;margin-top:6px}
+  h1 em{font-style:normal;color:#b93c1f;position:relative}
+  h1 em::after{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:18px;background:#ffd9a8;z-index:-1;border-radius:4px}
+  .sub{font-size:23px;color:#39404f;margin-top:20px;line-height:1.7}
+  .stats{display:flex;gap:34px;margin-top:38px}
+  .stat{display:flex;align-items:baseline;gap:8px;color:#6d7686;font-size:17px;font-weight:700}
+  .stat b{font-size:38px;color:#1c2b4a;font-weight:800;letter-spacing:-.01em}
+  .foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:19px;font-weight:700;color:#6d7686}
+  .pill{background:#fff;border:1px solid #e5dfd2;border-radius:999px;padding:8px 20px;font-size:18px;color:#1c2b4a;font-weight:800}
+  .dot{width:9px;height:9px;border-radius:50%;background:#dd4f2e;display:inline-block;margin-right:9px}
+  .stamp{position:absolute;right:-18px;top:150px;transform:rotate(9deg);width:360px;height:210px;
+    background:#fff;border:1px solid #e0d8c7;border-radius:22px;box-shadow:0 24px 60px rgba(28,43,74,.16)}
+  .stamp::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;border-radius:22px 0 0 22px;
+    background:linear-gradient(180deg,#dd4f2e,#f08a68 60%,#9c7418)}
+  .stamp .cut{position:absolute;left:26px;right:26px;top:112px;border-top:3px dashed #e4dccb}
+  .stamp .lbl{position:absolute;left:34px;top:26px;font-size:16px;letter-spacing:.16em;font-weight:800;color:#6d7686}
+  .stamp .big{position:absolute;left:34px;top:52px;font-size:60px;font-weight:800;color:#b93c1f;line-height:1}
+  .stamp .cap{position:absolute;left:34px;top:128px;font-size:19px;font-weight:800;color:#1c2b4a}
+  .stamp .cap2{position:absolute;left:34px;top:158px;font-size:14px;color:#6d7686;font-weight:700}
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="inner">
+    <div>
+      <div class="brand">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <rect width="48" height="48" rx="11" fill="#1c2b4a"/>
+          <path d="M13 15h22v18H13z" fill="none" stroke="#faf7f1" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M20 15v18" stroke="#faf7f1" stroke-width="2.6" stroke-dasharray="3 3"/>
+          <circle cx="28.5" cy="21.5" r="3.6" fill="#dd4f2e"/>
+          <path d="M24 29h6" stroke="#faf7f1" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="n">抽選ノート</div>
+          <div class="s">CHUSEN NOTE</div>
+        </div>
+      </div>
+      <h1>締切の先まで、<br><em>見えている</em>抽選ノート。</h1>
+      <p class="sub">限定品・新作ホビーの抽選を、締切・結果発表・購入期限まで。</p>
+      <div class="stats">
+        <div class="stat"><b>7</b><span>件を収録</span></div>
+        <div class="stat"><b>7</b><span>件が公式確認済み</span></div>
+        <div class="stat"><b>5</b><span>件が7日以内に締切</span></div>
+      </div>
+    </div>
+    <div class="foot">
+      <span class="pill"><span class="dot"></span>公式で確認した抽選だけ</span>
+      <span>ポケカ／ガンプラ／スニーカー／福袋</span>
+    </div>
+  </div>
+  <div class="stamp">
+    <div class="lbl">いちばん近い締切</div>
+    <div class="big">18<span style="font-size:24px">時間</span></div>
+    <div class="cut"></div>
+    <div class="cap">当選したあとまで、見える。</div>
+    <div class="cap2">RESULT / ORDER / PURCHASE DEADLINE</div>
+  </div>
+</body>
+</html>
