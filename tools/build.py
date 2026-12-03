@@ -378,6 +378,7 @@ def layout(title, description, main_html, prefix="", og_type="website", active="
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="VWJYhUxqUzDmyqvqa4jPDRlBFnuYkOCkYJqX2zQjTI4" />
 <title>{title}</title>
 <meta name="description" content="{description}">
 <meta name="theme-color" content="#1c2b4a">
