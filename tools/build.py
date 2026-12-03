@@ -48,6 +48,46 @@ VERIFIED = datetime.fromisoformat(DATA["generated_at"]).astimezone(JST)
 #   note       : カードに出す「ひとこと注意」
 # ---------------------------------------------------------------
 DETAIL = {
+    "atmos-20261204": dict(
+        short='adidas ANTHONY EDWARDS 3 "Dr Doom"',
+        price="23,100円", price_min=23100,
+        result="12/5(土) 10:00", purchase="発売日 12/5(土)から発送",
+        receipt="自宅発送（12/5〜12/12）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="Ant-Manカラーは11/30で受付終了。Dr Doomのみ12/4 8:59まで。価格はブランド定価です。",
+    ),
+    "tamashii-20261206": dict(
+        short="S.H.Figuarts つば九郎（2次抽選）",
+        price="6,600円", price_min=6600,
+        result="12月上旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2026年12月）",
+        need=["プレミアムバンダイ会員"],
+        note="2次受注分の抽選。1人1個までで、送料・手数料は別です。魂ストア店頭では11/28から販売中。",
+    ),
+    "tamashii-20270103": dict(
+        short="METAL BUILD ガンダムキュリオス（2次）",
+        price="38,500円", price_min=38500,
+        result="2027年1月上旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年7月）",
+        need=["プレミアムバンダイ会員"],
+        note="1次（2027年6月発送分）を購入した人は応募できません。締切は2027年1月3日と長期です。",
+    ),
+    "atmos-20261209": dict(
+        short="New Balance U189043B",
+        price="29,150円", price_min=29150,
+        result="12/10(木) 0:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/10〜12/17）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/3 10:00に受付開始。当選メールは届かず、マイページの抽選応募履歴で確認します。",
+    ),
+    "atmos-20261211": dict(
+        short="NIKE MIND 001 / 002",
+        price="14,300円／22,330円", price_min=14300,
+        result="12/12(土) 9:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/12〜12/17）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="MIND 001の一部カラー（hq4307-001/201）は12/4 8:59締切・12/5 9:00発表と2回に分かれています。",
+    ),
     "geo-20261203": dict(
         short="ポケカ「ハドウシーカー」ほか3商品",
         price="5,940円／10,791円", price_min=5940,
@@ -110,6 +150,7 @@ CATS = {
     "pokemon-card": ("ポケカ", "#cf4620", "#fdeae2"),
     "onepiece-card": ("ワンピカード", "#a02b32", "#fae9ea"),
     "gunpla": ("ガンプラ", "#2a5aa8", "#e8eff9"),
+    "figure": ("フィギュア", "#5b4a8c", "#ece9f6"),
     "sneaker": ("スニーカー", "#1f7a5e", "#e3f2ec"),
     "fukubukuro": ("福袋", "#9c7418", "#fbf2d9"),
 }
@@ -119,6 +160,7 @@ SHOP_SHORT = {
     "ゲオ": "ゲオ",
     "ホビーステーション": "ホビーステーション",
     "プレミアムバンダイ（ガンダムベースオンラインショップ）": "プレミアムバンダイ",
+    "魂ウェブ商店（プレミアムバンダイ）": "魂ウェブ商店",
     "ポケモンセンターオンライン": "ポケモンセンター",
     "DMM通販": "DMM通販",
     "atmos": "atmos",
@@ -127,6 +169,11 @@ SHOP_SHORT = {
 
 # 比較表に出す「必要なもの」の短縮表記
 NEED_TABLE = {
+    "atmos-20261204": "atmos会員（無料）",
+    "tamashii-20261206": "プレバン会員（バンダイナムコID）",
+    "tamashii-20270103": "プレバン会員（バンダイナムコID）",
+    "atmos-20261209": "atmos会員（無料）",
+    "atmos-20261211": "atmos会員（無料）",
     "geo-20261203": "Ponta（レンタル会員）／GEO ID",
     "hbst-20261203": "LivePocket／マイナンバー",
     "pbandai-20261207": "プレバン会員／要チャージ",
@@ -147,6 +194,9 @@ NEED_MATRIX = [
     ("プレミアムバンダイ", "プレミアムバンダイ会員",
      "会員情報のみ（本人確認書類の提示は不要）", "自宅発送",
      "プレバンPayは事前チャージ", "ok"),
+    ("魂ウェブ商店（プレミアムバンダイ）", "プレミアムバンダイ会員（バンダイナムコID）",
+     "会員情報のみ（本人確認書類の提示は不要）", "自宅発送",
+     "送料・手数料は別／1人1個まで", "ok"),
     ("ポケモンセンターオンライン", "プレイヤーズクラブの本人認証＋両サイトのメール一致",
      "マイナンバーカード（本人認証）", "自宅発送",
      "当選の大半が認証済み枠。枠違いは落選対象", "heavy"),
@@ -290,7 +340,8 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事</a></li>
+          <li><a href="{prefix}articles/2026-12-03-lottery-summary.html">最新のまとめ記事（12/3更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事（12/2）</a></li>
         </ul>
       </div>
       <div>
@@ -587,6 +638,19 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
+      <a class="article-card" href="articles/2026-12-03-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">03</span>
+          <span class="num">全{total}件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">最新まとめ</span>
+          <h3>【2026年12月3日】抽選まとめ更新｜魂ウェブ・atmosの新着5件を追加、本日締切2件と当選後の期限</h3>
+          <p>新しく受付が始まった5件（S.H.Figuarts つば九郎・METAL BUILD ガンダムキュリオス・atmos 3件）を追加しました。本日締切の2件、終了した抽選でまだ間に合う当選者の注文期限、今週発売の一番くじも整理しています。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
       <a class="article-card" href="articles/2026-12-02-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
@@ -605,7 +669,7 @@ def index_main():
     <section class="section" id="about">
       <div class="about-box">
         <h2>抽選ノートについて</h2>
-        <p>「抽選ノート」は、限定品・新作ホビーの抽選情報を、締切だけでなく<strong>当選したあとの期限</strong>まで確認できる形でまとめる個人運営のサイトです。2026年12月2日時点で、掲載7件すべてを各社の公式ページで確認しています。</p>
+        <p>「抽選ノート」は、限定品・新作ホビーの抽選情報を、締切だけでなく<strong>当選したあとの期限</strong>まで確認できる形でまとめる個人運営のサイトです。{VERIFIED.strftime('%Y年%-m月%-d日')}時点で、掲載{total}件すべてを各社の公式ページで確認しています。</p>
         <ul>
           <li><b>公式で確認した情報だけ:</b> 日付・価格・条件は各社公式ページの記載にもとづき、確認日を各カードに表示しています。</li>
           <li><b>未発表は「未発表」:</b> 結果発表日などが公表されていないものは、推測で埋めずに「未発表」と書いています。</li>
@@ -646,6 +710,8 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
+        <li><time datetime="2026-12-03">12/03</time><span>新着5件を追加（魂ウェブ2件・atmos 3件）。掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-03">12/03</time><span>12/3のまとめ記事を公開（本日締切2件・当選後の期限）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>受付中の抽選7件を公開（各社公式ページで確認）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>比較表・必要なもの早見表を追加</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>初回まとめ記事を公開</span></li>
@@ -729,6 +795,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-03-lottery-summary.html", "articles/2026-12-03-lottery-summary.html",
+         "【2026年12月3日】抽選まとめ更新｜新着5件（魂ウェブ・atmos）と本日締切2件・当選後の期限",
+         "2026年12月3日時点で応募を受け付けている抽選12件のうち、新たに追加した5件と本日締切の2件、終了した抽選の当選者がまだ間に合う注文期限、今週発売の一番くじをまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-02-lottery-summary.html", "articles/2026-12-02-lottery-summary.html",
          "【2026年12月2日】いま応募できる抽選まとめ｜ポケカ30周年・ガンダムアシュタロン・エアジョーダン11など7件",
          "2026年12月2日時点で応募を受け付けている抽選7件を、締切・結果発表・購入期限・応募条件までまとめました。必要なもののチェックリストとよくある質問つき。",
@@ -744,12 +814,13 @@ def build_fragment_pages():
 
 def build_sitemap():
     urls = [
-        ("", "1.0", "2026-12-02"),
-        ("articles/2026-12-02-lottery-summary.html", "0.9", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-02"),
-        ("contact.html", "0.3", "2026-12-02"),
-        ("privacy.html", "0.3", "2026-12-02"),
-        ("terms.html", "0.3", "2026-12-02"),
+        ("", "1.0", "2026-12-03"),
+        ("articles/2026-12-03-lottery-summary.html", "0.9", "2026-12-03"),
+        ("articles/2026-12-02-lottery-summary.html", "0.8", "2026-12-02"),
+        ("about.html", "0.4", "2026-12-03"),
+        ("contact.html", "0.3", "2026-12-03"),
+        ("privacy.html", "0.3", "2026-12-03"),
+        ("terms.html", "0.3", "2026-12-03"),
     ]
     body = "\n".join(
         f"""  <url>

@@ -1,8 +1,46 @@
 {
   "site": "抽選ノート",
-  "generated_at": "2026-12-02T21:40:00+09:00",
+  "generated_at": "2026-12-03T17:10:00+09:00",
   "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
   "lotteries": [
+    {
+      "id": "atmos-20261204",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/lp/adidas-anthonyedwords3-drdoom",
+      "category": "sneaker",
+      "title": "adidas ANTHONY EDWARDS 3 \"Dr Doom\"（Avengers: Doomsday）",
+      "price_jpy": [23100],
+      "apply_start": "2026-11-27T17:00+09:00",
+      "apply_end": "2026-12-04T08:59+09:00",
+      "result_at": "2026-12-05T10:00+09:00",
+      "purchase_end": null,
+      "release_date": "2026-12-05",
+      "ship_note": "2026/12/5〜12/12 発送",
+      "receipt": "自宅発送",
+      "requirements": ["atmos会員（無料）", "日本国内在住"],
+      "cautions": ["Ant-Manカラーは11/30 8:59で受付終了", "価格はブランド定価（税込23,100円）", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "verified_at": "2026-12-03T17:05:00+09:00"
+    },
+    {
+      "id": "tamashii-20261206",
+      "shop": "魂ウェブ商店（プレミアムバンダイ）",
+      "shop_url": "https://tamashiiweb.com/item/16304/",
+      "entry_url": "https://tamashiiweb.com/item/16304/",
+      "category": "figure",
+      "title": "S.H.Figuarts つば九郎【2次：2026年12月発送分】（抽選販売）",
+      "price_jpy": [6600],
+      "apply_start": "2026-11-27T16:00+09:00",
+      "apply_end": "2026-12-06T23:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月上旬",
+      "purchase_end": null,
+      "ship_note": "2026年12月発送予定",
+      "receipt": "自宅発送",
+      "requirements": ["プレミアムバンダイ会員（バンダイナムコID）"],
+      "cautions": ["1人1個まで", "送料・手数料は別", "2次受注分の抽選。魂ストア店頭では11/28から販売（抽選とは別ルート）"],
+      "verified_at": "2026-12-03T17:05:00+09:00"
+    },
     {
       "id": "geo-20261203",
       "shop": "ゲオ",
@@ -18,7 +56,7 @@
       "receipt": "店頭のみ・当選者本人",
       "requirements": ["店舗レンタル会員機能つきPontaカード", "GEO ID連携", "本人確認書類", "スマホの店舗購入画面"],
       "cautions": ["3商品のうち1人1点1回まで", "購入時にシュリンク開封・外箱回収", "代理購入不可"],
-      "verified_at": "2026-12-02T21:40:00+09:00"
+      "verified_at": "2026-12-03T17:05:00+09:00"
     },
     {
       "id": "hbst-20261203",
@@ -35,7 +73,26 @@
       "receipt": "店頭のみ・郵送不可",
       "requirements": ["LivePocket会員登録", "マイナンバーカード"],
       "cautions": ["対象店舗のうち1店舗のみ応募可", "当選者は各2BOXまで", "公式の購入期間記載が発表日より前＝当選メール優先"],
-      "verified_at": "2026-12-02T21:40:00+09:00"
+      "verified_at": "2026-12-03T17:05:00+09:00"
+    },
+    {
+      "id": "tamashii-20270103",
+      "shop": "魂ウェブ商店（プレミアムバンダイ）",
+      "shop_url": "https://tamashiiweb.com/item/16273/",
+      "entry_url": "https://tamashiiweb.com/item/16273/",
+      "category": "figure",
+      "title": "METAL BUILD ガンダムキュリオス【2次：2027年7月発送分】（抽選販売）",
+      "price_jpy": [38500],
+      "apply_start": "2026-11-14T17:00+09:00",
+      "apply_end": "2027-01-03T23:00+09:00",
+      "result_at": null,
+      "result_note": "2027年1月上旬",
+      "purchase_end": null,
+      "ship_note": "2027年7月発送予定",
+      "receipt": "自宅発送",
+      "requirements": ["プレミアムバンダイ会員（バンダイナムコID）"],
+      "cautions": ["1人1個まで", "1次（2027年6月発送分）の購入者は応募不可", "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"],
+      "verified_at": "2026-12-03T17:05:00+09:00"
     },
     {
       "id": "pbandai-20261207",
@@ -54,7 +111,7 @@
       "receipt": "自宅発送",
       "requirements": ["プレミアムバンダイ会員"],
       "cautions": ["1人1個まで", "プレバンPayは応募時払いのため事前チャージ必須"],
-      "verified_at": "2026-12-02T21:40:00+09:00"
+      "verified_at": "2026-12-03T17:05:00+09:00"
     },
     {
       "id": "pco-20261207",
@@ -92,6 +149,24 @@
       "verified_at": "2026-12-02T21:40:00+09:00"
     },
     {
+      "id": "atmos-20261209",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/shop/draw/0h4ajtfw",
+      "category": "sneaker",
+      "title": "New Balance U189043B（トリプルブラック）",
+      "price_jpy": [29150],
+      "apply_start": "2026-12-03T10:00+09:00",
+      "apply_end": "2026-12-09T08:59+09:00",
+      "result_at": "2026-12-10T00:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/10〜12/17 発送",
+      "receipt": "自宅発送",
+      "requirements": ["atmos会員（無料）", "日本国内在住"],
+      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "デビットは即時引落・落選分は後日返金"],
+      "verified_at": "2026-12-03T17:05:00+09:00"
+    },
+    {
       "id": "atmos-20261210",
       "shop": "atmos",
       "shop_url": "https://www.atmos-tokyo.com/raffles",
@@ -108,7 +183,25 @@
       "receipt": "自宅発送",
       "requirements": ["atmos会員（無料）", "日本国内在住"],
       "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "デビットは即時引落・落選分は後日返金", "期間限定ポイントは失効リスク"],
-      "verified_at": "2026-12-02T21:40:00+09:00"
+      "verified_at": "2026-12-03T17:05:00+09:00"
+    },
+    {
+      "id": "atmos-20261211",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/lp/nike-mind-001-002",
+      "category": "sneaker",
+      "title": "NIKE MIND 001 / 002",
+      "price_jpy": [14300, 22330],
+      "apply_start": "2026-11-28T09:00+09:00",
+      "apply_end": "2026-12-11T08:59+09:00",
+      "result_at": "2026-12-12T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/12〜12/17 発送",
+      "receipt": "自宅発送",
+      "requirements": ["atmos会員（無料）", "日本国内在住"],
+      "cautions": ["MIND 001の一部カラー（hq4307-001/201）は12/4 8:59締切・12/5 9:00発表", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "verified_at": "2026-12-03T17:05:00+09:00"
     },
     {
       "id": "edion-20261220",
