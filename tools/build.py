@@ -514,7 +514,7 @@ def index_main():
     <div class="hero-copy">
       <p class="kicker"><span class="dot" aria-hidden="true"></span>2026年12月 保存版・公式確認済み</p>
       <h1>締切の先まで、<br><span class="mark">見えている</span>抽選ノート。</h1>
-      <p class="hero-lead">ポケカ・ガンプラ・スニーカー・福袋。いま応募できる抽選を、締切・結果発表・購入期限・必要な本人確認まで並べました。当選したのに買い逃す、をなくすための一覧です。</p>
+      <p class="hero-lead">ポケカ・ガンプラ・フィギュア・スニーカー・福袋。いま応募できる抽選を、締切・結果発表・購入期限・必要な本人確認まで並べました。当選したのに買い逃す、をなくすための一覧です。</p>
       <ul class="hero-stats">
         <li><b>{total}</b><span class="u">件</span>を収録</li>
         <li><b>{total}</b><span class="u">件</span>が公式確認済み</li>
