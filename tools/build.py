@@ -199,7 +199,7 @@ CATS = {
 SHOP_SHORT = {
     "ゲオ": "ゲオ",
     "ホビーステーション": "ホビーステーション",
-    "プレミアムバンダイ（ガンダムベースオンラインショップ）": "プレミアムバンダイ",
+    "プレミアムバンダイ（ガンダムベースオンラインショップ）": "プレバン（ガンダムベース）",
     "プレミアムバンダイ": "プレミアムバンダイ",
     "魂ウェブ商店（プレミアムバンダイ）": "魂ウェブ商店",
     "ポケモンセンターオンライン": "ポケモンセンター",
@@ -386,7 +386,7 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-03-lottery-summary.html">最新のまとめ記事（12/3更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-04-lottery-summary.html">最新のまとめ記事（12/4更新）</a></li>
           <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事（12/2）</a></li>
         </ul>
       </div>
