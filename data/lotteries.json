@@ -1,6 +1,6 @@
 {
   "site": "抽選ノート",
-  "generated_at": "2026-12-04T17:20:00+09:00",
+  "generated_at": "2026-12-05T17:00:00+09:00",
   "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
   "lotteries": [
     {
@@ -313,6 +313,78 @@
       "requirements": ["プレミアムバンダイ会員（バンダイナムコID）"],
       "cautions": ["1人1個まで", "1次（2027年6月発送分）の購入者は応募不可", "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"],
       "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "atmos-super7-20261210",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/lp/super7-peanuts-snoopy-puffycoat",
+      "category": "figure",
+      "title": "SUPER7 Peanuts SuperSize Vinyl (Snoopy, Puffy Coat)（atmos限定）",
+      "price_jpy": [49500],
+      "apply_start": "2026-12-05T10:00+09:00",
+      "apply_end": "2026-12-10T08:59+09:00",
+      "result_at": "2026-12-11T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/11〜12/18 発送",
+      "receipt": "自宅発送",
+      "requirements": ["atmos会員（無料）", "日本国内在住"],
+      "cautions": ["全高約30.5cm（12インチ）・6か所可動のSuperSizeビニールフィギュア", "当選メールなし＝マイページの抽選応募履歴で確認", "12/5 10:00に受付開始"],
+      "verified_at": "2026-12-05T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-kayano-20261211",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/raffles/j0eebn6e",
+      "category": "sneaker",
+      "title": "asics GEL-KAYANO 12.1 INVINCIBLE MADNESS",
+      "price_jpy": [33000],
+      "apply_start": "2026-12-05T10:00+09:00",
+      "apply_end": "2026-12-11T08:59+09:00",
+      "result_at": "2026-12-12T00:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/12〜12/19 発送",
+      "receipt": "自宅発送",
+      "requirements": ["atmos会員（無料）", "日本国内在住"],
+      "cautions": ["INVINCIBLE・MADNESS・ASICSの3者コラボ第2弾（オールブラック）", "品番1203b357-002", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "verified_at": "2026-12-05T17:00:00+09:00"
+    },
+    {
+      "id": "iy-20261206",
+      "shop": "イトーヨーカドー",
+      "shop_url": "https://livepocket.jp/e/k-9vsb8dgc",
+      "entry_url": "https://livepocket.jp/e/k-9vsb8dgc",
+      "category": "pokemon-card",
+      "title": "ポケカ「ハドウシーカー」／「30th CELEBRATION」再販 店頭抽選（LivePocket）",
+      "price_jpy": [6000, 7200],
+      "apply_start": "2026-11-23T17:16+09:00",
+      "apply_end": "2026-12-06T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月下旬（LivePocketの当選メール）",
+      "purchase_end": "2026-12-27T19:00+09:00",
+      "receipt": "店頭受け取り（12/25〜12/27 各日11:00〜19:00）",
+      "requirements": ["LivePocket会員", "対象店舗へ来店（店頭のQRコードから応募）", "購入時に本人確認書類（マイナンバーカード・運転免許証など）"],
+      "cautions": ["一部店舗のみ実施。対象店舗は店頭で確認", "1人1回。代理応募・代理受け取りは不可", "LivePocketの受付表示は11/23 17:16から。店頭の案内では12/4(金)から"],
+      "verified_at": "2026-12-05T17:00:00+09:00"
+    },
+    {
+      "id": "edion-pokeca-20261206",
+      "shop": "エディオン",
+      "shop_url": "https://www.edion.com/",
+      "entry_url": "https://edion-cp.com/poke122501",
+      "category": "pokemon-card",
+      "title": "ポケカ再販7商品の抽選（ハドウシーカー／30th CELEBRATION BOX・カードセット／ストームエメラルダ／ニンジャスピナー／ムニキスゼロ／スターターセットex）",
+      "price_jpy": null,
+      "apply_start": "2026-12-04T10:00+09:00",
+      "apply_end": "2026-12-06T23:59+09:00",
+      "result_at": null,
+      "result_note": "12/24(木)中に当選者のみSMS（ネットショップ分の案内日は要確認）",
+      "purchase_end": "2026-12-28T23:59+09:00",
+      "receipt": "店頭受け取り（12/25〜12/28の営業時間内）／ネットショップは12/18〜12/20に事前決済",
+      "requirements": ["エディオンの各種会員（クレジット機能付きエディオンカード・あんしん保証・ID・アプリ）", "SMSを受信できる携帯電話", "購入時に会員カードと当選SMS（本人確認書類を求められる場合あり）"],
+      "cautions": ["トレカ・キャピタルの抽選と重複応募すると全応募が無効", "1人1回・携帯電話1台につき1回", "BOXはシュリンクを外して渡し", "応募多数の場合は予告なく締切"],
+      "verified_at": "2026-12-05T17:00:00+09:00"
     }
   ]
 }

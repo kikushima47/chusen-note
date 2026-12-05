@@ -184,6 +184,38 @@ DETAIL = {
         need=["エディオン会員", "5,000円以上の購入履歴", "SMS認証"],
         note="当選連絡はSMSのみ。転売目的・複数応募と判断されると全応募が無効になります。",
     ),
+    "atmos-super7-20261210": dict(
+        short="SUPER7 Peanuts スヌーピー（Puffy Coat）",
+        price="49,500円", price_min=49500,
+        result="12/11(金) 9:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/11〜12/18）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/5 10:00に受付開始。全高約30.5cmのSuperSizeビニールフィギュアで、atmos限定です。",
+    ),
+    "atmos-kayano-20261211": dict(
+        short="asics GEL-KAYANO 12.1 INVINCIBLE MADNESS",
+        price="33,000円", price_min=33000,
+        result="12/12(土) 0:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/12〜12/19）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/5 10:00に受付開始。INVINCIBLE・MADNESSとの3者コラボ第2弾で、当選発表は深夜0:00です。",
+    ),
+    "iy-20261206": dict(
+        short="イトーヨーカドー 店頭抽選（ハドウシーカー／30th）",
+        price="6,000円／7,200円", price_min=6000,
+        result="12月下旬（当選メール）", purchase="受け取り 12/25(金)〜12/27(日)",
+        receipt="店頭（各日11:00〜19:00）",
+        need=["LivePocket会員", "店頭のQRから応募", "本人確認書類"],
+        note="一部店舗のみ実施。当選画面と写真付き身分証明書がないと受け取れません。",
+    ),
+    "edion-pokeca-20261206": dict(
+        short="エディオン ポケカ再販7商品の抽選",
+        price="商品ページ参照", price_min=None,
+        result="12/24(木)中にSMS", purchase="店舗 12/25〜12/28／ネットは12/18〜12/20に事前決済",
+        receipt="店頭受け取り／ネットは事前決済",
+        need=["エディオン会員", "SMS受信", "本人確認書類"],
+        note="トレカ・キャピタルの抽選と重複すると全応募が無効。BOXはシュリンクを外して渡されます。",
+    ),
 }
 
 CATS = {
@@ -206,6 +238,8 @@ SHOP_SHORT = {
     "DMM通販": "DMM通販",
     "atmos": "atmos",
     "エディオンネットショップ": "エディオン",
+    "エディオン": "エディオン",
+    "イトーヨーカドー": "イトーヨーカドー",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -227,6 +261,10 @@ NEED_TABLE = {
     "dmm-20261208": "クレジットカードのみ",
     "atmos-20261210": "atmos会員（無料）",
     "edion-20261220": "エディオン会員／5,000円の購入履歴",
+    "atmos-super7-20261210": "atmos会員（無料）",
+    "atmos-kayano-20261211": "atmos会員（無料）",
+    "iy-20261206": "LivePocket会員／店頭QR・本人確認",
+    "edion-pokeca-20261206": "エディオン会員／SMS受信",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -255,6 +293,12 @@ NEED_MATRIX = [
     ("エディオンネットショップ", "エディオン各種会員＋5,000円以上の購入履歴",
      "SMS認証（携帯番号）", "自宅発送・事前決済",
      "購入履歴がないと応募できない", "heavy"),
+    ("イトーヨーカドー", "LivePocket会員＋店頭のQRコードから応募",
+     "写真付き身代証明書（受け取り時）", "店頭（12/25〜12/27）",
+     "一部店舗のみ実施。代理は不可", "warn"),
+    ("エディオン", "エディオン各種会員＋SMSが受け取れる携帯電話",
+     "会員カード・当選SMS（本人確認書類を求められる場合あり）", "店頭／ネットは事前決済",
+     "トレカ・キャピタルとの重複応募は全無効", "heavy"),
 ]
 
 
@@ -386,7 +430,8 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-04-lottery-summary.html">最新のまとめ記事（12/4更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-05-lottery-summary.html">最新のまとめ記事（12/5更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-04-lottery-summary.html">12月4日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事（12/2）</a></li>
         </ul>
       </div>
@@ -685,14 +730,27 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
-      <a class="article-card" href="articles/2026-12-04-lottery-summary.html">
+      <a class="article-card" href="articles/2026-12-05-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">04</span>
+          <span class="day">05</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
+          <h3>【2026年12月5日】抽選まとめ更新｜atmosの新着2件とポケカ再販の店頭抽選、ヨドバシの注文期限は今夜</h3>
+          <p>atmosでスヌーピーのSuperSizeフィギュアとasics GEL-KAYANO 12.1が受付中に。イトーヨーカドーとエディオンのポケカ再販抽選を追加し、掲載は{total}件に。ヨドバシの注文期限は今夜23:59です。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+      <a class="article-card" href="articles/2026-12-04-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">04</span>
+          <span class="num">全17件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">まとめ</span>
           <h3>【2026年12月4日】抽選まとめ更新｜atmosの新着7足とプレバン ワンピカード再抽選、ヨドバシの注文期限は明日</h3>
           <p>atmosで一気に7足（サロモン・MERRELL・CONVERSE 2足・NB 990・KEEN・asics別注）が受付中に。プレミアムバンダイのワンピカード「世界最強の戦士」再抽選、明日締切のヨドバシ注文期限も整理しました。</p>
           <span class="more">記事を読む →</span>
@@ -702,7 +760,7 @@ def index_main():
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
           <span class="day">03</span>
-          <span class="num">全{total}件</span>
+          <span class="num">全12件</span>
         </div>
         <div class="article-body">
           <span class="flag">まとめ</span>
@@ -770,8 +828,9 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-04">12/04</time><span>新着8件を追加（atmos 7足・プレバン ワンピカード）。掲載は{total}件に</span></li>
-        <li><time datetime="2026-12-04">12/04</time><span>12/4のまとめ記事を公開（終了分の整理・明日の注文期限）</span></li>
+        <li><time datetime="2026-12-05">12/05</time><span>新着4件を追加（atmos 2件・イトーヨーカドー・エディオン）。掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-05">12/05</time><span>12/5のまとめ記事を公開（今夜のヨドバシ注文期限・12/12のスニーカー）</span></li>
+        <li><time datetime="2026-12-04">12/04</time><span>新着8件を追加（atmos 7足・プレバン ワンピカード）</span></li>
         <li><time datetime="2026-12-03">12/03</time><span>新着5件を追加（魂ウェブ2件・atmos 3件）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>受付中の抽選7件を公開（各社公式ページで確認）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>比較表・必要なもの早見表を追加</span></li>
@@ -856,6 +915,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-05-lottery-summary.html", "articles/2026-12-05-lottery-summary.html",
+         "【2026年12月5日】抽選まとめ更新｜atmosの新着2件とポケカ再販の店頭抽選・今夜の注文期限",
+         "2026年12月5日時点で応募を受け付けている抽選21件のうち、新たに追加した4件（atmos 2件・イトーヨーカドー・エディオン）と、今夜23:59のヨドバシ注文期限、12月12日のスニーカー、今日発売の一番くじをまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-04-lottery-summary.html", "articles/2026-12-04-lottery-summary.html",
          "【2026年12月4日】抽選まとめ更新｜atmosの新着7足とプレバン ワンピカード再抽選・明日の注文期限",
          "2026年12月4日時点で応募を受け付けている抽選17件のうち、新たに追加した8件（atmos 7足・プレミアムバンダイのワンピカード再抽選）と、終了した抽選でまだ間に合う注文期限、今週発売の一番くじをまとめました。",
@@ -879,14 +942,15 @@ def build_fragment_pages():
 
 def build_sitemap():
     urls = [
-        ("", "1.0", "2026-12-04"),
-        ("articles/2026-12-04-lottery-summary.html", "0.9", "2026-12-04"),
-        ("articles/2026-12-03-lottery-summary.html", "0.8", "2026-12-03"),
-        ("articles/2026-12-02-lottery-summary.html", "0.7", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-04"),
-        ("contact.html", "0.3", "2026-12-04"),
-        ("privacy.html", "0.3", "2026-12-04"),
-        ("terms.html", "0.3", "2026-12-04"),
+        ("", "1.0", "2026-12-05"),
+        ("articles/2026-12-05-lottery-summary.html", "0.9", "2026-12-05"),
+        ("articles/2026-12-04-lottery-summary.html", "0.8", "2026-12-04"),
+        ("articles/2026-12-03-lottery-summary.html", "0.7", "2026-12-03"),
+        ("articles/2026-12-02-lottery-summary.html", "0.6", "2026-12-02"),
+        ("about.html", "0.4", "2026-12-05"),
+        ("contact.html", "0.3", "2026-12-05"),
+        ("privacy.html", "0.3", "2026-12-05"),
+        ("terms.html", "0.3", "2026-12-05"),
     ]
     body = "\n".join(
         f"""  <url>
