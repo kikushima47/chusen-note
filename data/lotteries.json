@@ -1,81 +1,41 @@
 {
   "site": "抽選ノート",
-  "generated_at": "2026-12-05T17:00:00+09:00",
+  "generated_at": "2026-12-07T17:00:00+09:00",
   "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
   "lotteries": [
     {
-      "id": "tamashii-20261206",
-      "shop": "魂ウェブ商店（プレミアムバンダイ）",
-      "shop_url": "https://tamashiiweb.com/item/16304/",
-      "entry_url": "https://tamashiiweb.com/item/16304/",
-      "category": "figure",
-      "title": "S.H.Figuarts つば九郎【2次：2026年12月発送分】（抽選販売）",
-      "price_jpy": [6600],
-      "apply_start": "2026-11-27T16:00+09:00",
-      "apply_end": "2026-12-06T23:00+09:00",
-      "result_at": null,
-      "result_note": "2026年12月上旬",
-      "purchase_end": null,
-      "ship_note": "2026年12月発送予定",
-      "receipt": "自宅発送",
-      "requirements": ["プレミアムバンダイ会員（バンダイナムコID）"],
-      "cautions": ["1人1個まで", "送料・手数料は別", "2次受注分の抽選。魂ストア店頭では11/28から販売（抽選とは別ルート）"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "pbandai-op17-20261216",
-      "shop": "プレミアムバンダイ",
-      "shop_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
-      "entry_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
-      "category": "onepiece-card",
-      "title": "ONE PIECEカードゲーム ブースターパック「世界最強の戦士」BOX（4次落選者向けの再抽選）",
-      "price_jpy": [5760],
-      "apply_start": "2026-12-03T12:00+09:00",
-      "apply_end": "2026-12-16T23:00+09:00",
-      "result_at": null,
-      "result_note": "2026年12月中旬（当選者のみ自動配信）",
-      "purchase_end": null,
-      "ship_note": "2027年1月発送予定",
-      "receipt": "自宅発送",
-      "requirements": ["プレミアムバンダイ会員（バンダイナムコID）", "4次（2026年12月発送分）の落選者で、本商品を未購入の方"],
-      "cautions": ["4次で当選した人・購入済みの人は応募できない", "1人1個（1BOX＝24パック）まで", "クーポン・プレミアムポイントは利用不可"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "pbandai-20261207",
-      "shop": "プレミアムバンダイ（ガンダムベースオンラインショップ）",
-      "shop_url": "https://gundam-official.com/gundam-x/product/pbd-2825378/",
-      "entry_url": "https://p-bandai.jp/gundambase/",
-      "category": "gunpla",
-      "title": "HG 1/144 ガンダムアシュタロン（抽選販売）",
-      "price_jpy": [3960],
-      "apply_start": "2026-11-30T12:00+09:00",
-      "apply_end": "2026-12-07T15:00+09:00",
-      "result_at": null,
-      "result_note": "2026年12月上旬",
-      "purchase_end": null,
-      "ship_note": "2027年1月発送予定",
-      "receipt": "自宅発送",
-      "requirements": ["プレミアムバンダイ会員"],
-      "cautions": ["1人1個まで", "プレバンPayは応募時払いのため事前チャージ必須"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "pco-20261207",
-      "shop": "ポケモンセンターオンライン",
-      "shop_url": "https://www.pokemoncenter-online.com/lottery/landing-page.html",
-      "entry_url": "https://www.pokemoncenter-online.com/lottery/landing-page.html",
+      "id": "amiami-20261208",
+      "shop": "あみあみ（amiami.jp 通販本店）",
+      "shop_url": "https://www.amiami.jp/",
+      "entry_url": "https://form.amiami.jp/draw20261204",
       "category": "pokemon-card",
-      "title": "ポケカ30周年記念商品（30th CELEBRATION BOX／プレミアムデッキセット エーフィ・ブラッキー／FUTURISTIC BOX）",
-      "price_jpy": [7200, 6200, 27500],
-      "apply_start": "2026-12-01T14:00+09:00",
-      "apply_end": "2026-12-07T16:59+09:00",
-      "result_at": ["2026-12-16T15:00+09:00", "2026-12-16T17:00+09:00", "2026-12-17T15:00+09:00"],
-      "purchase_end": ["2026-12-21T16:59+09:00", "2026-12-21T16:59+09:00", "2026-12-22T16:59+09:00"],
-      "receipt": "自宅発送（2027/4、2027/1、2027/9）",
-      "requirements": ["プレイヤーズクラブ本人認証（認証済み枠）", "両サイトの登録メールアドレス一致"],
-      "cautions": ["当選数の大半は本人認証済み枠", "認証状況と違う枠に応募すると落選対象", "注文後キャンセルは再注文不可"],
-      "verified_at": "2026-12-02T21:40:00+09:00"
+      "title": "ポケカ MEGA 再販6種のWEB抽選（30th CELEBRATION BOX／カードセット／メガブレイブ／メガシンフォニア／ニンジャスピナー／ストームエメラルダ）",
+      "price_jpy": [
+        7200,
+        10800,
+        5400,
+        5400,
+        5400,
+        6000
+      ],
+      "apply_start": "2026-12-04T00:00+09:00",
+      "apply_end": "2026-12-08T13:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月10日（当選者にのみメール）",
+      "purchase_end": null,
+      "ship_note": "当選メールに記載の期限内に購入手続き（別途送料）",
+      "receipt": "自宅発送",
+      "requirements": [
+        "amiami.jp（あみあみ通販本店）の利用可能なアカウント",
+        "amiami.jpのメールマガジンを購読設定"
+      ],
+      "cautions": [
+        "1商品1個まで（同一住所で本店・支店合わせて）",
+        "2025/12/4〜2026/12/3に受け取った商品の合計が5,000円以上だと優先",
+        "メールマガジンを配信停止にすると抽選・当選案内の対象外",
+        "受付は12月4日から。開始時刻は公式フォームに記載なし"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
     },
     {
       "id": "dmm-20261208",
@@ -91,8 +51,13 @@
       "result_note": "2026年12月10日から4日以内に当選者へメール",
       "purchase_end": null,
       "receipt": "オンライン購入",
-      "requirements": ["クレジットカード決済のみ"],
-      "cautions": ["1商品1人1点まで", "申込後のキャンセル不可"],
+      "requirements": [
+        "クレジットカード決済のみ"
+      ],
+      "cautions": [
+        "1商品1人1点まで",
+        "申込後のキャンセル不可"
+      ],
       "verified_at": "2026-12-02T21:40:00+09:00"
     },
     {
@@ -102,15 +67,24 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/15ogx7yh",
       "category": "sneaker",
       "title": "SALOMON XA PRO 3D × SOULGOODS",
-      "price_jpy": [23100],
+      "price_jpy": [
+        23100
+      ],
       "apply_start": "2026-12-04T00:00+09:00",
       "apply_end": "2026-12-09T08:59+09:00",
       "result_at": "2026-12-11T10:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/16 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["北京発ブランドSOULGOODSとのコラボ", "当選メールなし＝マイページの抽選応募履歴で確認", "デビットは即時引落・落選分は後日返金"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "北京発ブランドSOULGOODSとのコラボ",
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "デビットは即時引落・落選分は後日返金"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -120,16 +94,105 @@
       "entry_url": "https://www.atmos-tokyo.com/shop/draw/0h4ajtfw",
       "category": "sneaker",
       "title": "New Balance U189043B（トリプルブラック）",
-      "price_jpy": [29150],
+      "price_jpy": [
+        29150
+      ],
       "apply_start": "2026-12-03T10:00+09:00",
       "apply_end": "2026-12-09T08:59+09:00",
       "result_at": "2026-12-10T00:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/10〜12/17 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "デビットは即時引落・落選分は後日返金"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "デビットは即時引落・落選分は後日返金"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "atmos-puma-20261209",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/raffles/mpn17gbs",
+      "category": "sneaker",
+      "title": "PUMA A$AP ROCKY × PUMA Straycat V6",
+      "price_jpy": [
+        33000
+      ],
+      "apply_start": "2026-12-07T00:00+09:00",
+      "apply_end": "2026-12-09T08:59+09:00",
+      "result_at": "2026-12-10T00:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/10〜12/17 発送",
+      "receipt": "自宅発送",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "応募後の辞退・サイズ変更・支払い方法の変更は不可",
+        "デビットは即時引落・落選分は後日返金"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "aeon-20261209",
+      "shop": "イオンスタイルオンライン",
+      "shop_url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+      "entry_url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+      "category": "pokemon-card",
+      "title": "ポケカ MEGA 拡張パック 再販3点の抽選販売（イオンカード限定）",
+      "price_jpy": null,
+      "apply_start": "2026-12-08T11:00+09:00",
+      "apply_end": "2026-12-09T23:59+09:00",
+      "result_at": "2026-12-14T12:00+09:00",
+      "purchase_end": "2026-12-15T23:59+09:00",
+      "ship_note": "2026年12月28日以降順次出荷",
+      "receipt": "自宅発送（店舗受取なし）",
+      "requirements": [
+        "イオンスタイルオンライン会員",
+        "応募者と注文者が同一名義のイオンカード"
+      ],
+      "cautions": [
+        "1商品につき1人1回（同一住所・同一世帯）",
+        "複数商品に当選しても1点ごとに送料550円",
+        "購入期限は12/15 23:59。過ぎると当選が失効",
+        "対象商品のラインナップは公式の応募ページで確認"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "gangi-20261209",
+      "shop": "ガンギ HOBBYSHOP",
+      "shop_url": "https://gangi.co.jp/",
+      "entry_url": "https://gangi.co.jp/blog/drawsale-726",
+      "category": "pokemon-card",
+      "title": "ポケカ デッキビルドBOX「ステラミラクル」（会員限定の抽選販売）",
+      "price_jpy": [
+        4200
+      ],
+      "apply_start": "2026-12-03T00:00+09:00",
+      "apply_end": "2026-12-09T23:59+09:00",
+      "result_at": null,
+      "result_note": "締切後に当選者へメール（日時の記載なし）",
+      "purchase_end": null,
+      "ship_note": "当選メールの専用ページから注文（送料別）",
+      "receipt": "自宅発送",
+      "requirements": [
+        "ガンギ HOBBYSHOPの会員",
+        "公式X（@MS_GANGI）のフォロー＋対象ポストのリポスト"
+      ],
+      "cautions": [
+        "1人1BOXまで",
+        "当選後に期日内の注文がないと、今後は当選対象外",
+        "キャリアメール（docomo/au/softbank等）は結果メールが届かないことがある"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
     },
     {
       "id": "atmos-keen-20261210",
@@ -138,15 +201,23 @@
       "entry_url": "https://www.atmos-tokyo.com/lp/keen-uneek-chukka-wk",
       "category": "sneaker",
       "title": "KEEN UNEEK Chukka WK",
-      "price_jpy": [28600],
+      "price_jpy": [
+        28600
+      ],
       "apply_start": "2026-12-03T10:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-11T09:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/18 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "ミュール型のためサイズは公式の案内で確認"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "ミュール型のためサイズは公式の案内で確認"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -156,15 +227,23 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/n87rmrqj",
       "category": "sneaker",
       "title": "CONVERSE ALL STAR LGCY OX",
-      "price_jpy": [13750],
+      "price_jpy": [
+        13750
+      ],
       "apply_start": "2026-12-01T10:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-11T00:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/18 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "当選発表は12/11 0:00（深夜）"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "当選発表は12/11 0:00（深夜）"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -174,15 +253,23 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/iagb0zrm",
       "category": "sneaker",
       "title": "CONVERSE ALL STAR LGCY LE HI",
-      "price_jpy": [23650],
+      "price_jpy": [
+        23650
+      ],
       "apply_start": "2026-12-01T10:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-11T00:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/18 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "当選発表は12/11 0:00（深夜）"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "当選発表は12/11 0:00（深夜）"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -192,15 +279,23 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/iq5y5413",
       "category": "sneaker",
       "title": "New Balance U990BK7",
-      "price_jpy": [49500],
+      "price_jpy": [
+        49500
+      ],
       "apply_start": "2026-12-04T12:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-11T10:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/18 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["990v7のブラック（Made in USA）", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "990v7のブラック（Made in USA）",
+        "当選メールなし＝マイページの抽選応募履歴で確認"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -210,15 +305,24 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/uh3by0zv",
       "category": "sneaker",
       "title": "MERRELL MOAB 3 SYNTHETIC GTX \"Foxtail Camo\"",
-      "price_jpy": [26400],
+      "price_jpy": [
+        26400
+      ],
       "apply_start": "2026-11-27T12:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-12T09:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/12〜12/17 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["日本国内500足限定", "MERRELLとの初コラボ", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "日本国内500足限定",
+        "MERRELLとの初コラボ",
+        "当選メールなし＝マイページの抽選応募履歴で確認"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -228,7 +332,9 @@
       "entry_url": "https://www.atmos-tokyo.com/lp/jordan-brand-space-jam-collection",
       "category": "sneaker",
       "title": "AIR JORDAN 11 RETRO OG \"Space Jam\"",
-      "price_jpy": [35200],
+      "price_jpy": [
+        35200
+      ],
       "apply_start": "2026-11-28T09:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-12T09:00+09:00",
@@ -236,82 +342,15 @@
       "release_date": "2026-12-12",
       "ship_note": "2026/12/12〜12/17 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["当選メールなし＝マイページの抽選応募履歴で確認", "デビットは即時引落・落選分は後日返金", "期間限定ポイントは失効リスク"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "atmos-20261211",
-      "shop": "atmos",
-      "shop_url": "https://www.atmos-tokyo.com/raffles",
-      "entry_url": "https://www.atmos-tokyo.com/lp/nike-mind-001-002",
-      "category": "sneaker",
-      "title": "NIKE MIND 001 / 002",
-      "price_jpy": [14300, 22330],
-      "apply_start": "2026-11-28T09:00+09:00",
-      "apply_end": "2026-12-11T08:59+09:00",
-      "result_at": "2026-12-12T09:00+09:00",
-      "purchase_end": null,
-      "ship_note": "2026/12/12〜12/17 発送",
-      "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["MIND 001の一部カラー（hq4307-001/201）は12/4 8:59で受付終了", "当選メールなし＝マイページの抽選応募履歴で確認"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "atmos-asics-20261217",
-      "shop": "atmos",
-      "shop_url": "https://www.atmos-tokyo.com/raffles",
-      "entry_url": "https://www.atmos-tokyo.com/lp/asics-gel-tokyo",
-      "category": "sneaker",
-      "title": "asics GEL-TOKYO（atmos別注）",
-      "price_jpy": [24970],
-      "apply_start": "2026-12-04T15:00+09:00",
-      "apply_end": "2026-12-17T08:59+09:00",
-      "result_at": "2026-12-18T10:00+09:00",
-      "purchase_end": null,
-      "release_date": "2026-12-18",
-      "ship_note": "2026/12/18〜12/25 発送",
-      "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["BLACK・MOCHA・SLATE・DUSTED BROWNの4色", "12/18にatmos千駄ヶ谷店で発売イベントあり", "当選メールなし＝マイページの抽選応募履歴で確認"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "edion-20261220",
-      "shop": "エディオンネットショップ",
-      "shop_url": "https://www.edion.com/",
-      "entry_url": "https://edion-cp.com/edionnet010312",
-      "category": "fukubukuro",
-      "title": "エンタメ福袋 抽選販売（ポケカ スペシャルセット①②／ガンプラMGSD／BEYBLADE X／DQ40周年／仮面ライダー 全7種）",
-      "price_jpy": [35800, 13530, 16000, 14850, 19780, 11080],
-      "apply_start": "2026-11-25T10:00+09:00",
-      "apply_end": "2026-12-20T23:59+09:00",
-      "result_at": "2026-12-25T00:00+09:00",
-      "purchase_end": "2026-12-27T23:59+09:00",
-      "ship_note": "2027年1月3日以降",
-      "receipt": "自宅発送・事前決済",
-      "requirements": ["エディオン各種会員", "2026/1/1〜12/20にネットショップで税込5,000円以上の購入履歴", "SMS認証"],
-      "cautions": ["当選連絡はSMSのみ", "ポケカはシュリンクなしで発送", "複数応募・転売目的は全応募無効"],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "tamashii-20270103",
-      "shop": "魂ウェブ商店（プレミアムバンダイ）",
-      "shop_url": "https://tamashiiweb.com/item/16273/",
-      "entry_url": "https://tamashiiweb.com/item/16273/",
-      "category": "figure",
-      "title": "METAL BUILD ガンダムキュリオス【2次：2027年7月発送分】（抽選販売）",
-      "price_jpy": [38500],
-      "apply_start": "2026-11-14T17:00+09:00",
-      "apply_end": "2027-01-03T23:00+09:00",
-      "result_at": null,
-      "result_note": "2027年1月上旬",
-      "purchase_end": null,
-      "ship_note": "2027年7月発送予定",
-      "receipt": "自宅発送",
-      "requirements": ["プレミアムバンダイ会員（バンダイナムコID）"],
-      "cautions": ["1人1個まで", "1次（2027年6月発送分）の購入者は応募不可", "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "デビットは即時引落・落選分は後日返金",
+        "期間限定ポイントは失効リスク"
+      ],
       "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
@@ -321,16 +360,165 @@
       "entry_url": "https://www.atmos-tokyo.com/lp/super7-peanuts-snoopy-puffycoat",
       "category": "figure",
       "title": "SUPER7 Peanuts SuperSize Vinyl (Snoopy, Puffy Coat)（atmos限定）",
-      "price_jpy": [49500],
+      "price_jpy": [
+        49500
+      ],
       "apply_start": "2026-12-05T10:00+09:00",
       "apply_end": "2026-12-10T08:59+09:00",
       "result_at": "2026-12-11T09:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/11〜12/18 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["全高約30.5cm（12インチ）・6か所可動のSuperSizeビニールフィギュア", "当選メールなし＝マイページの抽選応募履歴で確認", "12/5 10:00に受付開始"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "全高約30.5cm（12インチ）・6か所可動のSuperSizeビニールフィギュア",
+        "当選メールなし＝マイページの抽選応募履歴で確認",
+        "12/5 10:00に受付開始"
+      ],
       "verified_at": "2026-12-05T17:00:00+09:00"
+    },
+    {
+      "id": "tsurumai-mgjin-20261210",
+      "shop": "ツルマイ模型",
+      "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
+      "entry_url": "https://tsurumai-hobby.jp/store/form/lottery/4573102615473",
+      "category": "gunpla",
+      "title": "MG 1/100 モビルジン（会員限定の抽選販売）",
+      "price_jpy": [
+        4730
+      ],
+      "apply_start": "2026-12-04T14:00+09:00",
+      "apply_end": "2026-12-10T14:00+09:00",
+      "result_at": null,
+      "result_note": "締切後に当選者のみメール（購入URLの有効期限あり）",
+      "purchase_end": null,
+      "ship_note": "当選メールに記載の購入URLから注文",
+      "receipt": "通販（当選メールのURLから）",
+      "requirements": [
+        "ツルマイ模型の無料会員登録"
+      ],
+      "cautions": [
+        "先着順ではない（応募の早さは関係なし）",
+        "同一住所・電話番号からの応募は無効",
+        "応募後の取り消しは不可"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "mita-aj11-20261210",
+      "shop": "mita sneakers",
+      "shop_url": "https://www.mita-sneakers.co.jp/",
+      "entry_url": "https://blog.mita-sneakers.co.jp/%e3%80%90%e5%ba%97%e9%a0%ad%e6%8a%bd%e9%81%b8%e8%b2%a9%e5%a3%b2%e5%91%8a%e7%9f%a5%e3%80%91-298-40193.html",
+      "category": "sneaker",
+      "title": "AIR JORDAN 11 RETRO “SPACE JAM” “MICHAEL JORDAN”（mita sneakers デジタル抽選）",
+      "price_jpy": [
+        35200,
+        28600,
+        14850,
+        11550
+      ],
+      "apply_start": "2026-12-05T14:00+09:00",
+      "apply_end": "2026-12-10T19:00+09:00",
+      "result_at": "2026-12-12T09:00+09:00",
+      "purchase_end": "2026-12-14T19:30+09:00",
+      "ship_note": "店頭受け取り、または通信販売（代金引換・送料500円）",
+      "receipt": "店頭（12/12 10:00〜12/14 19:30）／通販",
+      "requirements": [
+        "日本国内在住",
+        "1人1回のみ"
+      ],
+      "cautions": [
+        "店頭抽選との重複応募は不可",
+        "購入時に顔写真付き身分証明書かInstagramアカウントの提示を求められる場合あり",
+        "メンズ25.0〜29.0cm、GS・PS・TDも対象"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "pbandai-op18-20261210",
+      "shop": "プレミアムバンダイ（バンダイカードショップ）",
+      "shop_url": "https://p-bandai.jp/",
+      "entry_url": "https://p-bandai.jp/item/item-1000262408/",
+      "category": "onepiece-card",
+      "title": "ONE PIECEカードゲーム ブースターパック「神の支配」【OP-18】BOX（2次：2027年1月発送分）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-04T12:00+09:00",
+      "apply_end": "2026-12-10T23:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月中旬（日時の発表なし）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）",
+        "本商品をプレミアムバンダイで購入していない人"
+      ],
+      "cautions": [
+        "1人1個（1BOX＝24パック）まで",
+        "クーポン・プレミアムポイントは利用不可",
+        "支払いはカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "famima-eb06-20261210",
+      "shop": "ファミマオンライン",
+      "shop_url": "https://famima-online.family.co.jp/",
+      "entry_url": "https://famima-online.family.co.jp/item?itemCode=100164041879616010",
+      "category": "onepiece-card",
+      "title": "ONE PIECEカードゲーム エクストラブースター「EAST BLUE」【EB-06】BOX（メルマガ会員抽選）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-04T10:00+09:00",
+      "apply_end": "2026-12-10T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月14日（時刻の発表なし・当選者のみメール）",
+      "purchase_end": "2027-02-19T23:59+09:00",
+      "ship_note": "店舗受取（2027/2/6〜2/19）",
+      "receipt": "ファミリーマート店舗受取",
+      "requirements": [
+        "ファミマオンライン会員",
+        "メールマガジン会員"
+      ],
+      "cautions": [
+        "発売日は2027/1/30、受け取りは2027/2/6〜2/19",
+        "受取期限を過ぎると商品は処分され、代金は返らない",
+        "申込のキャンセルは12/10 23:59まで"
+      ],
+      "verified_at": "2026-12-07T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-20261211",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/lp/nike-mind-001-002",
+      "category": "sneaker",
+      "title": "NIKE MIND 001 / 002",
+      "price_jpy": [
+        14300,
+        22330
+      ],
+      "apply_start": "2026-11-28T09:00+09:00",
+      "apply_end": "2026-12-11T08:59+09:00",
+      "result_at": "2026-12-12T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026/12/12〜12/17 発送",
+      "receipt": "自宅発送",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "MIND 001の一部カラー（hq4307-001/201）は12/4 8:59で受付終了",
+        "当選メールなし＝マイページの抽選応募履歴で確認"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
       "id": "atmos-kayano-20261211",
@@ -339,52 +527,141 @@
       "entry_url": "https://www.atmos-tokyo.com/raffles/j0eebn6e",
       "category": "sneaker",
       "title": "asics GEL-KAYANO 12.1 INVINCIBLE MADNESS",
-      "price_jpy": [33000],
+      "price_jpy": [
+        33000
+      ],
       "apply_start": "2026-12-05T10:00+09:00",
       "apply_end": "2026-12-11T08:59+09:00",
       "result_at": "2026-12-12T00:00+09:00",
       "purchase_end": null,
       "ship_note": "2026/12/12〜12/19 発送",
       "receipt": "自宅発送",
-      "requirements": ["atmos会員（無料）", "日本国内在住"],
-      "cautions": ["INVINCIBLE・MADNESS・ASICSの3者コラボ第2弾（オールブラック）", "品番1203b357-002", "当選メールなし＝マイページの抽選応募履歴で確認"],
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "INVINCIBLE・MADNESS・ASICSの3者コラボ第2弾（オールブラック）",
+        "品番1203b357-002",
+        "当選メールなし＝マイページの抽選応募履歴で確認"
+      ],
       "verified_at": "2026-12-05T17:00:00+09:00"
     },
     {
-      "id": "iy-20261206",
-      "shop": "イトーヨーカドー",
-      "shop_url": "https://livepocket.jp/e/k-9vsb8dgc",
-      "entry_url": "https://livepocket.jp/e/k-9vsb8dgc",
-      "category": "pokemon-card",
-      "title": "ポケカ「ハドウシーカー」／「30th CELEBRATION」再販 店頭抽選（LivePocket）",
-      "price_jpy": [6000, 7200],
-      "apply_start": "2026-11-23T17:16+09:00",
-      "apply_end": "2026-12-06T23:59+09:00",
+      "id": "pbandai-op17-20261216",
+      "shop": "プレミアムバンダイ",
+      "shop_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
+      "entry_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
+      "category": "onepiece-card",
+      "title": "ONE PIECEカードゲーム ブースターパック「世界最強の戦士」BOX（4次落選者向けの再抽選）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-03T12:00+09:00",
+      "apply_end": "2026-12-16T23:00+09:00",
       "result_at": null,
-      "result_note": "2026年12月下旬（LivePocketの当選メール）",
-      "purchase_end": "2026-12-27T19:00+09:00",
-      "receipt": "店頭受け取り（12/25〜12/27 各日11:00〜19:00）",
-      "requirements": ["LivePocket会員", "対象店舗へ来店（店頭のQRコードから応募）", "購入時に本人確認書類（マイナンバーカード・運転免許証など）"],
-      "cautions": ["一部店舗のみ実施。対象店舗は店頭で確認", "1人1回。代理応募・代理受け取りは不可", "LivePocketの受付表示は11/23 17:16から。店頭の案内では12/4(金)から"],
-      "verified_at": "2026-12-05T17:00:00+09:00"
+      "result_note": "2026年12月中旬（当選者のみ自動配信）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）",
+        "4次（2026年12月発送分）の落選者で、本商品を未購入の方"
+      ],
+      "cautions": [
+        "4次で当選した人・購入済みの人は応募できない",
+        "1人1個（1BOX＝24パック）まで",
+        "クーポン・プレミアムポイントは利用不可"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
     },
     {
-      "id": "edion-pokeca-20261206",
-      "shop": "エディオン",
+      "id": "atmos-asics-20261217",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/raffles",
+      "entry_url": "https://www.atmos-tokyo.com/lp/asics-gel-tokyo",
+      "category": "sneaker",
+      "title": "asics GEL-TOKYO（atmos別注）",
+      "price_jpy": [
+        24970
+      ],
+      "apply_start": "2026-12-04T15:00+09:00",
+      "apply_end": "2026-12-17T08:59+09:00",
+      "result_at": "2026-12-18T10:00+09:00",
+      "purchase_end": null,
+      "release_date": "2026-12-18",
+      "ship_note": "2026/12/18〜12/25 発送",
+      "receipt": "自宅発送",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "BLACK・MOCHA・SLATE・DUSTED BROWNの4色",
+        "12/18にatmos千駄ヶ谷店で発売イベントあり",
+        "当選メールなし＝マイページの抽選応募履歴で確認"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "edion-20261220",
+      "shop": "エディオンネットショップ",
       "shop_url": "https://www.edion.com/",
-      "entry_url": "https://edion-cp.com/poke122501",
-      "category": "pokemon-card",
-      "title": "ポケカ再販7商品の抽選（ハドウシーカー／30th CELEBRATION BOX・カードセット／ストームエメラルダ／ニンジャスピナー／ムニキスゼロ／スターターセットex）",
-      "price_jpy": null,
-      "apply_start": "2026-12-04T10:00+09:00",
-      "apply_end": "2026-12-06T23:59+09:00",
+      "entry_url": "https://edion-cp.com/edionnet010312",
+      "category": "fukubukuro",
+      "title": "エンタメ福袋 抽選販売（ポケカ スペシャルセット①②／ガンプラMGSD／BEYBLADE X／DQ40周年／仮面ライダー 全7種）",
+      "price_jpy": [
+        35800,
+        13530,
+        16000,
+        14850,
+        19780,
+        11080
+      ],
+      "apply_start": "2026-11-25T10:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": "2026-12-25T00:00+09:00",
+      "purchase_end": "2026-12-27T23:59+09:00",
+      "ship_note": "2027年1月3日以降",
+      "receipt": "自宅発送・事前決済",
+      "requirements": [
+        "エディオン各種会員",
+        "2026/1/1〜12/20にネットショップで税込5,000円以上の購入履歴",
+        "SMS認証"
+      ],
+      "cautions": [
+        "当選連絡はSMSのみ",
+        "ポケカはシュリンクなしで発送",
+        "複数応募・転売目的は全応募無効"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "tamashii-20270103",
+      "shop": "魂ウェブ商店（プレミアムバンダイ）",
+      "shop_url": "https://tamashiiweb.com/item/16273/",
+      "entry_url": "https://tamashiiweb.com/item/16273/",
+      "category": "figure",
+      "title": "METAL BUILD ガンダムキュリオス【2次：2027年7月発送分】（抽選販売）",
+      "price_jpy": [
+        38500
+      ],
+      "apply_start": "2026-11-14T17:00+09:00",
+      "apply_end": "2027-01-03T23:00+09:00",
       "result_at": null,
-      "result_note": "12/24(木)中に当選者のみSMS（ネットショップ分の案内日は要確認）",
-      "purchase_end": "2026-12-28T23:59+09:00",
-      "receipt": "店頭受け取り（12/25〜12/28の営業時間内）／ネットショップは12/18〜12/20に事前決済",
-      "requirements": ["エディオンの各種会員（クレジット機能付きエディオンカード・あんしん保証・ID・アプリ）", "SMSを受信できる携帯電話", "購入時に会員カードと当選SMS（本人確認書類を求められる場合あり）"],
-      "cautions": ["トレカ・キャピタルの抽選と重複応募すると全応募が無効", "1人1回・携帯電話1台につき1回", "BOXはシュリンクを外して渡し", "応募多数の場合は予告なく締切"],
-      "verified_at": "2026-12-05T17:00:00+09:00"
+      "result_note": "2027年1月上旬",
+      "purchase_end": null,
+      "ship_note": "2027年7月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1人1個まで",
+        "1次（2027年6月発送分）の購入者は応募不可",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
     }
   ]
 }

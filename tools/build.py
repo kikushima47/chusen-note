@@ -112,14 +112,6 @@ DETAIL = {
         need=["プレバン会員", "4次落選者・未購入者"],
         note="4次の落選者で、まだ買えていない人だけが応募できます。1BOX 5,760円・1人1個まで。",
     ),
-    "tamashii-20261206": dict(
-        short="S.H.Figuarts つば九郎（2次抽選）",
-        price="6,600円", price_min=6600,
-        result="12月上旬（未発表）", purchase="当選案内に従って注文",
-        receipt="自宅発送（2026年12月）",
-        need=["プレミアムバンダイ会員"],
-        note="2次受注分の抽選。1人1個までで、送料・手数料は別です。魂ストア店頭では11/28から販売中。",
-    ),
     "tamashii-20270103": dict(
         short="METAL BUILD ガンダムキュリオス（2次）",
         price="38,500円", price_min=38500,
@@ -143,22 +135,6 @@ DETAIL = {
         receipt="自宅発送（12/12〜12/17）",
         need=["atmos会員（無料）", "日本国内在住"],
         note="MIND 001の一部カラー（hq4307-001/201）は12/4 8:59締切・12/5 9:00発表と2回に分かれています。",
-    ),
-    "pbandai-20261207": dict(
-        short="HG 1/144 ガンダムアシュタロン",
-        price="3,960円", price_min=3960,
-        result="12月上旬（未発表）", purchase="当選案内に従って注文",
-        receipt="自宅発送（2027年1月）",
-        need=["プレミアムバンダイ会員", "プレバンPayは要チャージ"],
-        note="1人1個まで。プレバンPayで応募する場合は商品代＋送料の事前チャージが必要です。",
-    ),
-    "pco-20261207": dict(
-        short="ポケカ30周年記念商品 3種",
-        price="6,200〜27,500円", price_min=6200,
-        result="12/16(水)・12/17(木)", purchase="12/21(月)・12/22(火) 16:59",
-        receipt="自宅発送（2027年1〜9月）",
-        need=["プレイヤーズクラブ本人認証", "登録メールアドレスの一致"],
-        note="当選数の大半は本人認証済み枠。認証状況と違う枠に応募すると落選対象です。",
     ),
     "dmm-20261208": dict(
         short="クリスマスホビー抽選（OP-18 ほか）",
@@ -200,21 +176,69 @@ DETAIL = {
         need=["atmos会員（無料）", "日本国内在住"],
         note="12/5 10:00に受付開始。INVINCIBLE・MADNESSとの3者コラボ第2弾で、当選発表は深夜0:00です。",
     ),
-    "iy-20261206": dict(
-        short="イトーヨーカドー 店頭抽選（ハドウシーカー／30th）",
-        price="6,000円／7,200円", price_min=6000,
-        result="12月下旬（当選メール）", purchase="受け取り 12/25(金)〜12/27(日)",
-        receipt="店頭（各日11:00〜19:00）",
-        need=["LivePocket会員", "店頭のQRから応募", "本人確認書類"],
-        note="一部店舗のみ実施。当選画面と写真付き身分証明書がないと受け取れません。",
+    "amiami-20261208": dict(
+        short="あみあみ ポケカ再販6種",
+        price="5,400〜10,800円", price_min=5400,
+        result="12/10(木) 当選メール", purchase="メール記載の期限に注文",
+        receipt="自宅発送",
+        need=["あみあみ会員", "メルマガ購読"],
+        note="1商品1個まで。5,000円以上の購入履歴があると優先されます。締切は12/8 13:59です。",
     ),
-    "edion-pokeca-20261206": dict(
-        short="エディオン ポケカ再販7商品の抽選",
+    "atmos-puma-20261209": dict(
+        short="PUMA × A$AP ROCKY Straycat V6",
+        price="33,000円", price_min=33000,
+        result="12/10(木) 0:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/10〜12/17）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/7 0:00に受付開始。当選メールは届かず、マイページの抽選応募履歴で確認します。",
+    ),
+    "aeon-20261209": dict(
+        short="イオン ポケカ再販3点（イオンカード限定）",
         price="商品ページ参照", price_min=None,
-        result="12/24(木)中にSMS", purchase="店舗 12/25〜12/28／ネットは12/18〜12/20に事前決済",
-        receipt="店頭受け取り／ネットは事前決済",
-        need=["エディオン会員", "SMS受信", "本人確認書類"],
-        note="トレカ・キャピタルの抽選と重複すると全応募が無効。BOXはシュリンクを外して渡されます。",
+        result="12/14(月) 12:00", purchase="12/14 12:00〜12/15 23:59",
+        receipt="自宅発送（12/28以降・1点ごと送料550円）",
+        need=["イオンスタイル会員", "イオンカード（同一名義）"],
+        note="イオンカードを持っている人だけが応募できます。受付は12/8 11:00からです。",
+    ),
+    "gangi-20261209": dict(
+        short="ガンギ HOBBYSHOP「ステラミラクル」",
+        price="4,200円＋送料", price_min=4200,
+        result="締切後に当選メール", purchase="当選メールの専用ページで注文",
+        receipt="自宅発送",
+        need=["ガンギ会員", "Xフォロー＋リポスト"],
+        note="会員＋公式Xのフォローとリポストが条件。締切は12/9 23:59です。",
+    ),
+    "pbandai-op18-20261210": dict(
+        short="ワンピカード「神の支配」BOX（2次）",
+        price="5,760円", price_min=5760,
+        result="12月中旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員", "本商品の未購入者"],
+        note="すでにプレバンで買った人は応募できません。1BOX 5,760円・1人1個まで。",
+    ),
+    "famima-eb06-20261210": dict(
+        short="ワンピカード「EAST BLUE」BOX（ファミマ受取）",
+        price="5,760円", price_min=5760,
+        result="12/14(月)（当選メール）", purchase="受取 2027/2/6〜2/19",
+        receipt="ファミリーマート店舗受取",
+        need=["ファミマオンライン会員", "メルマガ会員"],
+        note="メルマガ会員だけが応募できます。受け取りは2027年2月で、期限を過ぎると代金は戻りません。",
+    ),
+    "mita-aj11-20261210": dict(
+        short='AIR JORDAN 11 “Space Jam”（mita）',
+        price="35,200円（GS 28,600円〜）", price_min=35200,
+        result="12/12(土) 9:00", purchase="受取 12/12 10:00〜12/14 19:30",
+        receipt="店頭または通販（代引・送料500円）",
+        need=["日本国内在住", "1人1回"],
+        note="デジタル抽選は12/10 19:00まで。店頭抽選との重複応募はできません。",
+    ),
+    "tsurumai-mgjin-20261210": dict(
+        short="MG 1/100 モビルジン（ツルマイ模型）",
+        price="4,730円", price_min=4730,
+        result="締切後に当選メール", purchase="購入URLの有効期限に注意",
+        receipt="通販（当選メールのURLから）",
+        need=["ツルマイ模型の会員"],
+        note="会員限定の抽選。同一住所・電話番号からの応募は無効です。締切は12/10 14:00です。",
     ),
 }
 
@@ -240,6 +264,12 @@ SHOP_SHORT = {
     "エディオンネットショップ": "エディオン",
     "エディオン": "エディオン（店頭）",
     "イトーヨーカドー": "イトーヨーカドー",
+    "あみあみ（amiami.jp 通販本店）": "あみあみ",
+    "イオンスタイルオンライン": "イオンスタイル",
+    "ガンギ HOBBYSHOP": "ガンギ",
+    "ファミマオンライン": "ファミマオンライン",
+    "mita sneakers": "mita sneakers",
+    "プレミアムバンダイ（バンダイカードショップ）": "プレバン（カードショップ）",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -252,19 +282,22 @@ NEED_TABLE = {
     "atmos-nb990-20261210": "atmos会員（無料）",
     "atmos-asics-20261217": "atmos会員（無料）",
     "pbandai-op17-20261216": "プレバン会員／4次落選・未購入者のみ",
-    "tamashii-20261206": "プレバン会員（バンダイナムコID）",
     "tamashii-20270103": "プレバン会員（バンダイナムコID）",
     "atmos-20261209": "atmos会員（無料）",
     "atmos-20261211": "atmos会員（無料）",
-    "pbandai-20261207": "プレバン会員／要チャージ",
-    "pco-20261207": "本人認証（プレイヤーズクラブ）／メール一致",
     "dmm-20261208": "クレジットカードのみ",
     "atmos-20261210": "atmos会員（無料）",
     "edion-20261220": "エディオン会員／5,000円の購入履歴",
     "atmos-super7-20261210": "atmos会員（無料）",
     "atmos-kayano-20261211": "atmos会員（無料）",
-    "iy-20261206": "LivePocket会員／店頭QR・本人確認",
-    "edion-pokeca-20261206": "エディオン会員／SMS受信",
+    "amiami-20261208": "あみあみ会員／メルマガ購読",
+    "atmos-puma-20261209": "atmos会員（無料）",
+    "aeon-20261209": "イオンスタイル会員／イオンカード",
+    "gangi-20261209": "ガンギ会員／Xフォロー＋RP",
+    "pbandai-op18-20261210": "プレバン会員／本商品の未購入者",
+    "famima-eb06-20261210": "ファミマ会員／メルマガ会員",
+    "mita-aj11-20261210": "日本国内在住／1人1回",
+    "tsurumai-mgjin-20261210": "ツルマイ模型の会員（無料）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -299,6 +332,21 @@ NEED_MATRIX = [
     ("エディオン", "エディオン各種会員＋SMSが受け取れる携帯電話",
      "会員カード・当選SMS（本人確認書類を求められる場合あり）", "店頭／ネットは事前決済",
      "トレカ・キャピタルとの重複応募は全無効", "heavy"),
+    ("あみあみ", "amiami.jpのアカウント＋メールマガジン購読",
+     "なし（会員情報のみ）", "自宅発送",
+     "5,000円以上の購入履歴があると優先", "ok"),
+    ("イオンスタイルオンライン", "イオンスタイルオンライン会員＋同一名義のイオンカード",
+     "なし（イオンカードの名義で判定）", "自宅発送（1点ごとに送料550円）",
+     "イオンカードがないと応募できない", "heavy"),
+    ("ファミマオンライン", "ファミマオンライン会員＋メールマガジン会員",
+     "なし（店舗で受け取るだけ）", "ファミリーマート店舗受取",
+     "受取期限を過ぎると商品は処分・返金なし", "warn"),
+    ("mita sneakers", "なし（公式のデジタル抽選フォームから応募）",
+     "顔写真付き身分証明書またはInstagram", "店頭／通販（代金引換）",
+     "店頭抽選との重複応募は不可", "warn"),
+    ("ツルマイ模型", "ツルマイ模型の無料会員（抽選フォームから応募）",
+     "なし（会員情報のみ）", "通販（購入URLから）",
+     "同一住所・電話番号の複数応募は無効", "ok"),
 ]
 
 
@@ -430,9 +478,9 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-05-lottery-summary.html">最新のまとめ記事（12/5更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-07-lottery-summary.html">最新のまとめ記事（12/7更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-05-lottery-summary.html">12月5日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-04-lottery-summary.html">12月4日のまとめ記事</a></li>
-          <li><a href="{prefix}articles/2026-12-02-lottery-summary.html">初回まとめ記事（12/2）</a></li>
         </ul>
       </div>
       <div>
@@ -730,16 +778,29 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
-      <a class="article-card" href="articles/2026-12-05-lottery-summary.html">
+      <a class="article-card" href="articles/2026-12-07-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">05</span>
+          <span class="day">07</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
+          <h3>【2026年12月7日】抽選まとめ更新｜ポケカ30周年の抽選が本日締切、あみあみ・イオン・ファミマの再販抽選がスタート</h3>
+          <p>本日16:59でポケモンセンターの30周年記念商品3種、15:00でガンダムアシュタロンが締切。あみあみ・イオンスタイル・ガンギのポケカ再販、ツルマイ模型のガンプラ、プレバンのワンピカード2次、ファミマのEAST BLUE、atmosとmitaのスニーカーを追加し、掲載は{total}件になりました。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+      <a class="article-card" href="articles/2026-12-05-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">05</span>
+          <span class="num">全21件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">まとめ</span>
           <h3>【2026年12月5日】抽選まとめ更新｜atmosの新着2件とポケカ再販の店頭抽選、ヨドバシの注文期限は今夜</h3>
-          <p>atmosでスヌーピーのSuperSizeフィギュアとasics GEL-KAYANO 12.1が受付中に。イトーヨーカドーとエディオンのポケカ再販抽選を追加し、掲載は{total}件に。ヨドバシの注文期限は今夜23:59です。</p>
+          <p>atmosでスヌーピーのSuperSizeフィギュアとasics GEL-KAYANO 12.1が受付中に。イトーヨーカドーとエディオンのポケカ再販抽選を追加し、掲載は21件に。ヨドバシの注文期限は今夜23:59でした。</p>
           <span class="more">記事を読む →</span>
         </div>
       </a>
@@ -766,19 +827,6 @@ def index_main():
           <span class="flag">まとめ</span>
           <h3>【2026年12月3日】抽選まとめ更新｜魂ウェブ・atmosの新着5件を追加、本日締切2件と当選後の期限</h3>
           <p>新しく受付が始まった5件（S.H.Figuarts つば九郎・METAL BUILD ガンダムキュリオス・atmos 3件）を追加しました。本日締切の2件、終了した抽選でまだ間に合う当選者の注文期限、今週発売の一番くじも整理しています。</p>
-          <span class="more">記事を読む →</span>
-        </div>
-      </a>
-      <a class="article-card" href="articles/2026-12-02-lottery-summary.html">
-        <div class="article-thumb" aria-hidden="true">
-          <span class="ym">2026 / 12</span>
-          <span class="day">02</span>
-          <span class="num">全7件</span>
-        </div>
-        <div class="article-body">
-          <span class="flag">初回まとめ</span>
-          <h3>【2026年12月2日】いま応募できる抽選まとめ｜ポケカ30周年・ガンダムアシュタロン・エアジョーダン11など7件</h3>
-          <p>締切が近い順に7件を、結果発表日・購入期限・応募条件まで整理。当日の朝に何を用意すればいいかのチェックリストと、よくある質問もまとめています。</p>
           <span class="more">記事を読む →</span>
         </div>
       </a>
@@ -915,6 +963,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-07-lottery-summary.html", "articles/2026-12-07-lottery-summary.html",
+         "【2026年12月7日】抽選まとめ更新｜ポケカ30周年の抽選が本日締切、あみあみ・イオン・ファミマの再販抽選がスタート",
+         "2026年12月7日時点で応募を受け付けている抽選24件のうち、新たに追加した8件（あみあみ・イオンスタイル・ガンギ・ツルマイ模型・プレバン ワンピ2次・ファミマ・atmos・mita）と、本日締切のポケカ30周年、12月12日のスニーカー、今週発売の一番くじをまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-05-lottery-summary.html", "articles/2026-12-05-lottery-summary.html",
          "【2026年12月5日】抽選まとめ更新｜atmosの新着2件とポケカ再販の店頭抽選・今夜の注文期限",
          "2026年12月5日時点で応募を受け付けている抽選21件のうち、新たに追加した4件（atmos 2件・イトーヨーカドー・エディオン）と、今夜23:59のヨドバシ注文期限、12月12日のスニーカー、今日発売の一番くじをまとめました。",
@@ -942,15 +994,16 @@ def build_fragment_pages():
 
 def build_sitemap():
     urls = [
-        ("", "1.0", "2026-12-05"),
-        ("articles/2026-12-05-lottery-summary.html", "0.9", "2026-12-05"),
-        ("articles/2026-12-04-lottery-summary.html", "0.8", "2026-12-04"),
-        ("articles/2026-12-03-lottery-summary.html", "0.7", "2026-12-03"),
-        ("articles/2026-12-02-lottery-summary.html", "0.6", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-05"),
-        ("contact.html", "0.3", "2026-12-05"),
-        ("privacy.html", "0.3", "2026-12-05"),
-        ("terms.html", "0.3", "2026-12-05"),
+        ("", "1.0", "2026-12-07"),
+        ("articles/2026-12-07-lottery-summary.html", "0.9", "2026-12-07"),
+        ("articles/2026-12-05-lottery-summary.html", "0.8", "2026-12-05"),
+        ("articles/2026-12-04-lottery-summary.html", "0.7", "2026-12-04"),
+        ("articles/2026-12-03-lottery-summary.html", "0.6", "2026-12-03"),
+        ("articles/2026-12-02-lottery-summary.html", "0.5", "2026-12-02"),
+        ("about.html", "0.4", "2026-12-07"),
+        ("contact.html", "0.3", "2026-12-07"),
+        ("privacy.html", "0.3", "2026-12-07"),
+        ("terms.html", "0.3", "2026-12-07"),
     ]
     body = "\n".join(
         f"""  <url>
