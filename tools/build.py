@@ -240,6 +240,62 @@ DETAIL = {
         need=["ツルマイ模型の会員"],
         note="会員限定の抽選。同一住所・電話番号からの応募は無効です。締切は12/10 14:00です。",
     ),
+    "atmos-adistar-20261210": dict(
+        short="adidas ADISTAR JELLYFISH（BROWN PACK）",
+        price="49,500円", price_min=49500,
+        result="12/11(金) 10:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/11〜12/18）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="アースカラーの2カラー展開。12/1 10:00に受付が始まり、締切は12/10 8:59です。",
+    ),
+    "atmos-puma247-20261211": dict(
+        short="PUMA × 247 BY REPRESENT",
+        price="36,300円", price_min=36300,
+        result="12/12(土) 19:00", purchase="発売日から順次発送",
+        receipt="自宅発送（12/13〜12/20）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/7 19:00に受付開始。締切は12/11 8:59、発表は12/12の19:00です。",
+    ),
+    "atmos-nb991-20261216": dict(
+        short="New Balance M991LK1",
+        price="46,200円", price_min=46200,
+        result="12/17(木) 0:00", purchase="当選後の案内に従って発送",
+        receipt="自宅発送",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="公式の抽選一覧に開始日の記載はなく、締切は12/16 8:59です。",
+    ),
+    "snkrs-aj11-20261212": dict(
+        short='AIR JORDAN 11 “Space Jam”（SNKRS）',
+        price="35,200円（GS 28,600円〜）", price_min=35200,
+        result="DAN（抽選）", purchase="当選案内に従って購入",
+        receipt="自宅発送",
+        need=["Nikeアカウント（SNKRS）", "日本国内在住"],
+        note="公式表記は「12/12 0:00より販売開始」、抽選受付は9:00〜9:30の案内。受付が30分だけなので前日までに準備を。",
+    ),
+    "dmm-bs-saihan-20261209": dict(
+        short="DMM ガンプラ再販の抽選（4〜6月再生産分）",
+        price="商品ページ参照", price_min=None,
+        result="12/11(金)から4日以内", purchase="当選メールの期限までに注文",
+        receipt="自宅発送",
+        need=["DMMアカウント", "クレジットカード"],
+        note="品薄キットだけが抽選。1商品1点までで、締切は12/9 15:00です。",
+    ),
+    "gundambase-entry-20261213": dict(
+        short="ガンダムベース 入店事前抽選（12/18・19）",
+        price="無料（入店の整理券）", price_min=None,
+        result="当選者にメール", purchase="指定の時間に来店",
+        receipt="店頭入店（購入権ではない）",
+        need=["Apple ID／Googleアカウント", "身分証（マイナンバーカード等）"],
+        note="商品の購入権ではなく入店の整理券。申込は12/13 23:59までです。",
+    ),
+    "tsutaya-tsukidate-20261208": dict(
+        short="ポケカ「ハドウシーカー」（TSUTAYA築館店）",
+        price="6,000円", price_min=6000,
+        result="12/10(木)（LivePocket）", purchase="販売 12/12(土)〜12/13(日)",
+        receipt="店頭購入（宮城県）",
+        need=["LivePocket会員", "運転免許証／マイナンバーカード"],
+        note="本日21:30締切。1人1BOXまでで、店頭受け取りのみです。",
+    ),
 }
 
 CATS = {
@@ -270,6 +326,9 @@ SHOP_SHORT = {
     "ファミマオンライン": "ファミマオンライン",
     "mita sneakers": "mita sneakers",
     "プレミアムバンダイ（バンダイカードショップ）": "プレバン（カードショップ）",
+    "Nike SNKRS": "SNKRS",
+    "THE GUNDAM BASE（ガンダムベース）": "ガンダムベース",
+    "TSUTAYA築館店（宮城県）": "TSUTAYA築館店",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -298,6 +357,13 @@ NEED_TABLE = {
     "famima-eb06-20261210": "ファミマ会員／メルマガ会員",
     "mita-aj11-20261210": "日本国内在住／1人1回",
     "tsurumai-mgjin-20261210": "ツルマイ模型の会員（無料）",
+    "atmos-adistar-20261210": "atmos会員（無料）",
+    "atmos-puma247-20261211": "atmos会員（無料）",
+    "atmos-nb991-20261216": "atmos会員（無料）",
+    "snkrs-aj11-20261212": "Nikeアカウント（SNKRS）",
+    "dmm-bs-saihan-20261209": "DMMアカウント／クレジットカード",
+    "gundambase-entry-20261213": "Apple ID／Googleアカウント",
+    "tsutaya-tsukidate-20261208": "LivePocket会員／本人確認",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -347,6 +413,15 @@ NEED_MATRIX = [
     ("ツルマイ模型", "ツルマイ模型の無料会員（抽選フォームから応募）",
      "なし（会員情報のみ）", "通販（購入URLから）",
      "同一住所・電話番号の複数応募は無効", "ok"),
+    ("Nike SNKRS", "Nikeアカウント（SNKRSアプリ）",
+     "なし（アカウント情報のみ）", "自宅発送",
+     "抽選の受付は9:00〜9:30の30分だけ", "warn"),
+    ("THE GUNDAM BASE（ガンダムベース）", "Apple IDまたはGoogleアカウント（入店抽選システム）",
+     "マイナンバーカードまたはパスポート（入店時）", "店頭入店（購入権ではない）",
+     "無断キャンセルで30日間当選停止", "warn"),
+    ("TSUTAYA築館店（宮城県）", "LivePocket会員",
+     "運転免許証またはマイナンバーカード＋当選画面", "店頭購入のみ",
+     "宮城県の店舗。代理購入は不可", "warn"),
 ]
 
 
@@ -478,9 +553,9 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-07-lottery-summary.html">最新のまとめ記事（12/7更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">最新のまとめ記事（12/8更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-07-lottery-summary.html">12月7日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-05-lottery-summary.html">12月5日のまとめ記事</a></li>
-          <li><a href="{prefix}articles/2026-12-04-lottery-summary.html">12月4日のまとめ記事</a></li>
         </ul>
       </div>
       <div>
@@ -778,16 +853,29 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
-      <a class="article-card" href="articles/2026-12-07-lottery-summary.html">
+      <a class="article-card" href="articles/2026-12-08-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">07</span>
+          <span class="day">08</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
+          <h3>【2026年12月8日】抽選まとめ更新｜あみあみ・DMMの大型抽選が本日終了、ガンダムベース入店抽選とSNKRSのスペースジャムが新規</h3>
+          <p>本日13:59でポケカ再販6種（あみあみ）、15:00でDMMのクリスマスホビーが締切。代わりにDMMのガンプラ再販抽選（12/9 15:00まで）、ガンダムベースの入店事前抽選（12/13まで）、SNKRSのスペースジャム、atmosの新着3足を追加し、掲載は{total}件になりました。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+      <a class="article-card" href="articles/2026-12-07-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">07</span>
+          <span class="num">全24件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">まとめ</span>
           <h3>【2026年12月7日】抽選まとめ更新｜ポケカ30周年の抽選が本日締切、あみあみ・イオン・ファミマの再販抽選がスタート</h3>
-          <p>本日16:59でポケモンセンターの30周年記念商品3種、15:00でガンダムアシュタロンが締切。あみあみ・イオンスタイル・ガンギのポケカ再販、ツルマイ模型のガンプラ、プレバンのワンピカード2次、ファミマのEAST BLUE、atmosとmitaのスニーカーを追加し、掲載は{total}件になりました。</p>
+          <p>本日16:59でポケモンセンターの30周年記念商品3種、15:00でガンダムアシュタロンが締切。あみあみ・イオンスタイル・ガンギのポケカ再販、ツルマイ模型のガンプラ、プレバンのワンピカード2次、ファミマのEAST BLUE、atmosとmitaのスニーカーを追加し、掲載は24件になりました。</p>
           <span class="more">記事を読む →</span>
         </div>
       </a>
@@ -876,9 +964,10 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-05">12/05</time><span>新着4件を追加（atmos 2件・イトーヨーカドー・エディオン）。掲載は{total}件に</span></li>
-        <li><time datetime="2026-12-05">12/05</time><span>12/5のまとめ記事を公開（今夜のヨドバシ注文期限・12/12のスニーカー）</span></li>
-        <li><time datetime="2026-12-04">12/04</time><span>新着8件を追加（atmos 7足・プレバン ワンピカード）</span></li>
+        <li><time datetime="2026-12-08">12/08</time><span>新着7件を追加（DMMガンプラ再販抽選・ガンダムベース入店抽選・SNKRS・atmos 3足・TSUTAYA築館店）。掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-08">12/08</time><span>12/8のまとめ記事を公開（本日締切2件・明日12/9の3つの締切・当選後の期限）</span></li>
+        <li><time datetime="2026-12-07">12/07</time><span>新着8件を追加（あみあみ・イオンスタイル・ガンギ・ツルマイ模型・プレバン ワンピ2次・ファミマ・atmos・mita）</span></li>
+        <li><time datetime="2026-12-05">12/05</time><span>新着4件を追加（atmos 2件・イトーヨーカドー・エディオン）</span></li>
         <li><time datetime="2026-12-03">12/03</time><span>新着5件を追加（魂ウェブ2件・atmos 3件）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>受付中の抽選7件を公開（各社公式ページで確認）</span></li>
         <li><time datetime="2026-12-02">12/02</time><span>比較表・必要なもの早見表を追加</span></li>
@@ -963,6 +1052,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-08-lottery-summary.html", "articles/2026-12-08-lottery-summary.html",
+         "【2026年12月8日】抽選まとめ更新｜あみあみ・DMMの大型抽選が本日終了、ガンダムベース入店抽選とSNKRSのスペースジャムが新規",
+         "2026年12月8日時点で応募を受け付けている抽選29件のうち、新たに追加した7件（DMMのガンプラ再販抽選・ガンダムベースの入店事前抽選・SNKRSのスペースジャム・atmos 3足・TSUTAYA築館店）と、本日締切のあみあみ・DMM、12月9日の3つの締切、当選者の注文期限をまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-07-lottery-summary.html", "articles/2026-12-07-lottery-summary.html",
          "【2026年12月7日】抽選まとめ更新｜ポケカ30周年の抽選が本日締切、あみあみ・イオン・ファミマの再販抽選がスタート",
          "2026年12月7日時点で応募を受け付けている抽選24件のうち、新たに追加した8件（あみあみ・イオンスタイル・ガンギ・ツルマイ模型・プレバン ワンピ2次・ファミマ・atmos・mita）と、本日締切のポケカ30周年、12月12日のスニーカー、今週発売の一番くじをまとめました。",
@@ -994,16 +1087,17 @@ def build_fragment_pages():
 
 def build_sitemap():
     urls = [
-        ("", "1.0", "2026-12-07"),
-        ("articles/2026-12-07-lottery-summary.html", "0.9", "2026-12-07"),
+        ("", "1.0", "2026-12-08"),
+        ("articles/2026-12-08-lottery-summary.html", "0.9", "2026-12-08"),
+        ("articles/2026-12-07-lottery-summary.html", "0.8", "2026-12-07"),
         ("articles/2026-12-05-lottery-summary.html", "0.8", "2026-12-05"),
         ("articles/2026-12-04-lottery-summary.html", "0.7", "2026-12-04"),
         ("articles/2026-12-03-lottery-summary.html", "0.6", "2026-12-03"),
         ("articles/2026-12-02-lottery-summary.html", "0.5", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-07"),
-        ("contact.html", "0.3", "2026-12-07"),
-        ("privacy.html", "0.3", "2026-12-07"),
-        ("terms.html", "0.3", "2026-12-07"),
+        ("about.html", "0.4", "2026-12-08"),
+        ("contact.html", "0.3", "2026-12-08"),
+        ("privacy.html", "0.3", "2026-12-08"),
+        ("terms.html", "0.3", "2026-12-08"),
     ]
     body = "\n".join(
         f"""  <url>
