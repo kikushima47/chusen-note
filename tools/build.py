@@ -1162,27 +1162,33 @@ def build_fragment_pages():
 
 
 def build_sitemap():
-    urls = [
-        ("", "1.0", "2026-12-10"),
-        ("articles/2026-12-10-lottery-summary.html", "0.9", "2026-12-10"),
-        ("articles/2026-12-08-lottery-summary.html", "0.8", "2026-12-08"),
-        ("articles/2026-12-07-lottery-summary.html", "0.7", "2026-12-07"),
-        ("articles/2026-12-05-lottery-summary.html", "0.7", "2026-12-05"),
-        ("articles/2026-12-04-lottery-summary.html", "0.6", "2026-12-04"),
-        ("articles/2026-12-03-lottery-summary.html", "0.6", "2026-12-03"),
-        ("articles/2026-12-02-lottery-summary.html", "0.5", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-10"),
-        ("contact.html", "0.3", "2026-12-10"),
-        ("privacy.html", "0.3", "2026-12-10"),
-        ("terms.html", "0.3", "2026-12-10"),
-    ]
+    """公開するHTMLを実際に走査して sitemap.xml を作る。
+
+    URLをここに直書きすると、まとめ記事を追加しても sitemap に載せ忘れる。
+    生成済みのファイル（index.html・articles/*.html・固定ページ）から組み立てる。
+    """
+    today = NOW.strftime("%Y-%m-%d")
+    urls = [("", "1.0", "daily", today)]
+
+    articles_dir = os.path.join(ROOT, "articles")
+    article_files = sorted(
+        (f for f in os.listdir(articles_dir) if f.endswith(".html")), reverse=True
+    )
+    for i, f in enumerate(article_files):
+        m = re.match(r"(\d{4}-\d{2}-\d{2})", f)
+        urls.append((f"articles/{f}", f"{max(0.9 - 0.1 * i, 0.5):.1f}", "weekly", m.group(1) if m else today))
+
+    for f, pr in (("about.html", "0.4"), ("contact.html", "0.3"), ("privacy.html", "0.3"), ("terms.html", "0.3")):
+        if os.path.exists(os.path.join(ROOT, f)):
+            urls.append((f, pr, "weekly", today))
+
     body = "\n".join(
         f"""  <url>
     <loc>{BASE_URL}{p}</loc>
     <lastmod>{d}</lastmod>
-    <changefreq>{"daily" if p == "" else "weekly"}</changefreq>
+    <changefreq>{cf}</changefreq>
     <priority>{pr}</priority>
-  </url>""" for p, pr, d in urls)
+  </url>""" for p, pr, cf, d in urls)
     write("sitemap.xml", f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {body}
