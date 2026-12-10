@@ -919,7 +919,7 @@ def index_main():
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
-          <h3>【2026年12月10日】抽選まとめ更新｜キツい締切の日。SPACE JAMは今夜、ワンピOP-18も今夜。新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件</h3>
+          <h3>【2026年12月10日】抽選まとめ更新｜SPACE JAMとワンピOP-18が今夜締切、新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件</h3>
           <p>atmosの8足とツルマイ模型・イオン・ガンギなど16件が受付を終え、掲載は{total}件になりました。新規はガンプラ再販会議（12/14まで）、硯×GUNPLA RG（2027/1/4まで）、ワンピOP-16、TSUTAYA錦糸町の30th（12/12まで）、しまむらパークのポケカ5種（12/13まで）です。</p>
           <span class="more">記事を読む →</span>
         </div>
@@ -933,7 +933,7 @@ def index_main():
         <div class="article-body">
           <span class="flag">まとめ</span>
           <h3>【2026年12月8日】抽選まとめ更新｜あみあみ・DMMの大型抽選が本日終了、ガンダムベース入店抽選とSNKRSのスペースジャムが新規</h3>
-          <p>本日13:59でポケカ再販6種（あみあみ）、15:00でDMMのクリスマスホビーが締切。代わりにDMMのガンプラ再販抽選（12/9 15:00まで）、ガンダムベースの入店事前抽選（12/13まで）、SNKRSのスペースジャム、atmosの新着3足を追加し、掲載は{total}件になりました。</p>
+          <p>本日13:59でポケカ再販6種（あみあみ）、15:00でDMMのクリスマスホビーが締切。代わりにDMMのガンプラ再販抽選（12/9 15:00まで）、ガンダムベースの入店事前抽選（12/13まで）、SNKRSのスペースジャム、atmosの新着3足を追加し、掲載は29件になりました。</p>
           <span class="more">記事を読む →</span>
         </div>
       </a>
@@ -1022,7 +1022,7 @@ def index_main():
     <div class="side-box">
       <h2>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
-        今月の締切
+        締切カレンダー
       </h2>
       <ul class="cal-list">
 {cal}
