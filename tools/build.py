@@ -296,6 +296,46 @@ DETAIL = {
         need=["LivePocket会員", "運転免許証／マイナンバーカード"],
         note="本日21:30締切。1人1BOXまでで、店頭受け取りのみです。",
     ),
+    "pbandai-op16-20261214": dict(
+        short="ワンピカード「決戦の刻」BOX（OP-16）",
+        price="5,280円", price_min=5280,
+        result="12月中旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="12/8 12:00に受付開始。1BOX 5,280円・1人1個までで、締切は12/14 23:00です。",
+    ),
+    "buildersnote-saihan-20261214": dict(
+        short="ガンプラ再販会議 秋 再販抽選会（5キット）",
+        price="応募画面で確認", price_min=None,
+        result="12/17(木) 予定（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年5月以降）",
+        need=["ビルダーズノート会員", "クレジットカード"],
+        note="アプリ「ビルダーズノート」から応募。選抜選挙の参加・投票で応募口数が増えます。",
+    ),
+    "tsutaya-kinshicho-30th-20261212": dict(
+        short="ポケカ「30th CELEBRATION」BOX（TSUTAYA錦糸町）",
+        price="7,200円", price_min=7200,
+        result="12/14(月)（LivePocket）", purchase="購入 12/17 10:30〜12/20 21:00",
+        receipt="店頭購入（東京都・錦糸町）",
+        need=["LivePocket会員", "運転免許証／マイナンバーカード"],
+        note="再入荷分の抽選。1人1箱までで、シュリンクを剥がして渡します。締切は12/12 21:00です。",
+    ),
+    "shimamura-park-pokeca-20261213": dict(
+        short="しまむらパーク ポケカBOX5種",
+        price="5,280〜7,150円", price_min=5280,
+        result="12/14(月)（当選メール）", purchase="注文 12/14 12:00〜12/19 23:00",
+        receipt="自宅配送のみ（12月下旬〜1月中旬）",
+        need=["しまむらパーク会員", "アプリから応募"],
+        note="30th CELEBRATION・ハドウシーカー・ストームエメラルダ・ニンジャスピナー・ムニキスゼロ。締切は12/13 23:00です。",
+    ),
+    "pbandai-suzuri-rg-20270104": dict(
+        short="硯×GUNPLA RG ガンダムVer.2.0 墨入四宝一式",
+        price="14,300円", price_min=14300,
+        result="2027年1月上旬（未発表）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年2月）",
+        need=["プレバン会員"],
+        note="硯・墨・墨入れペン付きの限定セット。締切は2027年1月4日15:00、1人1個までです。",
+    ),
 }
 
 CATS = {
@@ -329,6 +369,10 @@ SHOP_SHORT = {
     "Nike SNKRS": "SNKRS",
     "THE GUNDAM BASE（ガンダムベース）": "ガンダムベース",
     "TSUTAYA築館店（宮城県）": "TSUTAYA築館店",
+    "プレミアムバンダイ（ホビーオンラインショップ）": "プレバン（ホビー）",
+    "ビルダーズノート（ガンダム公式アプリ）": "ビルダーズノート",
+    "TSUTAYA TRADING CARD錦糸町": "TSUTAYA錦糸町",
+    "しまむらパーク": "しまむらパーク",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -364,6 +408,11 @@ NEED_TABLE = {
     "dmm-bs-saihan-20261209": "DMMアカウント／クレジットカード",
     "gundambase-entry-20261213": "Apple ID／Googleアカウント",
     "tsutaya-tsukidate-20261208": "LivePocket会員／本人確認",
+    "pbandai-op16-20261214": "プレバン会員（バンダイナムコID）",
+    "buildersnote-saihan-20261214": "ビルダーズノート会員／クレジットカード",
+    "tsutaya-kinshicho-30th-20261212": "LivePocket会員／本人確認",
+    "shimamura-park-pokeca-20261213": "しまむらパーク会員／アプリ応募",
+    "pbandai-suzuri-rg-20270104": "プレバン会員（バンダイナムコID）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -422,6 +471,15 @@ NEED_MATRIX = [
     ("TSUTAYA築館店（宮城県）", "LivePocket会員",
      "運転免許証またはマイナンバーカード＋当選画面", "店頭購入のみ",
      "宮城県の店舗。代理購入は不可", "warn"),
+    ("ビルダーズノート（ガンダム公式アプリ）", "ビルダーズノート会員（無料）＋クレジットカード",
+     "なし（会員情報のみ）", "自宅発送（2027年5月以降）",
+     "選抜選挙の参加・投票で応募口数が増える", "ok"),
+    ("TSUTAYA TRADING CARD錦糸町", "LivePocket会員（氏名は身分証と一致）",
+     "運転免許証またはマイナンバーカード", "店頭購入のみ（東京都）",
+     "再入荷分はシュリンクを剥がして渡す", "warn"),
+    ("しまむらパーク", "しまむらパーク会員（応募はアプリのみ）",
+     "なし（会員情報のみ）", "自宅配送のみ",
+     "1点ごとの注文・ほかと同梱不可", "warn"),
 ]
 
 
@@ -553,9 +611,9 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">最新のまとめ記事（12/8更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">最新のまとめ記事（12/10更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">12月8日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-07-lottery-summary.html">12月7日のまとめ記事</a></li>
-          <li><a href="{prefix}articles/2026-12-05-lottery-summary.html">12月5日のまとめ記事</a></li>
         </ul>
       </div>
       <div>
@@ -853,14 +911,27 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
-      <a class="article-card" href="articles/2026-12-08-lottery-summary.html">
+      <a class="article-card" href="articles/2026-12-10-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">08</span>
+          <span class="day">10</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
+          <h3>【2026年12月10日】抽選まとめ更新｜キツい締切の日。SPACE JAMは今夜、ワンピOP-18も今夜。新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件</h3>
+          <p>atmosの8足とツルマイ模型・イオン・ガンギなど16件が受付を終え、掲載は{total}件になりました。新規はガンプラ再販会議（12/14まで）、硯×GUNPLA RG（2027/1/4まで）、ワンピOP-16、TSUTAYA錦糸町の30th（12/12まで）、しまむらパークのポケカ5種（12/13まで）です。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+      <a class="article-card" href="articles/2026-12-08-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">08</span>
+          <span class="num">全29件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">まとめ</span>
           <h3>【2026年12月8日】抽選まとめ更新｜あみあみ・DMMの大型抽選が本日終了、ガンダムベース入店抽選とSNKRSのスペースジャムが新規</h3>
           <p>本日13:59でポケカ再販6種（あみあみ）、15:00でDMMのクリスマスホビーが締切。代わりにDMMのガンプラ再販抽選（12/9 15:00まで）、ガンダムベースの入店事前抽選（12/13まで）、SNKRSのスペースジャム、atmosの新着3足を追加し、掲載は{total}件になりました。</p>
           <span class="more">記事を読む →</span>
@@ -964,8 +1035,9 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-08">12/08</time><span>新着7件を追加（DMMガンプラ再販抽選・ガンダムベース入店抽選・SNKRS・atmos 3足・TSUTAYA築館店）。掲載は{total}件に</span></li>
-        <li><time datetime="2026-12-08">12/08</time><span>12/8のまとめ記事を公開（本日締切2件・明日12/9の3つの締切・当選後の期限）</span></li>
+        <li><time datetime="2026-12-10">12/10</time><span>新着5件を追加（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピOP-16・TSUTAYA錦糸町・しまむらパーク）。終了16件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-10">12/10</time><span>12/10のまとめ記事を公開（本日締切3件・今週の締切・当選後の期限）</span></li>
+        <li><time datetime="2026-12-08">12/08</time><span>新着7件を追加（DMMガンプラ再販抽選・ガンダムベース入店抽選・SNKRS・atmos 3足・TSUTAYA築館店）。掲載は29件に</span></li>
         <li><time datetime="2026-12-07">12/07</time><span>新着8件を追加（あみあみ・イオンスタイル・ガンギ・ツルマイ模型・プレバン ワンピ2次・ファミマ・atmos・mita）</span></li>
         <li><time datetime="2026-12-05">12/05</time><span>新着4件を追加（atmos 2件・イトーヨーカドー・エディオン）</span></li>
         <li><time datetime="2026-12-03">12/03</time><span>新着5件を追加（魂ウェブ2件・atmos 3件）</span></li>
@@ -1052,6 +1124,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-10-lottery-summary.html", "articles/2026-12-10-lottery-summary.html",
+         "【2026年12月10日】抽選まとめ更新｜SPACE JAMとワンピOP-18が今夜締切、新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件",
+         "2026年12月10日時点で応募を受け付けている抽選18件のうち、新たに追加した5件（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピカードOP-16・TSUTAYA錦糸町の30th CELEBRATION・しまむらパークのポケカ5種）と、本日締切の3件、12月11日のatmos 3足、当選者の注文期限をまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-08-lottery-summary.html", "articles/2026-12-08-lottery-summary.html",
          "【2026年12月8日】抽選まとめ更新｜あみあみ・DMMの大型抽選が本日終了、ガンダムベース入店抽選とSNKRSのスペースジャムが新規",
          "2026年12月8日時点で応募を受け付けている抽選29件のうち、新たに追加した7件（DMMのガンプラ再販抽選・ガンダムベースの入店事前抽選・SNKRSのスペースジャム・atmos 3足・TSUTAYA築館店）と、本日締切のあみあみ・DMM、12月9日の3つの締切、当選者の注文期限をまとめました。",
@@ -1087,17 +1163,18 @@ def build_fragment_pages():
 
 def build_sitemap():
     urls = [
-        ("", "1.0", "2026-12-08"),
-        ("articles/2026-12-08-lottery-summary.html", "0.9", "2026-12-08"),
-        ("articles/2026-12-07-lottery-summary.html", "0.8", "2026-12-07"),
-        ("articles/2026-12-05-lottery-summary.html", "0.8", "2026-12-05"),
-        ("articles/2026-12-04-lottery-summary.html", "0.7", "2026-12-04"),
+        ("", "1.0", "2026-12-10"),
+        ("articles/2026-12-10-lottery-summary.html", "0.9", "2026-12-10"),
+        ("articles/2026-12-08-lottery-summary.html", "0.8", "2026-12-08"),
+        ("articles/2026-12-07-lottery-summary.html", "0.7", "2026-12-07"),
+        ("articles/2026-12-05-lottery-summary.html", "0.7", "2026-12-05"),
+        ("articles/2026-12-04-lottery-summary.html", "0.6", "2026-12-04"),
         ("articles/2026-12-03-lottery-summary.html", "0.6", "2026-12-03"),
         ("articles/2026-12-02-lottery-summary.html", "0.5", "2026-12-02"),
-        ("about.html", "0.4", "2026-12-08"),
-        ("contact.html", "0.3", "2026-12-08"),
-        ("privacy.html", "0.3", "2026-12-08"),
-        ("terms.html", "0.3", "2026-12-08"),
+        ("about.html", "0.4", "2026-12-10"),
+        ("contact.html", "0.3", "2026-12-10"),
+        ("privacy.html", "0.3", "2026-12-10"),
+        ("terms.html", "0.3", "2026-12-10"),
     ]
     body = "\n".join(
         f"""  <url>
