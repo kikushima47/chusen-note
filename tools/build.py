@@ -336,6 +336,62 @@ DETAIL = {
         need=["プレバン会員"],
         note="硯・墨・墨入れペン付きの限定セット。締切は2027年1月4日15:00、1人1個までです。",
     ),
+    "rakutenbooks-pokeca-20261214": dict(
+        short="楽天ブックス ポケカBOX7種",
+        price="6,006〜7,216円", price_min=6006,
+        result="12/25(金)10:00までにメール", purchase="購入 12/25 10:00〜12/29 23:59",
+        receipt="自宅発送（12月下旬）",
+        need=["楽天会員＋住所登録", "1世帯1名まで"],
+        note="30th CELEBRATION・ハドウシーカーなど7商品。当選は1人1点まで、支払いはカードのみ。締切は12/14 9:59です。",
+    ),
+    "tsurumai-beyond-20261214": dict(
+        short="HG RX-78-2 ガンダム [BEYOND GLOBAL]",
+        price="2,200円", price_min=2200,
+        result="締切後に当選メール", purchase="当選メールのURLから購入",
+        receipt="通販（送料730円〜）",
+        need=["ツルマイ模型の無料会員"],
+        note="会員ログインが必須。同一住所・電話番号の重複応募は無効です。締切は12/14 14:00。",
+    ),
+    "tsurumai-murasame-20261217": dict(
+        short="HG 1/144 ムラサメ改(初期生産型)",
+        price="2,970円", price_min=2970,
+        result="締切後に当選メール", purchase="当選メールのURLから購入",
+        receipt="通販（送料730円〜）",
+        need=["ツルマイ模型の無料会員"],
+        note="12月19日発売の新キット。購入URLの有効期限を過ぎると当選が無効になります。締切は12/17 14:00。",
+    ),
+    "atmos-lilyachty-20261215": dict(
+        short="Lil Yachty × NIKE US FORCE 1 MID",
+        price="21,230円", price_min=21230,
+        result="12/16(水) 9:00", purchase="発送時に決済（12/16〜12/21）",
+        receipt="自宅発送（12/16〜12/21）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="リル・ヨッティとの3度目のコラボ。当選メールは届かず、マイページの応募履歴で確認します。",
+    ),
+    "atmos-adistar-jellyfish-20261215": dict(
+        short="adidas PW ADISTAR JELLYFISH",
+        price="49,500円", price_min=49500,
+        result="12/16(水) 10:00", purchase="発送時に決済（12/16〜12/23）",
+        receipt="自宅発送（12/16〜12/23）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/12 10:00に受付開始。49,500円なので、応募時の与信枠を確認しておくと安心です。",
+    ),
+    "atmos-aj4-20261217": dict(
+        short="WMNS AIR JORDAN 4 RETRO",
+        price="32,450円", price_min=32450,
+        result="12/19(土) 9:00", purchase="発送時に決済（12/19〜12/24）",
+        receipt="自宅発送（12/19〜12/24）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="ウィメンズモデル（ブラック×ラストピンク）。12/12 9:00に受付開始、締切は12/17 8:59です。",
+    ),
+    "tamashii-kuga-20270110": dict(
+        short="S.H.Figuarts 仮面ライダークウガ 55th 4フォーム",
+        price="8,800〜36,300円", price_min=8800,
+        result="2027/1/13〜14（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年6月）",
+        need=["プレバン会員"],
+        note="TAMASHII NATION 2026の事後抽選。単品4種と4種セットで当選発表日が違います。",
+    ),
 }
 
 CATS = {
@@ -373,6 +429,7 @@ SHOP_SHORT = {
     "ビルダーズノート（ガンダム公式アプリ）": "ビルダーズノート",
     "TSUTAYA TRADING CARD錦糸町": "TSUTAYA錦糸町",
     "しまむらパーク": "しまむらパーク",
+    "楽天ブックス": "楽天ブックス",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -413,6 +470,13 @@ NEED_TABLE = {
     "tsutaya-kinshicho-30th-20261212": "LivePocket会員／本人確認",
     "shimamura-park-pokeca-20261213": "しまむらパーク会員／アプリ応募",
     "pbandai-suzuri-rg-20270104": "プレバン会員（バンダイナムコID）",
+    "rakutenbooks-pokeca-20261214": "楽天会員／住所登録・1世帯1名",
+    "tsurumai-beyond-20261214": "ツルマイ模型の会員（無料）",
+    "tsurumai-murasame-20261217": "ツルマイ模型の会員（無料）",
+    "atmos-lilyachty-20261215": "atmos会員（無料）",
+    "atmos-adistar-jellyfish-20261215": "atmos会員（無料）",
+    "atmos-aj4-20261217": "atmos会員（無料）",
+    "tamashii-kuga-20270110": "プレバン会員（バンダイナムコID）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -480,6 +544,9 @@ NEED_MATRIX = [
     ("しまむらパーク", "しまむらパーク会員（応募はアプリのみ）",
      "なし（会員情報のみ）", "自宅配送のみ",
      "1点ごとの注文・ほかと同梱不可", "warn"),
+    ("楽天ブックス", "楽天会員＋お届け先の住所登録（1世帯1名まで）",
+     "なし（会員情報のみ）", "自宅発送（宅配・ポスト投函のみ）",
+     "住所未登録・過去に購入済み・複数アカウントは無効", "heavy"),
 ]
 
 
@@ -611,9 +678,9 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">最新のまとめ記事（12/10更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">最新のまとめ記事（12/12更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">12月8日のまとめ記事</a></li>
-          <li><a href="{prefix}articles/2026-12-07-lottery-summary.html">12月7日のまとめ記事</a></li>
         </ul>
       </div>
       <div>
@@ -911,6 +978,19 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
+      <a class="article-card" href="articles/2026-12-12-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">12</span>
+          <span class="num">全{total}件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">最新まとめ</span>
+          <h3>【2026年12月12日】抽選まとめ更新｜ポケカの抽選は楽天ブックスへ、新着は仮面ライダークウガ事後抽選とツルマイ模型・atmos 3足など7件</h3>
+          <p>スペースジャムは本日SNKRSで抽選、mitaは当選発表。新規は楽天ブックスのポケカ7商品（12/14 9:59まで）、魂ウェブの仮面ライダークウガ事後抽選（2027/1/10まで）、ツルマイ模型2点、atmos 3足です。終了7件を整理し、掲載は{total}件になりました。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
       <a class="article-card" href="articles/2026-12-10-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
@@ -990,7 +1070,6 @@ def index_main():
         </div>
       </a>
     </section>
-
     <section class="section" id="about">
       <div class="about-box">
         <h2>抽選ノートについて</h2>
@@ -1035,8 +1114,9 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-10">12/10</time><span>新着5件を追加（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピOP-16・TSUTAYA錦糸町・しまむらパーク）。終了16件を整理し、掲載は{total}件に</span></li>
-        <li><time datetime="2026-12-10">12/10</time><span>12/10のまとめ記事を公開（本日締切3件・今週の締切・当選後の期限）</span></li>
+        <li><time datetime="2026-12-12">12/12</time><span>新着7件を追加（楽天ブックスのポケカ7商品・魂ウェブの仮面ライダークウガ事後抽選・ツルマイ模型2点・atmos 3足）。終了7件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-12">12/12</time><span>12/12のまとめ記事を公開（今日明日の締切・当選後の期限・今週のカレンダー）</span></li>
+        <li><time datetime="2026-12-10">12/10</time><span>新着5件を追加（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピOP-16・TSUTAYA錦糸町・しまむらパーク）。終了16件を整理</span></li>
         <li><time datetime="2026-12-08">12/08</time><span>新着7件を追加（DMMガンプラ再販抽選・ガンダムベース入店抽選・SNKRS・atmos 3足・TSUTAYA築館店）。掲載は29件に</span></li>
         <li><time datetime="2026-12-07">12/07</time><span>新着8件を追加（あみあみ・イオンスタイル・ガンギ・ツルマイ模型・プレバン ワンピ2次・ファミマ・atmos・mita）</span></li>
         <li><time datetime="2026-12-05">12/05</time><span>新着4件を追加（atmos 2件・イトーヨーカドー・エディオン）</span></li>
@@ -1124,6 +1204,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-12-lottery-summary.html", "articles/2026-12-12-lottery-summary.html",
+         "【2026年12月12日】抽選まとめ更新｜ポケカの抽選は楽天ブックスへ、新着は仮面ライダークウガ事後抽選とツルマイ模型・atmos 3足など7件",
+         "2026年12月12日時点で応募を受け付けている抽選18件のうち、新たに追加した7件（楽天ブックスのポケカ7商品・魂ウェブの仮面ライダークウガ事後抽選・ツルマイ模型2点・atmos 3足）と、今日明日で終わる3件、受付を終えた7件の当選者期限をまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-10-lottery-summary.html", "articles/2026-12-10-lottery-summary.html",
          "【2026年12月10日】抽選まとめ更新｜SPACE JAMとワンピOP-18が今夜締切、新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件",
          "2026年12月10日時点で応募を受け付けている抽選18件のうち、新たに追加した5件（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピカードOP-16・TSUTAYA錦糸町の30th CELEBRATION・しまむらパークのポケカ5種）と、本日締切の3件、12月11日のatmos 3足、当選者の注文期限をまとめました。",
