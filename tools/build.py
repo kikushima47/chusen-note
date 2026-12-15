@@ -392,6 +392,102 @@ DETAIL = {
         need=["プレバン会員"],
         note="TAMASHII NATION 2026の事後抽選。単品4種と4種セットで当選発表日が違います。",
     ),
+    "ion-pokeca-20261216": dict(
+        short="イオン ポケカ再販2種（イオンカード限定）",
+        price="5,500円／7,194円", price_min=5500,
+        result="12/23(水) 12:00頃（当選メール）", purchase="注文 12/23 12:00〜12/24 23:59",
+        receipt="自宅発送（2027/1/15以降）",
+        need=["イオンスタイル会員", "イオンカード（同一名義）"],
+        note="イオンマーク付きカードがないと応募できません。締切は12/16 23:59と短めです。",
+    ),
+    "hbst-30th-20261217": dict(
+        short="ポケカ「30th CELEBRATION」再販（ホビステ）",
+        price="7,200円", price_min=7200,
+        result="12/24(木)（LivePocket）", purchase="購入 12/28〜2027/1/7 店頭",
+        receipt="店頭購入（応募した店舗）",
+        need=["LivePocket会員", "マイナンバーカード"],
+        note="対象店舗から1店舗だけ応募できます。当選者は2BOXまで、シュリンクは外しての販売です。",
+    ),
+    "gundambase-item-20261220": dict(
+        short="ガンダムベース渋谷 アイテム抽選（クリアカラー2点）",
+        price="4,180円／6,930円", price_min=4180,
+        result="12/21(月)より順次", purchase="購入 12/26(土)・12/27(日) 店頭",
+        receipt="店頭（渋谷店ピックアップカウンター）",
+        need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
+        note="入店抽選のシステムがアイテム抽選に対応。当選すれば入店と他の商品購入もできます。",
+    ),
+    "gundambase-entry-1225-20261220": dict(
+        short="ガンダムベース 入店事前抽選（12/25・26）",
+        price="無料（入店の整理券）", price_min=None,
+        result="当選者にメール", purchase="指定の時間に来店",
+        receipt="店頭入店（購入権ではない）",
+        need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
+        note="年末の入店分。無断キャンセルで30日間当選停止になるので、行けない場合は必ずキャンセルを。",
+    ),
+    "atmos-tekken-20261217": dict(
+        short="TEKKEN 8 × NIKE「KING」コレクション",
+        price="22,000円", price_min=22000,
+        result="12/18(金) 9:00", purchase="発送時に決済（12/18〜12/23）",
+        receipt="自宅発送（12/18〜12/23）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="atmos限定の“King PE”とLow Poly“King”。トレーナーやジャケットも同時に抽選しています。",
+    ),
+    "snkrs-kylewilson-20261219": dict(
+        short="Kyle Wilson × NIKE SB AIR MAX 95",
+        price="24,200円", price_min=24200,
+        result="SNKRSアプリ内（当選者のみ）", purchase="当選案内に従って購入",
+        receipt="自宅発送",
+        need=["Nikeアカウント（SNKRS）", "日本国内在住"],
+        note="12/19 9:00からのSNKRS抽選（LEO）。受付は短時間で終わるので開始直後に申し込みます。",
+    ),
+    "pbandai-ua59bt-20261216": dict(
+        short="UNION ARENA ウマ娘 プリティーダービー BOX",
+        price="6,160円", price_min=6160,
+        result="12月中旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="1BOX（16パック）を1人1個まで。12/11発売の新弾の2027年1月発送分です。",
+    ),
+    "pbandai-fb12-20261217": dict(
+        short="DBフュージョンワールド REACH THE GOD BOX",
+        price="5,760円", price_min=5760,
+        result="12月中旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="FB12の2027年1月発送分。1BOXを1人1個までです。",
+    ),
+    "pbandai-eb05-20261220": dict(
+        short="ワンピカード Heroines Edition vol.2（2次）",
+        price="5,760円", price_min=5760,
+        result="12月下旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員", "本商品の未購入者"],
+        note="プレバンでこの商品を買ったことがある人は応募できません。1BOX 1人1個まで。",
+    ),
+    "pbandai-eb06-20261221": dict(
+        short="ワンピカード EAST BLUE BOX",
+        price="5,760円", price_min=5760,
+        result="12月下旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="12/15 12:00に受付が始まったばかり。1BOX（24パック）を1人1個までです。",
+    ),
+    "pbandai-liberty-mg-20261221": dict(
+        short="MG ガンダムリバティアストレイ レッドフレーム",
+        price="8,250円", price_min=8250,
+        result="12月下旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="12/12に一般発売されたキットの抽選販売。締切は12/21の15時です。",
+    ),
+    "tsurumai-saihan-20261221": dict(
+        short="ツルマイ模型 ガンプラ再販抽選（11キット）",
+        price="1,430〜6,050円", price_min=1430,
+        result="締切後に当選メール", purchase="当選メールのURLから購入",
+        receipt="通販（送料730円〜）",
+        need=["ツルマイ模型の無料会員"],
+        note="12/21 14:00締切。RG GP01FbやMG ウイングゼロEW Ver.Kaなど再販11点をまとめて抽選します。",
+    ),
 }
 
 CATS = {
@@ -401,6 +497,7 @@ CATS = {
     "figure": ("フィギュア", "#5b4a8c", "#ece9f6"),
     "sneaker": ("スニーカー", "#1f7a5e", "#e3f2ec"),
     "fukubukuro": ("福袋", "#9c7418", "#fbf2d9"),
+    "tcg-other": ("その他トレカ", "#6f5b3e", "#f4efe4"),
 }
 
 # サイドバー・カレンダーで使う短い店舗名
@@ -477,6 +574,18 @@ NEED_TABLE = {
     "atmos-adistar-jellyfish-20261215": "atmos会員（無料）",
     "atmos-aj4-20261217": "atmos会員（無料）",
     "tamashii-kuga-20270110": "プレバン会員（バンダイナムコID）",
+    "ion-pokeca-20261216": "イオンスタイル会員／イオンカード（同一名義）",
+    "hbst-30th-20261217": "LivePocket会員／マイナンバーカード",
+    "gundambase-item-20261220": "Apple ID／Googleアカウント",
+    "gundambase-entry-1225-20261220": "Apple ID／Googleアカウント",
+    "atmos-tekken-20261217": "atmos会員（無料）",
+    "snkrs-kylewilson-20261219": "Nikeアカウント（SNKRS）",
+    "pbandai-ua59bt-20261216": "プレバン会員（バンダイナムコID）",
+    "pbandai-fb12-20261217": "プレバン会員（バンダイナムコID）",
+    "pbandai-eb05-20261220": "プレバン会員／本商品の未購入者",
+    "pbandai-eb06-20261221": "プレバン会員（バンダイナムコID）",
+    "pbandai-liberty-mg-20261221": "プレバン会員（バンダイナムコID）",
+    "tsurumai-saihan-20261221": "ツルマイ模型の会員（無料）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -678,7 +787,8 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">最新のまとめ記事（12/12更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">最新のまとめ記事（12/15更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">12月12日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">12月8日のまとめ記事</a></li>
         </ul>
@@ -978,14 +1088,27 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
-      <a class="article-card" href="articles/2026-12-12-lottery-summary.html">
+      <a class="article-card" href="articles/2026-12-15-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">12</span>
+          <span class="day">15</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
+          <h3>【2026年12月15日】抽選まとめ更新｜年末のポケカはイオン・ホビステ、ガンプラはガンダムベースのアイテム抽選へ。新着はプレバンのトレカ4点とTEKKEN×NIKEなど12件</h3>
+          <p>イオンはポケカ2商品が12/16 23:59まで、ホビステの30th CELEBRATION再販は12/17 23:59まで。新規はプレバンのUNION ARENA・DB・ワンピ2点とMGリバティアストレイ、ガンダムベース渋谷のアイテム抽選と12/25・26の入店抽選、atmosのTEKKEN×NIKE、SNKRSのAir Max 95、ツルマイ模型の再販11キットなど12件。終了9件を整理し、掲載は{total}件になりました。</p>
+          <span class="more">記事を読む →</span>
+        </div>
+      </a>
+      <a class="article-card" href="articles/2026-12-12-lottery-summary.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">12</span>
+          <span class="num">全18件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">まとめ</span>
           <h3>【2026年12月12日】抽選まとめ更新｜ポケカの抽選は楽天ブックスへ、新着は仮面ライダークウガ事後抽選とツルマイ模型・atmos 3足など7件</h3>
           <p>スペースジャムは本日SNKRSで抽選、mitaは当選発表。新規は楽天ブックスのポケカ7商品（12/14 9:59まで）、魂ウェブの仮面ライダークウガ事後抽選（2027/1/10まで）、ツルマイ模型2点、atmos 3足です。終了7件を整理し、掲載は{total}件になりました。</p>
           <span class="more">記事を読む →</span>
@@ -995,7 +1118,7 @@ def index_main():
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
           <span class="day">10</span>
-          <span class="num">全{total}件</span>
+          <span class="num">全18件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ</span>
@@ -1114,6 +1237,8 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
+        <li><time datetime="2026-12-15">12/15</time><span>新着12件を追加（イオンのポケカ2商品・ホビステの30th再販・ガンダムベース渋谷のアイテム抽選と入店抽選・atmosのTEKKEN×NIKE・SNKRSのAir Max 95・プレバンのトレカ4点とMGリバティアストレイ・ツルマイ模型の再販11キット）。終了9件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-15">12/15</time><span>12/15のまとめ記事を公開（年末の締切・当選後の期限・今週のカレンダー・一番くじ）</span></li>
         <li><time datetime="2026-12-12">12/12</time><span>新着7件を追加（楽天ブックスのポケカ7商品・魂ウェブの仮面ライダークウガ事後抽選・ツルマイ模型2点・atmos 3足）。終了7件を整理し、掲載は{total}件に</span></li>
         <li><time datetime="2026-12-12">12/12</time><span>12/12のまとめ記事を公開（今日明日の締切・当選後の期限・今週のカレンダー）</span></li>
         <li><time datetime="2026-12-10">12/10</time><span>新着5件を追加（ガンプラ再販会議 秋 再販抽選会・硯×GUNPLA RG・ワンピOP-16・TSUTAYA錦糸町・しまむらパーク）。終了16件を整理</span></li>
@@ -1204,6 +1329,10 @@ def build_fragment_pages():
          f"ページが見つかりません｜{SITE}",
          "お探しのページは見つかりませんでした。抽選一覧はトップページからご覧いただけます。",
          "", "website", ""),
+        ("articles/2026-12-15-lottery-summary.html", "articles/2026-12-15-lottery-summary.html",
+         "【2026年12月15日】抽選まとめ更新｜年末のポケカはイオン・ホビステ、ガンプラはガンダムベースのアイテム抽選へ。新着はプレバンのトレカ4点とTEKKEN×NIKEなど12件",
+         "2026年12月15日時点で応募を受け付けている抽選21件のうち、新たに追加した12件（イオンのポケカ再販・ホビーステーションの30th CELEBRATION・ガンダムベース渋谷のアイテム抽選と12/25・26の入店抽選・atmosのTEKKEN×NIKE・SNKRSのAir Max 95・プレバンのトレカ4点とMGリバティアストレイ・ツルマイ模型の再販11キット）と、今日明日で終わる4件、受付を終えた9件の当選者期限をまとめました。",
+         "../", "article", ""),
         ("articles/2026-12-12-lottery-summary.html", "articles/2026-12-12-lottery-summary.html",
          "【2026年12月12日】抽選まとめ更新｜ポケカの抽選は楽天ブックスへ、新着は仮面ライダークウガ事後抽選とツルマイ模型・atmos 3足など7件",
          "2026年12月12日時点で応募を受け付けている抽選18件のうち、新たに追加した7件（楽天ブックスのポケカ7商品・魂ウェブの仮面ライダークウガ事後抽選・ツルマイ模型2点・atmos 3足）と、今日明日で終わる3件、受付を終えた7件の当選者期限をまとめました。",
