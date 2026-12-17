@@ -424,6 +424,14 @@ DETAIL = {
         need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
         note="年末の入店分。無断キャンセルで30日間当選停止になるので、行けない場合は必ずキャンセルを。",
     ),
+    "atmos-dtproto-20261224": dict(
+        short="NIKE AIR DT PROTO '92",
+        price="22,550円", price_min=22550,
+        result="12/26(土) 9:00", purchase="発送 12/26(土)〜12/31(木)",
+        receipt="自宅発送（12/26〜12/31）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/16 18:00に受付開始。当選メールは届かず、マイページの抽選応募履歴で確認します。",
+    ),
     "atmos-tekken-20261217": dict(
         short="TEKKEN 8 × NIKE「KING」コレクション",
         price="22,000円", price_min=22000,
@@ -578,6 +586,7 @@ NEED_TABLE = {
     "hbst-30th-20261217": "LivePocket会員／マイナンバーカード",
     "gundambase-item-20261220": "Apple ID／Googleアカウント",
     "gundambase-entry-1225-20261220": "Apple ID／Googleアカウント",
+    "atmos-dtproto-20261224": "atmos会員（無料）",
     "atmos-tekken-20261217": "atmos会員（無料）",
     "snkrs-kylewilson-20261219": "Nikeアカウント（SNKRS）",
     "pbandai-ua59bt-20261216": "プレバン会員（バンダイナムコID）",
@@ -787,7 +796,8 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">最新のまとめ記事（12/15更新）</a></li>
+          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/17更新）</a></li>
+          <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">12月15日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">12月12日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-08-lottery-summary.html">12月8日のまとめ記事</a></li>
@@ -1088,16 +1098,30 @@ def index_main():
         </h2>
         <p>抽選の探し方から当選後の流れまで</p>
       </div>
+      <a class="article-card" href="articles/latest.html">
+        <div class="article-thumb" aria-hidden="true">
+          <span class="ym">2026 / 12</span>
+          <span class="day">17</span>
+          <span class="num">全{total}件</span>
+        </div>
+        <div class="article-body">
+          <span class="flag">最新まとめ（毎回更新）</span>
+          <h3>最新の抽選まとめ｜2026年12月17日更新：受付終了8件を整理し、atmosのNIKE AIR DT PROTO '92を追加。今夜はプレバンFB12とホビステの30thが締切</h3>
+          <p>固定URLの最新まとめページです。更新のたびにこのページを上書きし、本文の先頭に「2026-12-17更新：…」と今回の変更を1行で残しています。今夜はプレバンFB12（23:00）とホビーステーションの30th CELEBRATION再販（23:59）、週末はSNKRSのSB Air Max 95（12/19）とガンダムベース・エディオン・プレバン（12/20〜21）が続きます。</p>
+          <span class="more">最新まとめを読む →</span>
+        </div>
+      </a>
+      <p class="table-note" style="margin:-2px 0 14px">※最新まとめは固定URL（<code>articles/latest.html</code>）で毎回上書き更新しています。日付ごとの記録は下のアーカイブに残しています。</p>
       <a class="article-card" href="articles/2026-12-15-lottery-summary.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
           <span class="day">15</span>
-          <span class="num">全{total}件</span>
+          <span class="num">全21件</span>
         </div>
         <div class="article-body">
-          <span class="flag">最新まとめ</span>
+          <span class="flag">アーカイブ</span>
           <h3>【2026年12月15日】抽選まとめ更新｜年末のポケカはイオン・ホビステ、ガンプラはガンダムベースのアイテム抽選へ。新着はプレバンのトレカ4点とTEKKEN×NIKEなど12件</h3>
-          <p>イオンはポケカ2商品が12/16 23:59まで、ホビステの30th CELEBRATION再販は12/17 23:59まで。新規はプレバンのUNION ARENA・DB・ワンピ2点とMGリバティアストレイ、ガンダムベース渋谷のアイテム抽選と12/25・26の入店抽選、atmosのTEKKEN×NIKE、SNKRSのAir Max 95、ツルマイ模型の再販11キットなど12件。終了9件を整理し、掲載は{total}件になりました。</p>
+          <p>イオンはポケカ2商品が12/16 23:59まで、ホビステの30th CELEBRATION再販は12/17 23:59まで。新規はプレバンのUNION ARENA・DB・ワンピ2点とMGリバティアストレイ、ガンダムベース渋谷のアイテム抽選と12/25・26の入店抽選、atmosのTEKKEN×NIKE、SNKRSのAir Max 95、ツルマイ模型の再販11キットなど12件。終了9件を整理し、掲載は21件になりました。</p>
           <span class="more">記事を読む →</span>
         </div>
       </a>
@@ -1237,7 +1261,9 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-15">12/15</time><span>新着12件を追加（イオンのポケカ2商品・ホビステの30th再販・ガンダムベース渋谷のアイテム抽選と入店抽選・atmosのTEKKEN×NIKE・SNKRSのAir Max 95・プレバンのトレカ4点とMGリバティアストレイ・ツルマイ模型の再販11キット）。終了9件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-17">12/17</time><span>新着1件を追加（atmosのNIKE AIR DT PROTO '92・12/24 8:59締切）。受付終了8件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-17">12/17</time><span>最新まとめを固定URL（articles/latest.html）に移し、12/17版へ上書き更新（更新行を本文先頭に明記）</span></li>
+        <li><time datetime="2026-12-15">12/15</time><span>新着12件を追加（イオンのポケカ2商品・ホビステの30th再販・ガンダムベース渋谷のアイテム抽選と入店抽選・atmosのTEKKEN×NIKE・SNKRSのAir Max 95・プレバンのトレカ4点とMGリバティアストレイ・ツルマイ模型の再販11キット）。終了9件を整理</span></li>
         <li><time datetime="2026-12-15">12/15</time><span>12/15のまとめ記事を公開（年末の締切・当選後の期限・今週のカレンダー・一番くじ）</span></li>
         <li><time datetime="2026-12-12">12/12</time><span>新着7件を追加（楽天ブックスのポケカ7商品・魂ウェブの仮面ライダークウガ事後抽選・ツルマイ模型2点・atmos 3足）。終了7件を整理し、掲載は{total}件に</span></li>
         <li><time datetime="2026-12-12">12/12</time><span>12/12のまとめ記事を公開（今日明日の締切・当選後の期限・今週のカレンダー）</span></li>
@@ -1309,6 +1335,10 @@ def build_index():
 def build_fragment_pages():
     pages = [
         # (fragment, out, title, desc, prefix, og_type, active)
+        ("articles/latest.html", "articles/latest.html",
+         "最新の抽選まとめ（2026年12月17日更新）｜抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
+         "2026年12月17日更新：受付を終えた8件を整理し、atmosのNIKE AIR DT PROTO '92を追加。応募できる抽選は14件です。今夜のプレバンFB12・ホビステの30thから、週末のSNKRS・ガンダムベース・エディオン・プレバンまで、締切・結果発表・購入期限をまとめています。このページは固定URLで毎回上書き更新しています。",
+         "../", "article", ""),
         ("about.html", "about.html",
          f"サイトについて・編集方針｜{SITE}",
          "抽選ノートの運営方針、情報の確認方法、編集方針、免責事項についてまとめています。",
@@ -1383,13 +1413,17 @@ def build_sitemap():
     today = NOW.strftime("%Y-%m-%d")
     urls = [("", "1.0", "daily", today)]
 
+    # 固定URLの最新まとめは、常に最新版へ上書きしているので優先度を高く固定する
+    if os.path.exists(os.path.join(ROOT, "articles", "latest.html")):
+        urls.append(("articles/latest.html", "0.9", "daily", today))
+
     articles_dir = os.path.join(ROOT, "articles")
     article_files = sorted(
-        (f for f in os.listdir(articles_dir) if f.endswith(".html")), reverse=True
+        (f for f in os.listdir(articles_dir) if f.endswith(".html") and f != "latest.html"), reverse=True
     )
     for i, f in enumerate(article_files):
         m = re.match(r"(\d{4}-\d{2}-\d{2})", f)
-        urls.append((f"articles/{f}", f"{max(0.9 - 0.1 * i, 0.5):.1f}", "weekly", m.group(1) if m else today))
+        urls.append((f"articles/{f}", f"{max(0.8 - 0.1 * i, 0.3):.1f}", "yearly", m.group(1) if m else today))
 
     for f, pr in (("about.html", "0.4"), ("contact.html", "0.3"), ("privacy.html", "0.3"), ("terms.html", "0.3")):
         if os.path.exists(os.path.join(ROOT, f)):

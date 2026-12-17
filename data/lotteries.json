@@ -1,612 +1,418 @@
 {
- "site": "抽選ノート",
- "generated_at": "2026-12-15T17:00:00+09:00",
- "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
- "lotteries": [
-  {
-   "id": "atmos-nb991-20261216",
-   "shop": "atmos",
-   "shop_url": "https://www.atmos-tokyo.com/raffles",
-   "entry_url": "https://www.atmos-tokyo.com/raffles/bmbu7r72",
-   "category": "sneaker",
-   "title": "New Balance M991LK1",
-   "price_jpy": [
-    46200
-   ],
-   "apply_start": "2026-12-08T10:00+09:00",
-   "apply_end": "2026-12-16T08:59+09:00",
-   "result_at": "2026-12-17T00:00+09:00",
-   "purchase_end": null,
-   "ship_note": "当選後の案内に従って発送",
-   "receipt": "自宅発送",
-   "requirements": [
-    "atmos会員（無料）",
-    "日本国内在住"
-   ],
-   "cautions": [
-    "公式の抽選一覧に受付開始日の記載なし（12/8時点で受付中）",
-    "締切は12/16 8:59、発表は12/17 0:00"
-   ],
-   "verified_at": "2026-12-12T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-op17-20261216",
-   "shop": "プレミアムバンダイ",
-   "shop_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
-   "entry_url": "https://p-bandai.jp/carddas/a0008/b0003/onepiececard/list-pa20-n0/",
-   "category": "onepiece-card",
-   "title": "ONE PIECEカードゲーム ブースターパック「世界最強の戦士」BOX（4次落選者向けの再抽選）",
-   "price_jpy": [
-    5760
-   ],
-   "apply_start": "2026-12-03T12:00+09:00",
-   "apply_end": "2026-12-16T23:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月中旬（当選者のみ自動配信）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）",
-    "4次（2026年12月発送分）の落選者で、本商品を未購入の方"
-   ],
-   "cautions": [
-    "4次で当選した人・購入済みの人は応募できない",
-    "1人1個（1BOX＝24パック）まで",
-    "クーポン・プレミアムポイントは利用不可"
-   ],
-   "verified_at": "2026-12-04T17:20:00+09:00"
-  },
-  {
-   "id": "atmos-asics-20261217",
-   "shop": "atmos",
-   "shop_url": "https://www.atmos-tokyo.com/raffles",
-   "entry_url": "https://www.atmos-tokyo.com/lp/asics-gel-tokyo",
-   "category": "sneaker",
-   "title": "asics GEL-TOKYO（atmos別注）",
-   "price_jpy": [
-    24970
-   ],
-   "apply_start": "2026-12-04T15:00+09:00",
-   "apply_end": "2026-12-17T08:59+09:00",
-   "result_at": "2026-12-18T10:00+09:00",
-   "purchase_end": null,
-   "release_date": "2026-12-18",
-   "ship_note": "2026/12/18〜12/25 発送",
-   "receipt": "自宅発送",
-   "requirements": [
-    "atmos会員（無料）",
-    "日本国内在住"
-   ],
-   "cautions": [
-    "BLACK・MOCHA・SLATE・DUSTED BROWNの4色",
-    "12/18にatmos千駄ヶ谷店で発売イベントあり",
-    "当選メールなし＝マイページの抽選応募履歴で確認"
-   ],
-   "verified_at": "2026-12-12T17:00:00+09:00"
-  },
-  {
-   "id": "edion-20261220",
-   "shop": "エディオンネットショップ",
-   "shop_url": "https://www.edion.com/",
-   "entry_url": "https://edion-cp.com/edionnet010312",
-   "category": "fukubukuro",
-   "title": "エンタメ福袋 抽選販売（ポケカ スペシャルセット①②／ガンプラMGSD／BEYBLADE X／DQ40周年／仮面ライダー 全7種）",
-   "price_jpy": [
-    35800,
-    13530,
-    16000,
-    14850,
-    19780,
-    11080
-   ],
-   "apply_start": "2026-11-25T10:00+09:00",
-   "apply_end": "2026-12-20T23:59+09:00",
-   "result_at": "2026-12-25T00:00+09:00",
-   "purchase_end": "2026-12-27T23:59+09:00",
-   "ship_note": "2027年1月3日以降",
-   "receipt": "自宅発送・事前決済",
-   "requirements": [
-    "エディオン各種会員",
-    "2026/1/1〜12/20にネットショップで税込5,000円以上の購入履歴",
-    "SMS認証"
-   ],
-   "cautions": [
-    "当選連絡はSMSのみ",
-    "ポケカはシュリンクなしで発送",
-    "複数応募・転売目的は全応募無効"
-   ],
-   "verified_at": "2026-12-04T17:20:00+09:00"
-  },
-  {
-   "id": "tamashii-20270103",
-   "shop": "魂ウェブ商店（プレミアムバンダイ）",
-   "shop_url": "https://tamashiiweb.com/item/16273/",
-   "entry_url": "https://tamashiiweb.com/item/16273/",
-   "category": "figure",
-   "title": "METAL BUILD ガンダムキュリオス【2次：2027年7月発送分】（抽選販売）",
-   "price_jpy": [
-    38500
-   ],
-   "apply_start": "2026-11-14T17:00+09:00",
-   "apply_end": "2027-01-03T23:00+09:00",
-   "result_at": null,
-   "result_note": "2027年1月上旬",
-   "purchase_end": null,
-   "ship_note": "2027年7月発送予定",
-   "receipt": "自宅発送",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1人1個まで",
-    "1次（2027年6月発送分）の購入者は応募不可",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
-   ],
-   "verified_at": "2026-12-04T17:20:00+09:00"
-  },
-  {
-   "id": "pbandai-suzuri-rg-20270104",
-   "shop": "プレミアムバンダイ（ホビーオンラインショップ）",
-   "shop_url": "https://p-bandai.jp/",
-   "entry_url": "https://p-bandai.jp/item/item-1000262237/",
-   "category": "gunpla",
-   "title": "硯×GUNPLA RG 1/144 RX-78-2 ガンダムVer.2.0 墨入四宝一式（抽選販売）",
-   "price_jpy": [
-    14300
-   ],
-   "apply_start": "2026-12-08T12:00+09:00",
-   "apply_end": "2027-01-04T15:00+09:00",
-   "result_at": null,
-   "result_note": "2027年1月上旬（当選者のみメール）",
-   "purchase_end": null,
-   "ship_note": "2027年2月発送予定",
-   "receipt": "自宅発送",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1人1個まで",
-    "決済はクレジットカード前払い・プレバンPay（応募時払い）・ペイディ",
-    "クーポン・プレミアムポイントは使用不可",
-    "店頭では購入できない（プレバン限定）"
-   ],
-   "verified_at": "2026-12-10T17:20:00+09:00"
-  },
-  {
-   "id": "tsurumai-murasame-20261217",
-   "shop": "ツルマイ模型",
-   "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
-   "entry_url": "https://tsurumai-hobby.jp/store/form/lottery/4580886845286",
-   "category": "gunpla",
-   "title": "HG 1/144 ムラサメ改(初期生産型)（会員限定抽選）",
-   "price_jpy": [
-    2970
-   ],
-   "apply_start": "2026-12-11T14:00+09:00",
-   "apply_end": "2026-12-17T14:00+09:00",
-   "result_at": null,
-   "result_note": "締切後に抽選、当選者のみメール",
-   "purchase_end": null,
-   "ship_note": "当選メールの購入URLから注文（送料730円〜）",
-   "receipt": "通販（自宅発送）",
-   "requirements": [
-    "ツルマイ模型の無料会員（ログインして応募）"
-   ],
-   "cautions": [
-    "2026年12月19日発売の新キット",
-    "先着順ではない。応募は1商品につき1回まで",
-    "同一住所・電話番号からの重複応募は無効",
-    "当選メールの購入URLの有効期限を過ぎると当選が無効"
-   ],
-   "verified_at": "2026-12-12T17:00:00+09:00"
-  },
-  {
-   "id": "atmos-aj4-20261217",
-   "shop": "atmos",
-   "shop_url": "https://www.atmos-tokyo.com/raffles",
-   "entry_url": "https://www.atmos-tokyo.com/raffles/h3zludb1",
-   "category": "sneaker",
-   "title": "JORDAN BRAND WMNS AIR JORDAN 4 RETRO（ブラック×ラストピンク）",
-   "price_jpy": [
-    32450
-   ],
-   "apply_start": "2026-12-12T09:00+09:00",
-   "apply_end": "2026-12-17T08:59+09:00",
-   "result_at": "2026-12-19T09:00+09:00",
-   "purchase_end": null,
-   "ship_note": "2026/12/19〜12/24 発送予定",
-   "receipt": "自宅発送",
-   "requirements": [
-    "atmos会員（無料）",
-    "日本国内在住"
-   ],
-   "cautions": [
-    "ウィメンズモデル（\"Thunder\"を思わせるブラック×ラストピンク）",
-    "当選メールは届かない。マイページの抽選応募履歴で確認",
-    "締切は12/17 8:59、発表は12/19 9:00"
-   ],
-   "verified_at": "2026-12-12T17:00:00+09:00"
-  },
-  {
-   "id": "tamashii-kuga-20270110",
-   "shop": "魂ウェブ商店（プレミアムバンダイ）",
-   "shop_url": "https://tamashiiweb.com/",
-   "entry_url": "https://tamashiiweb.com/item/?twid=16305,16306,16307,16308",
-   "category": "figure",
-   "title": "S.H.Figuarts（真骨彫製法）仮面ライダークウガ 仮面ライダー55th Anniversary Ver.（マイティ／ドラゴン／ペガサス／タイタン・4種セット）事後抽選販売",
-   "price_jpy": [
-    36300,
-    9900,
-    8800
-   ],
-   "apply_start": "2026-12-11T16:00+09:00",
-   "apply_end": "2027-01-10T23:00+09:00",
-   "result_at": null,
-   "result_note": "4種セットは2027/1/13、単品は2027/1/14（当選者のみメール）",
-   "purchase_end": null,
-   "ship_note": "2027年6月発送予定",
-   "receipt": "自宅発送",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "TAMASHII NATION 2026で販売された4フォームの事後抽選",
-    "価格はマイティ9,900円／ドラゴン・ペガサス・タイタン各8,800円／4種セット36,300円（送料・手数料別）",
-    "申込数量の制限は商品ページで確認",
-    "決済はクレジットカード前払い・プレバンPay（応募時払い）・ペイディ"
-   ],
-   "verified_at": "2026-12-12T17:00:00+09:00"
-  },
-  {
-   "id": "ion-pokeca-20261216",
-   "shop": "イオンスタイルオンライン",
-   "shop_url": "https://aeonretail.com/",
-   "entry_url": "https://aeonretail.com/",
-   "category": "pokemon-card",
-   "title": "ポケカ MEGA 再販抽選（30th CELEBRATION 20パックセット／スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー）",
-   "price_jpy": [
-    7194,
-    5500
-   ],
-   "apply_start": "2026-12-15T11:00+09:00",
-   "apply_end": "2026-12-16T23:59+09:00",
-   "result_at": "2026-12-23T12:00+09:00",
-   "purchase_end": "2026-12-24T23:59+09:00",
-   "ship_note": "2027年1月15日以降順次出荷（日時指定・店舗受取不可）",
-   "receipt": "自宅発送",
-   "requirements": [
-    "イオンスタイルオンライン会員",
-    "応募者・注文者と同一名義のイオンマーク付きクレジットカード"
-   ],
-   "cautions": [
-    "1商品につき1世帯・同一住所で1回、各1点まで",
-    "デビット・プリペイドカードは不可",
-    "当選発表前の登録メール変更は応募無効",
-    "同じ応募ページにワンピカード「神の支配」再販（5,755.20円）もある"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "hbst-30th-20261217",
-   "shop": "ホビーステーション",
-   "shop_url": "https://www.hbst.net/",
-   "entry_url": "https://livepocket.jp/e/4b2ri",
-   "category": "pokemon-card",
-   "title": "ポケカ MEGA 拡張パック「30th CELEBRATION」（再販）抽選販売",
-   "price_jpy": [
-    7200
-   ],
-   "apply_start": "2026-12-15T12:00+09:00",
-   "apply_end": "2026-12-17T23:59+09:00",
-   "result_at": null,
-   "result_note": "2026年12月24日(木)（LivePocketの当選画面・メール）",
-   "purchase_end": null,
-   "purchase_start": "2026-12-28T00:00+09:00",
-   "ship_note": "店頭受け取り（12/28〜2027/1/7）",
-   "receipt": "店頭購入（応募した店舗）",
-   "requirements": [
-    "LivePocket会員（氏名はマイナンバーカードと一致させる）",
-    "マイナンバーカード（購入時に提示）",
-    "対象店舗の中から1店舗のみ応募可"
-   ],
-   "cautions": [
-    "当選者は各2BOXまで購入できる",
-    "シュリンクを外しての販売（外箱は回収）",
-    "店頭購入のみ・郵送不可",
-    "同一商品の複数回・複数アカウントの応募は無効",
-    "購入期間の時刻は公式案内に記載なし（12/28〜2027/1/7）"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "gundambase-item-20261220",
-   "shop": "THE GUNDAM BASE（ガンダムベース）",
-   "shop_url": "https://www.gundam-base.net/",
-   "entry_url": "https://www.gundam-base.net/admission-limit/83202.html",
-   "category": "gunpla",
-   "title": "アイテム抽選：RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0［クリアカラー］／MG 1/100 ガンダムベース限定 ガンダムヴィダール［クリアカラー］（渋谷店）",
-   "price_jpy": [
-    4180,
-    6930
-   ],
-   "apply_start": "2026-12-14T18:00+09:00",
-   "apply_end": "2026-12-20T23:59+09:00",
-   "result_at": null,
-   "result_note": "2026年12月21日(月)より順次（メール・申込履歴）",
-   "purchase_end": null,
-   "purchase_start": "2026-12-26T00:00+09:00",
-   "ship_note": "店頭受け取り（12/26(土)・12/27(日)の当選日時）",
-   "receipt": "店頭（渋谷店内ピックアップカウンター）",
-   "requirements": [
-    "Apple IDまたはGoogleアカウント（入店抽選システム）",
-    "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
-   ],
-   "cautions": [
-    "アイテム抽選券に入店抽選券が含まれる（当選すれば入店・他の商品も購入可）",
-    "この抽選ではキャンセル整理券の運用なし",
-    "無断キャンセルは翌日から30日間、当選資格がなくなる",
-    "当選した日時に来店できないと当選は無効",
-    "対象店舗はガンダムベース渋谷店のみ"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "gundambase-entry-1225-20261220",
-   "shop": "THE GUNDAM BASE（ガンダムベース）",
-   "shop_url": "https://www.gundam-base.net/satellite/23794.html",
-   "entry_url": "https://www.gundam-base-entry.net/login",
-   "category": "gunpla",
-   "title": "入店事前抽選（12/25(金)・26(土)入店分／サテライト名古屋・京都・仙台・広島・金沢ほか）",
-   "price_jpy": null,
-   "apply_start": "2026-12-14T18:00+09:00",
-   "apply_end": "2026-12-20T23:59+09:00",
-   "result_at": null,
-   "result_note": "当選者にメール（@mail.gundam-base-entry.net）／申込履歴で確認",
-   "purchase_end": null,
-   "ship_note": "指定された日時に来店",
-   "receipt": "店頭入店（商品の購入権ではない）",
-   "requirements": [
-    "Apple IDまたはGoogleアカウント（入店事前抽選システム）",
-    "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
-   ],
-   "cautions": [
-    "商品の購入権ではなく「入店の整理券」",
-    "各店の営業案内の日程が正（12/14 18:00〜12/20 23:59は予定）",
-    "申込者本人のみ入店可（代理入店不可）",
-    "無断キャンセルは翌日から30日間、当選資格がなくなる",
-    "キャンセル枠は当日、WEB整理券として開放される場合あり"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "atmos-tekken-20261217",
-   "shop": "atmos",
-   "shop_url": "https://www.atmos-tokyo.com/raffles",
-   "entry_url": "https://www.atmos-tokyo.com/lp/nike-tekken-king-collection",
-   "category": "sneaker",
-   "title": "TEKKEN 8 × NIKE「KING」COLLECTION（Air Max 1 \"King PE\"／Air Max 1 Low Poly \"King\"）",
-   "price_jpy": [
-    22000
-   ],
-   "apply_start": "2026-12-14T09:00+09:00",
-   "apply_end": "2026-12-17T08:59+09:00",
-   "result_at": "2026-12-18T09:00+09:00",
-   "purchase_end": null,
-   "ship_note": "2026/12/18〜12/23 発送予定",
-   "receipt": "自宅発送（12/18〜12/23）",
-   "requirements": [
-    "atmos会員（無料）",
-    "日本国内在住"
-   ],
-   "cautions": [
-    "atmos限定の\"King PE\"と、一部店舗限定のLow Poly \"King\"（各22,000円）",
-    "ジャケット26,070円・パンツ23,760円などアパレルも同時抽選",
-    "当選メールは届かない。マイページの抽選応募履歴で確認",
-    "締切は12/17 8:59、発表は12/18 9:00"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "snkrs-kylewilson-20261219",
-   "shop": "Nike SNKRS",
-   "shop_url": "https://www.nike.com/jp/launch",
-   "entry_url": "https://www.nike.com/jp/launch",
-   "category": "sneaker",
-   "title": "Kyle Wilson × NIKE SB AIR MAX 95 \"Black/Stadium Green\"",
-   "price_jpy": [
-    24200
-   ],
-   "apply_start": "2026-12-19T09:00+09:00",
-   "apply_end": "2026-12-19T09:30+09:00",
-   "result_at": null,
-   "result_note": "SNKRSアプリ内で結果を確認（当選者のみ購入可）",
-   "purchase_end": null,
-   "ship_note": "当選案内に従って発送",
-   "receipt": "自宅発送",
-   "requirements": [
-    "Nikeアカウント（SNKRSアプリ）",
-    "日本国内在住"
-   ],
-   "cautions": [
-    "SNKRSの抽選（LEO）は12/19 9:00から。受付は短時間で終わる",
-    "受付の開始・終了時刻はSNKRSの表示で確認",
-    "スケートショップでは12/15に発売済み",
-    "購入は1人1点まで"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-ua59bt-20261216",
-   "shop": "プレミアムバンダイ（バンダイカードショップ）",
-   "shop_url": "https://p-bandai.jp/carddas/",
-   "entry_url": "https://p-bandai.jp/item/item-1000262791/",
-   "category": "tcg-other",
-   "title": "UNION ARENA ブースターパック ウマ娘 プリティーダービー【UA59BT】BOX（抽選販売）",
-   "price_jpy": [
-    6160
-   ],
-   "apply_start": "2026-12-10T11:00+09:00",
-   "apply_end": "2026-12-16T23:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月中旬（当選者のみ通知）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送（2027年1月）",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1BOX（16パック）を1人1個まで",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
-    "クーポン・プレミアムポイントは使用不可"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-fb12-20261217",
-   "shop": "プレミアムバンダイ（バンダイカードショップ）",
-   "shop_url": "https://p-bandai.jp/carddas/",
-   "entry_url": "https://p-bandai.jp/item/item-1000262775/",
-   "category": "tcg-other",
-   "title": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック REACH THE GOD【FB12】BOX（2027年1月発送分・抽選販売）",
-   "price_jpy": [
-    5760
-   ],
-   "apply_start": "2026-12-11T12:00+09:00",
-   "apply_end": "2026-12-17T23:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月中旬（当選者のみ通知）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送（2027年1月）",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1BOXを1人1個まで",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
-    "クーポン・プレミアムポイントは使用不可"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-eb05-20261220",
-   "shop": "プレミアムバンダイ（バンダイカードショップ）",
-   "shop_url": "https://p-bandai.jp/carddas/",
-   "entry_url": "https://p-bandai.jp/item/item-1000262943/",
-   "category": "onepiece-card",
-   "title": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】BOX（2次抽選・2027年1月発送分）",
-   "price_jpy": [
-    5760
-   ],
-   "apply_start": "2026-12-14T12:00+09:00",
-   "apply_end": "2026-12-20T23:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月下旬（当選者のみ自動送信）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送（2027年1月）",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）",
-    "プレバンで本商品を購入したことがない方"
-   ],
-   "cautions": [
-    "プレバンで購入済みの人は応募できない",
-    "1BOX（24パック）を1人1個まで",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-eb06-20261221",
-   "shop": "プレミアムバンダイ（バンダイカードショップ）",
-   "shop_url": "https://p-bandai.jp/carddas/",
-   "entry_url": "https://p-bandai.jp/item/item-1000262950/",
-   "category": "onepiece-card",
-   "title": "ONE PIECEカードゲーム エクストラブースター EAST BLUE【EB-06】BOX（抽選販売）",
-   "price_jpy": [
-    5760
-   ],
-   "apply_start": "2026-12-15T12:00+09:00",
-   "apply_end": "2026-12-21T23:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月下旬（当選者のみ自動送信）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送（2027年1月）",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1BOX（24パック）を1人1個まで",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
-    "クーポン・プレミアムポイントは使用不可"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "pbandai-liberty-mg-20261221",
-   "shop": "プレミアムバンダイ（ガンダムベースオンラインショップ）",
-   "shop_url": "https://p-bandai.jp/gundambase/a0001/list-pr20-n0/",
-   "entry_url": "https://p-bandai.jp/gundambase/a0001/list-pr20-n0/",
-   "category": "gunpla",
-   "title": "MG 1/100 ガンダムリバティアストレイ レッドフレーム（抽選販売）",
-   "price_jpy": [
-    8250
-   ],
-   "apply_start": "2026-12-14T12:00+09:00",
-   "apply_end": "2026-12-21T15:00+09:00",
-   "result_at": null,
-   "result_note": "2026年12月下旬（当選者のみ通知）",
-   "purchase_end": null,
-   "ship_note": "2027年1月発送予定",
-   "receipt": "自宅発送（2027年1月）",
-   "requirements": [
-    "プレミアムバンダイ会員（バンダイナムコID）"
-   ],
-   "cautions": [
-    "1人1個まで",
-    "12/12に一般発売されたキットの2027年1月発送分",
-    "締切は12/21(月)の15時（平日の昼）",
-    "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  },
-  {
-   "id": "tsurumai-saihan-20261221",
-   "shop": "ツルマイ模型",
-   "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
-   "entry_url": "https://tsurumai-hobby.jp/category/lottery.html",
-   "category": "gunpla",
-   "title": "ガンプラ再販抽選（11キット：HG モビルジン／カオスガンダム／ケルベロス・バクゥハウンド／ストライクノワール／MG ウイングガンダムゼロEW Ver.Ka／RE/100 バウ／RG GP01Fb フルバーニアンほか）",
-   "price_jpy": [
-    1430,
-    2090,
-    1980,
-    6050,
-    4290,
-    3080,
-    2200
-   ],
-   "apply_start": null,
-   "apply_end": "2026-12-21T14:00+09:00",
-   "result_at": null,
-   "result_note": "締切後に抽選、当選者のみメール",
-   "purchase_end": null,
-   "ship_note": "当選メールの購入URLから注文（送料730円〜）",
-   "receipt": "通販（自宅発送）",
-   "requirements": [
-    "ツルマイ模型の無料会員（ログインして応募）"
-   ],
-   "cautions": [
-    "12/15時点で受付中。受付開始日は各商品ページの抽選詳細で確認",
-    "先着順ではない（締切後にプログラムでランダム抽選）",
-    "同一住所・電話番号からの複数応募は無効",
-    "1商品につき1回まで",
-    "当選メールの購入URLの有効期限を過ぎると当選が無効"
-   ],
-   "verified_at": "2026-12-15T17:00:00+09:00"
-  }
- ]
+  "site": "抽選ノート",
+  "generated_at": "2026-12-17T17:00:00+09:00",
+  "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
+  "lotteries": [
+    {
+      "id": "pbandai-fb12-20261217",
+      "shop": "プレミアムバンダイ（バンダイカードショップ）",
+      "shop_url": "https://p-bandai.jp/carddas/",
+      "entry_url": "https://p-bandai.jp/item/item-1000262775/",
+      "category": "tcg-other",
+      "title": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック REACH THE GOD【FB12】BOX（2027年1月発送分・抽選販売）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-11T12:00+09:00",
+      "apply_end": "2026-12-17T23:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月中旬（当選者のみ通知）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送（2027年1月）",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1BOXを1人1個まで",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
+        "クーポン・プレミアムポイントは使用不可"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "hbst-30th-20261217",
+      "shop": "ホビーステーション",
+      "shop_url": "https://www.hbst.net/",
+      "entry_url": "https://livepocket.jp/e/4b2ri",
+      "category": "pokemon-card",
+      "title": "ポケカ MEGA 拡張パック「30th CELEBRATION」（再販）抽選販売",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-15T12:00+09:00",
+      "apply_end": "2026-12-17T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月24日(木)（LivePocketの当選画面・メール）",
+      "purchase_end": null,
+      "purchase_start": "2026-12-28T00:00+09:00",
+      "ship_note": "店頭受け取り（12/28〜2027/1/7）",
+      "receipt": "店頭購入（応募した店舗）",
+      "requirements": [
+        "LivePocket会員（氏名はマイナンバーカードと一致させる）",
+        "マイナンバーカード（購入時に提示）",
+        "対象店舗の中から1店舗のみ応募可"
+      ],
+      "cautions": [
+        "当選者は各2BOXまで購入できる",
+        "シュリンクを外しての販売（外箱は回収）",
+        "店頭購入のみ・郵送不可",
+        "同一商品の複数回・複数アカウントの応募は無効",
+        "購入期間の時刻は公式案内に記載なし（12/28〜2027/1/7）"
+      ],
+      "verified_at": "2026-12-17T17:00:00+09:00"
+    },
+    {
+      "id": "snkrs-kylewilson-20261219",
+      "shop": "Nike SNKRS",
+      "shop_url": "https://www.nike.com/jp/launch",
+      "entry_url": "https://www.nike.com/jp/launch",
+      "category": "sneaker",
+      "title": "Kyle Wilson × NIKE SB AIR MAX 95 \"Black/Stadium Green\"",
+      "price_jpy": [
+        24200
+      ],
+      "apply_start": "2026-12-19T09:00+09:00",
+      "apply_end": "2026-12-19T09:30+09:00",
+      "result_at": null,
+      "result_note": "SNKRSアプリ内で結果を確認（当選者のみ購入可）",
+      "purchase_end": null,
+      "ship_note": "当選案内に従って発送",
+      "receipt": "自宅発送",
+      "requirements": [
+        "Nikeアカウント（SNKRSアプリ）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "SNKRSの抽選（LEO）は12/19 9:00から。受付は短時間で終わる",
+        "受付の開始・終了時刻はSNKRSの表示で確認",
+        "スケートショップでは12/15に発売済み",
+        "購入は1人1点まで"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "pbandai-eb05-20261220",
+      "shop": "プレミアムバンダイ（バンダイカードショップ）",
+      "shop_url": "https://p-bandai.jp/carddas/",
+      "entry_url": "https://p-bandai.jp/item/item-1000262943/",
+      "category": "onepiece-card",
+      "title": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】BOX（2次抽選・2027年1月発送分）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-14T12:00+09:00",
+      "apply_end": "2026-12-20T23:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月下旬（当選者のみ自動送信）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送（2027年1月）",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）",
+        "プレバンで本商品を購入したことがない方"
+      ],
+      "cautions": [
+        "プレバンで購入済みの人は応募できない",
+        "1BOX（24パック）を1人1個まで",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "edion-20261220",
+      "shop": "エディオンネットショップ",
+      "shop_url": "https://www.edion.com/",
+      "entry_url": "https://edion-cp.com/edionnet010312",
+      "category": "fukubukuro",
+      "title": "エンタメ福袋 抽選販売（ポケカ スペシャルセット①②／ガンプラMGSD／BEYBLADE X／DQ40周年／仮面ライダー 全7種）",
+      "price_jpy": [
+        35800,
+        13530,
+        16000,
+        14850,
+        19780,
+        11080
+      ],
+      "apply_start": "2026-11-25T10:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": "2026-12-25T00:00+09:00",
+      "purchase_end": "2026-12-27T23:59+09:00",
+      "ship_note": "2027年1月3日以降",
+      "receipt": "自宅発送・事前決済",
+      "requirements": [
+        "エディオン各種会員",
+        "2026/1/1〜12/20にネットショップで税込5,000円以上の購入履歴",
+        "SMS認証"
+      ],
+      "cautions": [
+        "当選連絡はSMSのみ",
+        "ポケカはシュリンクなしで発送",
+        "複数応募・転売目的は全応募無効"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "gundambase-item-20261220",
+      "shop": "THE GUNDAM BASE（ガンダムベース）",
+      "shop_url": "https://www.gundam-base.net/",
+      "entry_url": "https://www.gundam-base.net/admission-limit/83202.html",
+      "category": "gunpla",
+      "title": "アイテム抽選：RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0［クリアカラー］／MG 1/100 ガンダムベース限定 ガンダムヴィダール［クリアカラー］（渋谷店）",
+      "price_jpy": [
+        4180,
+        6930
+      ],
+      "apply_start": "2026-12-14T18:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月21日(月)より順次（メール・申込履歴）",
+      "purchase_end": null,
+      "purchase_start": "2026-12-26T00:00+09:00",
+      "ship_note": "店頭受け取り（12/26(土)・12/27(日)の当選日時）",
+      "receipt": "店頭（渋谷店内ピックアップカウンター）",
+      "requirements": [
+        "Apple IDまたはGoogleアカウント（入店抽選システム）",
+        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
+      ],
+      "cautions": [
+        "アイテム抽選券に入店抽選券が含まれる（当選すれば入店・他の商品も購入可）",
+        "この抽選ではキャンセル整理券の運用なし",
+        "無断キャンセルは翌日から30日間、当選資格がなくなる",
+        "当選した日時に来店できないと当選は無効",
+        "対象店舗はガンダムベース渋谷店のみ"
+      ],
+      "verified_at": "2026-12-17T17:00:00+09:00"
+    },
+    {
+      "id": "gundambase-entry-1225-20261220",
+      "shop": "THE GUNDAM BASE（ガンダムベース）",
+      "shop_url": "https://www.gundam-base.net/satellite/23794.html",
+      "entry_url": "https://www.gundam-base-entry.net/login",
+      "category": "gunpla",
+      "title": "入店事前抽選（12/25(金)・26(土)入店分／サテライト名古屋・京都・仙台・広島・金沢ほか）",
+      "price_jpy": null,
+      "apply_start": "2026-12-14T18:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": null,
+      "result_note": "当選者にメール（@mail.gundam-base-entry.net）／申込履歴で確認",
+      "purchase_end": null,
+      "ship_note": "指定された日時に来店",
+      "receipt": "店頭入店（商品の購入権ではない）",
+      "requirements": [
+        "Apple IDまたはGoogleアカウント（入店事前抽選システム）",
+        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
+      ],
+      "cautions": [
+        "商品の購入権ではなく「入店の整理券」",
+        "各店の営業案内の日程が正（12/14 18:00〜12/20 23:59は予定）",
+        "申込者本人のみ入店可（代理入店不可）",
+        "無断キャンセルは翌日から30日間、当選資格がなくなる",
+        "キャンセル枠は当日、WEB整理券として開放される場合あり"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "tsurumai-saihan-20261221",
+      "shop": "ツルマイ模型",
+      "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
+      "entry_url": "https://tsurumai-hobby.jp/category/lottery.html",
+      "category": "gunpla",
+      "title": "ガンプラ再販抽選（11キット：HG モビルジン／カオスガンダム／ケルベロス・バクゥハウンド／ストライクノワール／MG ウイングガンダムゼロEW Ver.Ka／RE/100 バウ／RG GP01Fb フルバーニアンほか）",
+      "price_jpy": [
+        1430,
+        2090,
+        1980,
+        6050,
+        4290,
+        3080,
+        2200
+      ],
+      "apply_start": null,
+      "apply_end": "2026-12-21T14:00+09:00",
+      "result_at": null,
+      "result_note": "締切後に抽選、当選者のみメール",
+      "purchase_end": null,
+      "ship_note": "当選メールの購入URLから注文（送料730円〜）",
+      "receipt": "通販（自宅発送）",
+      "requirements": [
+        "ツルマイ模型の無料会員（ログインして応募）"
+      ],
+      "cautions": [
+        "12/15時点で受付中。受付開始日は各商品ページの抽選詳細で確認",
+        "先着順ではない（締切後にプログラムでランダム抽選）",
+        "同一住所・電話番号からの複数応募は無効",
+        "1商品につき1回まで",
+        "当選メールの購入URLの有効期限を過ぎると当選が無効"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "pbandai-liberty-mg-20261221",
+      "shop": "プレミアムバンダイ（ガンダムベースオンラインショップ）",
+      "shop_url": "https://p-bandai.jp/gundambase/a0001/list-pr20-n0/",
+      "entry_url": "https://p-bandai.jp/gundambase/a0001/list-pr20-n0/",
+      "category": "gunpla",
+      "title": "MG 1/100 ガンダムリバティアストレイ レッドフレーム（抽選販売）",
+      "price_jpy": [
+        8250
+      ],
+      "apply_start": "2026-12-14T12:00+09:00",
+      "apply_end": "2026-12-21T15:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月下旬（当選者のみ通知）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送（2027年1月）",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1人1個まで",
+        "12/12に一般発売されたキットの2027年1月発送分",
+        "締切は12/21(月)の15時（平日の昼）",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "pbandai-eb06-20261221",
+      "shop": "プレミアムバンダイ（バンダイカードショップ）",
+      "shop_url": "https://p-bandai.jp/carddas/",
+      "entry_url": "https://p-bandai.jp/item/item-1000262950/",
+      "category": "onepiece-card",
+      "title": "ONE PIECEカードゲーム エクストラブースター EAST BLUE【EB-06】BOX（抽選販売）",
+      "price_jpy": [
+        5760
+      ],
+      "apply_start": "2026-12-15T12:00+09:00",
+      "apply_end": "2026-12-21T23:00+09:00",
+      "result_at": null,
+      "result_note": "2026年12月下旬（当選者のみ自動送信）",
+      "purchase_end": null,
+      "ship_note": "2027年1月発送予定",
+      "receipt": "自宅発送（2027年1月）",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1BOX（24パック）を1人1個まで",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
+        "クーポン・プレミアムポイントは使用不可"
+      ],
+      "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-dtproto-20261224",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/",
+      "entry_url": "https://www.atmos-tokyo.com/lp/nike-air-dt-proto-92",
+      "category": "sneaker",
+      "title": "NIKE AIR DT PROTO '92（ix5718-600 PRIME RED/WHITE-BLACK-MTLC GOLD）",
+      "price_jpy": [
+        22550
+      ],
+      "apply_start": "2026-12-16T18:00+09:00",
+      "apply_end": "2026-12-24T08:59+09:00",
+      "result_at": "2026-12-26T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026年12月26日(土)〜12月31日(木)に発送",
+      "receipt": "自宅発送（12/26〜12/31）",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールは届かず、マイページの抽選応募履歴で確認する方式",
+        "商品ページに別カラー（408452-102 22,330円／ja1091-100 26,730円）の記載あり",
+        "発送は12/26〜12/31。年末の受け取りになる"
+      ],
+      "verified_at": "2026-12-17T17:20:00+09:00"
+    },
+    {
+      "id": "tamashii-20270103",
+      "shop": "魂ウェブ商店（プレミアムバンダイ）",
+      "shop_url": "https://tamashiiweb.com/item/16273/",
+      "entry_url": "https://tamashiiweb.com/item/16273/",
+      "category": "figure",
+      "title": "METAL BUILD ガンダムキュリオス【2次：2027年7月発送分】（抽選販売）",
+      "price_jpy": [
+        38500
+      ],
+      "apply_start": "2026-11-14T17:00+09:00",
+      "apply_end": "2027-01-03T23:00+09:00",
+      "result_at": null,
+      "result_note": "2027年1月上旬",
+      "purchase_end": null,
+      "ship_note": "2027年7月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1人1個まで",
+        "1次（2027年6月発送分）の購入者は応募不可",
+        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-04T17:20:00+09:00"
+    },
+    {
+      "id": "pbandai-suzuri-rg-20270104",
+      "shop": "プレミアムバンダイ（ホビーオンラインショップ）",
+      "shop_url": "https://p-bandai.jp/",
+      "entry_url": "https://p-bandai.jp/item/item-1000262237/",
+      "category": "gunpla",
+      "title": "硯×GUNPLA RG 1/144 RX-78-2 ガンダムVer.2.0 墨入四宝一式（抽選販売）",
+      "price_jpy": [
+        14300
+      ],
+      "apply_start": "2026-12-08T12:00+09:00",
+      "apply_end": "2027-01-04T15:00+09:00",
+      "result_at": null,
+      "result_note": "2027年1月上旬（当選者のみメール）",
+      "purchase_end": null,
+      "ship_note": "2027年2月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "1人1個まで",
+        "決済はクレジットカード前払い・プレバンPay（応募時払い）・ペイディ",
+        "クーポン・プレミアムポイントは使用不可",
+        "店頭では購入できない（プレバン限定）"
+      ],
+      "verified_at": "2026-12-10T17:20:00+09:00"
+    },
+    {
+      "id": "tamashii-kuga-20270110",
+      "shop": "魂ウェブ商店（プレミアムバンダイ）",
+      "shop_url": "https://tamashiiweb.com/",
+      "entry_url": "https://tamashiiweb.com/item/?twid=16305,16306,16307,16308",
+      "category": "figure",
+      "title": "S.H.Figuarts（真骨彫製法）仮面ライダークウガ 仮面ライダー55th Anniversary Ver.（マイティ／ドラゴン／ペガサス／タイタン・4種セット）事後抽選販売",
+      "price_jpy": [
+        36300,
+        9900,
+        8800
+      ],
+      "apply_start": "2026-12-11T16:00+09:00",
+      "apply_end": "2027-01-10T23:00+09:00",
+      "result_at": null,
+      "result_note": "4種セットは2027/1/13、単品は2027/1/14（当選者のみメール）",
+      "purchase_end": null,
+      "ship_note": "2027年6月発送予定",
+      "receipt": "自宅発送",
+      "requirements": [
+        "プレミアムバンダイ会員（バンダイナムコID）"
+      ],
+      "cautions": [
+        "TAMASHII NATION 2026で販売された4フォームの事後抽選",
+        "価格はマイティ9,900円／ドラゴン・ペガサス・タイタン各8,800円／4種セット36,300円（送料・手数料別）",
+        "申込数量の制限は商品ページで確認",
+        "決済はクレジットカード前払い・プレバンPay（応募時払い）・ペイディ"
+      ],
+      "verified_at": "2026-12-12T17:00:00+09:00"
+    }
+  ]
 }
