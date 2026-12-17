@@ -403,7 +403,7 @@ DETAIL = {
     "hbst-30th-20261217": dict(
         short="ポケカ「30th CELEBRATION」再販（ホビステ）",
         price="7,200円", price_min=7200,
-        result="12/24(木)（LivePocket）", purchase="購入 12/28〜2027/1/7 店頭",
+        result="12/24(木)（LivePocket）", purchase="12/28〜2027/1/7 店頭",
         receipt="店頭購入（応募した店舗）",
         need=["LivePocket会員", "マイナンバーカード"],
         note="対象店舗から1店舗だけ応募できます。当選者は2BOXまで、シュリンクは外しての販売です。",
@@ -411,7 +411,7 @@ DETAIL = {
     "gundambase-item-20261220": dict(
         short="ガンダムベース渋谷 アイテム抽選（クリアカラー2点）",
         price="4,180円／6,930円", price_min=4180,
-        result="12/21(月)より順次", purchase="購入 12/26(土)・12/27(日) 店頭",
+        result="12/21(月)より順次", purchase="12/26(土)・12/27(日) 店頭",
         receipt="店頭（渋谷店ピックアップカウンター）",
         need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
         note="入店抽選のシステムがアイテム抽選に対応。当選すれば入店と他の商品購入もできます。",
@@ -1145,7 +1145,7 @@ def index_main():
           <span class="num">全18件</span>
         </div>
         <div class="article-body">
-          <span class="flag">最新まとめ</span>
+          <span class="flag">まとめ</span>
           <h3>【2026年12月10日】抽選まとめ更新｜SPACE JAMとワンピOP-18が今夜締切、新着はビルダーズノート・しまむらパーク・TSUTAYA錦糸町など5件</h3>
           <p>atmosの8足とツルマイ模型・イオン・ガンギなど16件が受付を終え、掲載は18件になりました。新規はガンプラ再販会議（12/14まで）、硯×GUNPLA RG（2027/1/4まで）、ワンピOP-16、TSUTAYA錦糸町の30th（12/12まで）、しまむらパークのポケカ5種（12/13まで）です。</p>
           <span class="more">記事を読む →</span>
