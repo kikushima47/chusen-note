@@ -432,6 +432,46 @@ DETAIL = {
         need=["atmos会員（無料）", "日本国内在住"],
         note="12/16 18:00に受付開始。当選メールは届かず、マイページの抽選応募履歴で確認します。",
     ),
+    "hbst-hadou-20261220": dict(
+        short="ポケカ「ハドウシーカー」再販（ホビステ）",
+        price="6,000円", price_min=6000,
+        result="12/25(金)（LivePocket）", purchase="12/28〜2027/1/7 店頭",
+        receipt="店頭購入（応募した店舗）",
+        need=["LivePocket会員", "マイナンバーカード"],
+        note="対象店舗から1店舗だけ応募できます。当選者は2BOXまで、シュリンクは外しての販売です。",
+    ),
+    "hobbysearch-plamo-20261220": dict(
+        short="ホビーサーチ プラモデル抽選（37点）",
+        price="1,540〜12,540円", price_min=1540,
+        result="公式に記載なし（当選者のみ）", purchase="当選案内から注文",
+        receipt="通販（自宅発送）",
+        need=["ホビーサーチ会員（無料）"],
+        note="年末最後の再販抽選。FAZZ Ver.Kaなど37点を12/20 23:59まで、一世帯1点までです。",
+    ),
+    "atmos-aj4prm-20261224": dict(
+        short="AIR JORDAN 4 RETRO OG PRM",
+        price="52,030円", price_min=52030,
+        result="12/26(土) 9:00", purchase="発送 12/26(土)〜12/31(木)",
+        receipt="自宅発送（12/26〜12/31）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="12/18 19:00に受付開始。52,030円のOG PRMで、当選発表は26日9:00です。",
+    ),
+    "atmos-convict-kinnikuman-20261225": dict(
+        short="CONVICT × atmos キン肉マン（ロビンマスク／ミート）",
+        price="7,300円／10,500円", price_min=7300,
+        result="12/26(土) 9:00", purchase="発送 12/26〜2027/1/6",
+        receipt="自宅発送（12/26〜1/6）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="BLACK＆SILVERのatmos別注。締切は12/25 8:59で、商品ごとに応募先が分かれます。",
+    ),
+    "atmos-nb-lunar-20261230": dict(
+        short="New Balance LUNAR NEW YEAR 2027 U18901XH",
+        price="29,920円", price_min=29920,
+        result="2027/1/1(金) 0:00", purchase="発送 2027/1/4〜1/11",
+        receipt="自宅発送（2027/1/4〜1/11）",
+        need=["atmos会員（無料）", "日本国内在住"],
+        note="2027年の干支「ひつじ」のLunar New Year。締切は12/30 8:59、発表は元日0時です。",
+    ),
     "atmos-tekken-20261217": dict(
         short="TEKKEN 8 × NIKE「KING」コレクション",
         price="22,000円", price_min=22000,
@@ -489,12 +529,12 @@ DETAIL = {
         note="12/12に一般発売されたキットの抽選販売。締切は12/21の15時です。",
     ),
     "tsurumai-saihan-20261221": dict(
-        short="ツルマイ模型 ガンプラ再販抽選（11キット）",
-        price="1,430〜6,050円", price_min=1430,
+        short="ツルマイ模型 ガンプラ再販抽選（37点）",
+        price="1,320〜12,540円", price_min=1320,
         result="締切後に当選メール", purchase="当選メールのURLから購入",
         receipt="通販（送料730円〜）",
         need=["ツルマイ模型の無料会員"],
-        note="12/21 14:00締切。RG GP01FbやMG ウイングゼロEW Ver.Kaなど再販11点をまとめて抽選します。",
+        note="12/21 14:00締切（キットごとに締切が違います）。対象は37点まで増えました。",
     ),
 }
 
@@ -519,6 +559,7 @@ SHOP_SHORT = {
     "DMM通販": "DMM通販",
     "atmos": "atmos",
     "エディオンネットショップ": "エディオン",
+    "ホビーサーチ（プラモデル）": "ホビーサーチ",
     "エディオン": "エディオン（店頭）",
     "イトーヨーカドー": "イトーヨーカドー",
     "あみあみ（amiami.jp 通販本店）": "あみあみ",
@@ -595,6 +636,11 @@ NEED_TABLE = {
     "pbandai-eb06-20261221": "プレバン会員（バンダイナムコID）",
     "pbandai-liberty-mg-20261221": "プレバン会員（バンダイナムコID）",
     "tsurumai-saihan-20261221": "ツルマイ模型の会員（無料）",
+    "hbst-hadou-20261220": "LivePocket会員／マイナンバーカード",
+    "hobbysearch-plamo-20261220": "ホビーサーチ会員（無料）",
+    "atmos-aj4prm-20261224": "atmos会員（無料）",
+    "atmos-convict-kinnikuman-20261225": "atmos会員（無料）",
+    "atmos-nb-lunar-20261230": "atmos会員（無料）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -644,6 +690,9 @@ NEED_MATRIX = [
     ("ツルマイ模型", "ツルマイ模型の無料会員（抽選フォームから応募）",
      "なし（会員情報のみ）", "通販（購入URLから）",
      "同一住所・電話番号の複数応募は無効", "ok"),
+    ("ホビーサーチ", "ホビーサーチの会員（無料）",
+     "なし（会員情報のみ）", "通販（自宅発送）",
+     "一世帯1点まで／抽選商品はキャンセル不可", "ok"),
     ("Nike SNKRS", "Nikeアカウント（SNKRSアプリ）",
      "なし（アカウント情報のみ）", "自宅発送",
      "抽選の受付は9:00〜9:30の30分だけ", "warn"),
@@ -796,7 +845,7 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/17更新）</a></li>
+          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/19更新）</a></li>
           <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">12月15日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">12月12日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
@@ -1101,13 +1150,13 @@ def index_main():
       <a class="article-card" href="articles/latest.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">17</span>
+          <span class="day">19</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ（毎回更新）</span>
-          <h3>最新の抽選まとめ｜2026年12月17日更新：受付終了8件を整理し、atmosのNIKE AIR DT PROTO '92を追加。今夜はプレバンFB12とホビステの30thが締切</h3>
-          <p>固定URLの最新まとめページです。更新のたびにこのページを上書きし、本文の先頭に「2026-12-17更新：…」と今回の変更を1行で残しています。今夜はプレバンFB12（23:00）とホビーステーションの30th CELEBRATION再販（23:59）、週末はSNKRSのSB Air Max 95（12/19）とガンダムベース・エディオン・プレバン（12/20〜21）が続きます。</p>
+          <h3>最新の抽選まとめ｜2026年12月19日更新：受付終了3件を整理し、ホビステのハドウシーカー再販・ホビーサーチのプラモ抽選・atmosの3足を追加。週末は12/20〜21の締切が集中</h3>
+          <p>固定URLの最新まとめページです。更新のたびにこのページを上書きし、本文の先頭に「2026-12-19更新：…」と今回の変更を1行で残しています。今日は12/20（ホビステ・ホビーサーチ・ガンダムベース・エディオン・プレバン）と12/21（ツルマイ模型・プレバン2点）に締切が集中します。</p>
           <span class="more">最新まとめを読む →</span>
         </div>
       </a>
@@ -1261,7 +1310,9 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
-        <li><time datetime="2026-12-17">12/17</time><span>新着1件を追加（atmosのNIKE AIR DT PROTO '92・12/24 8:59締切）。受付終了8件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-19">12/19</time><span>新着5件を追加（ホビステのポケカ「ハドウシーカー」再販・ホビーサーチのプラモ抽選37点・atmosのAJ4 OG PRM／キン肉マン別注／NB Lunar New Year）。受付終了3件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-19">12/19</time><span>最新まとめを12/19版へ上書き更新（更新行を本文先頭に明記）</span></li>
+        <li><time datetime="2026-12-17">12/17</time><span>新着1件を追加（atmosのNIKE AIR DT PROTO '92・12/24 8:59締切）。受付終了8件を整理し、掲載は14件に</span></li>
         <li><time datetime="2026-12-17">12/17</time><span>最新まとめを固定URL（articles/latest.html）に移し、12/17版へ上書き更新（更新行を本文先頭に明記）</span></li>
         <li><time datetime="2026-12-15">12/15</time><span>新着12件を追加（イオンのポケカ2商品・ホビステの30th再販・ガンダムベース渋谷のアイテム抽選と入店抽選・atmosのTEKKEN×NIKE・SNKRSのAir Max 95・プレバンのトレカ4点とMGリバティアストレイ・ツルマイ模型の再販11キット）。終了9件を整理</span></li>
         <li><time datetime="2026-12-15">12/15</time><span>12/15のまとめ記事を公開（年末の締切・当選後の期限・今週のカレンダー・一番くじ）</span></li>
@@ -1336,8 +1387,8 @@ def build_fragment_pages():
     pages = [
         # (fragment, out, title, desc, prefix, og_type, active)
         ("articles/latest.html", "articles/latest.html",
-         "最新の抽選まとめ（2026年12月17日更新）｜抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
-         "2026年12月17日更新：受付を終えた8件を整理し、atmosのNIKE AIR DT PROTO '92を追加。応募できる抽選は14件です。今夜のプレバンFB12・ホビステの30thから、週末のSNKRS・ガンダムベース・エディオン・プレバンまで、締切・結果発表・購入期限をまとめています。このページは固定URLで毎回上書き更新しています。",
+         "最新の抽選まとめ（2026年12月19日更新）｜抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
+         "2026年12月19日更新：受付を終えた3件を整理し、ホビステのポケカ「ハドウシーカー」再販・ホビーサーチのプラモ抽選37点・atmosの3足を追加。応募できる抽選は16件です。12/20〜21の締切と、当選後に迫る注文・購入期限をまとめています。このページは固定URLで毎回上書き更新しています。",
          "../", "article", ""),
         ("about.html", "about.html",
          f"サイトについて・編集方針｜{SITE}",

@@ -1,49 +1,22 @@
 {
   "site": "抽選ノート",
-  "generated_at": "2026-12-17T17:00:00+09:00",
+  "generated_at": "2026-12-19T17:00:00+09:00",
   "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
   "lotteries": [
     {
-      "id": "pbandai-fb12-20261217",
-      "shop": "プレミアムバンダイ（バンダイカードショップ）",
-      "shop_url": "https://p-bandai.jp/carddas/",
-      "entry_url": "https://p-bandai.jp/item/item-1000262775/",
-      "category": "tcg-other",
-      "title": "ドラゴンボールスーパーカードゲーム フュージョンワールド ブースターパック REACH THE GOD【FB12】BOX（2027年1月発送分・抽選販売）",
-      "price_jpy": [
-        5760
-      ],
-      "apply_start": "2026-12-11T12:00+09:00",
-      "apply_end": "2026-12-17T23:00+09:00",
-      "result_at": null,
-      "result_note": "2026年12月中旬（当選者のみ通知）",
-      "purchase_end": null,
-      "ship_note": "2027年1月発送予定",
-      "receipt": "自宅発送（2027年1月）",
-      "requirements": [
-        "プレミアムバンダイ会員（バンダイナムコID）"
-      ],
-      "cautions": [
-        "1BOXを1人1個まで",
-        "決済はカード前払い・プレバンPay（応募時払い）・ペイディ",
-        "クーポン・プレミアムポイントは使用不可"
-      ],
-      "verified_at": "2026-12-15T17:00:00+09:00"
-    },
-    {
-      "id": "hbst-30th-20261217",
+      "id": "hbst-hadou-20261220",
       "shop": "ホビーステーション",
       "shop_url": "https://www.hbst.net/",
-      "entry_url": "https://livepocket.jp/e/4b2ri",
+      "entry_url": "https://livepocket.jp/e/xelyi",
       "category": "pokemon-card",
-      "title": "ポケカ MEGA 拡張パック「30th CELEBRATION」（再販）抽選販売",
+      "title": "ポケカ MEGA 拡張パック「ハドウシーカー」（再販）抽選販売",
       "price_jpy": [
-        7200
+        6000
       ],
-      "apply_start": "2026-12-15T12:00+09:00",
-      "apply_end": "2026-12-17T23:59+09:00",
+      "apply_start": "2026-12-18T12:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
       "result_at": null,
-      "result_note": "2026年12月24日(木)（LivePocketの当選画面・メール）",
+      "result_note": "2026年12月25日(金)（LivePocketの当選画面・メール）",
       "purchase_end": null,
       "purchase_start": "2026-12-28T00:00+09:00",
       "ship_note": "店頭受け取り（12/28〜2027/1/7）",
@@ -55,41 +28,12 @@
       ],
       "cautions": [
         "当選者は各2BOXまで購入できる",
-        "シュリンクを外しての販売（外箱は回収）",
+        "シュリンクを外しての販売",
         "店頭購入のみ・郵送不可",
         "同一商品の複数回・複数アカウントの応募は無効",
         "購入期間の時刻は公式案内に記載なし（12/28〜2027/1/7）"
       ],
-      "verified_at": "2026-12-17T17:00:00+09:00"
-    },
-    {
-      "id": "snkrs-kylewilson-20261219",
-      "shop": "Nike SNKRS",
-      "shop_url": "https://www.nike.com/jp/launch",
-      "entry_url": "https://www.nike.com/jp/launch",
-      "category": "sneaker",
-      "title": "Kyle Wilson × NIKE SB AIR MAX 95 \"Black/Stadium Green\"",
-      "price_jpy": [
-        24200
-      ],
-      "apply_start": "2026-12-19T09:00+09:00",
-      "apply_end": "2026-12-19T09:30+09:00",
-      "result_at": null,
-      "result_note": "SNKRSアプリ内で結果を確認（当選者のみ購入可）",
-      "purchase_end": null,
-      "ship_note": "当選案内に従って発送",
-      "receipt": "自宅発送",
-      "requirements": [
-        "Nikeアカウント（SNKRSアプリ）",
-        "日本国内在住"
-      ],
-      "cautions": [
-        "SNKRSの抽選（LEO）は12/19 9:00から。受付は短時間で終わる",
-        "受付の開始・終了時刻はSNKRSの表示で確認",
-        "スケートショップでは12/15に発売済み",
-        "購入は1人1点まで"
-      ],
-      "verified_at": "2026-12-15T17:00:00+09:00"
+      "verified_at": "2026-12-19T17:00:00+09:00"
     },
     {
       "id": "pbandai-eb05-20261220",
@@ -118,6 +62,96 @@
         "決済はカード前払い・プレバンPay（応募時払い）・ペイディ"
       ],
       "verified_at": "2026-12-15T17:00:00+09:00"
+    },
+    {
+      "id": "hobbysearch-plamo-20261220",
+      "shop": "ホビーサーチ（プラモデル）",
+      "shop_url": "https://www.1999.co.jp/more/restock/gundam",
+      "entry_url": "https://www.1999.co.jp/more/restock/gundam",
+      "category": "gunpla",
+      "title": "バンダイプラモデル 再販・抽選販売（MG FAZZ Ver.Ka／MG フルアーマーZZガンダム Ver.Ka／HGUC サイコガンダム／MG ガンダムバルバトスほか37点）",
+      "price_jpy": [
+        1540,
+        12540
+      ],
+      "apply_start": null,
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": null,
+      "result_note": "公式ページに結果発表日の記載なし（当選者のみ案内）",
+      "purchase_end": null,
+      "ship_note": "当選案内に従って注文（通販）",
+      "receipt": "通販（自宅発送）",
+      "requirements": [
+        "ホビーサーチの会員（無料）",
+        "一世帯（同一住所）1点まで"
+      ],
+      "cautions": [
+        "対象は37点。商品ごとに抽選申し込みボタンから応募する",
+        "抽選商品はキャンセル不可",
+        "受付開始日は商品ページの表示で確認",
+        "価格は1,540円〜12,540円（商品による）"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
+    },
+    {
+      "id": "gundambase-item-20261220",
+      "shop": "THE GUNDAM BASE（ガンダムベース）",
+      "shop_url": "https://www.gundam-base.net/",
+      "entry_url": "https://www.gundam-base.net/admission-limit/83202.html",
+      "category": "gunpla",
+      "title": "アイテム抽選：RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0［クリアカラー］／MG 1/100 ガンダムベース限定 ガンダムヴィダール［クリアカラー］（渋谷店）",
+      "price_jpy": [
+        4180,
+        6930
+      ],
+      "apply_start": "2026-12-14T18:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月21日(月)より順次（メール・申込履歴）",
+      "purchase_end": null,
+      "purchase_start": "2026-12-26T00:00+09:00",
+      "ship_note": "店頭受け取り（12/26(土)・12/27(日)の当選日時）",
+      "receipt": "店頭（渋谷店内ピックアップカウンター）",
+      "requirements": [
+        "Apple IDまたはGoogleアカウント（入店抽選システム）",
+        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
+      ],
+      "cautions": [
+        "アイテム抽選券に入店抽選券が含まれる（当選すれば入店・他の商品も購入可）",
+        "この抽選ではキャンセル整理券の運用なし",
+        "無断キャンセルは翌日から30日間、当選資格がなくなる",
+        "当選した日時に来店できないと当選は無効",
+        "対象店舗はガンダムベース渋谷店のみ"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
+    },
+    {
+      "id": "gundambase-entry-1225-20261220",
+      "shop": "THE GUNDAM BASE（ガンダムベース）",
+      "shop_url": "https://www.gundam-base.net/satellite/23794.html",
+      "entry_url": "https://www.gundam-base-entry.net/login",
+      "category": "gunpla",
+      "title": "入店事前抽選（12/25(金)・26(土)入店分／サテライト名古屋・京都・仙台・広島・金沢ほか）",
+      "price_jpy": null,
+      "apply_start": "2026-12-14T18:00+09:00",
+      "apply_end": "2026-12-20T23:59+09:00",
+      "result_at": null,
+      "result_note": "当選者にメール（@mail.gundam-base-entry.net）／申込履歴で確認",
+      "purchase_end": null,
+      "ship_note": "指定された日時に来店",
+      "receipt": "店頭入店（商品の購入権ではない）",
+      "requirements": [
+        "Apple IDまたはGoogleアカウント（入店事前抽選システム）",
+        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
+      ],
+      "cautions": [
+        "商品の購入権ではなく「入店の整理券」",
+        "各店の営業案内の日程が正（12/14 18:00〜12/20 23:59は予定）",
+        "申込者本人のみ入店可（代理入店不可）",
+        "無断キャンセルは翌日から30日間、当選資格がなくなる",
+        "キャンセル枠は当日、WEB整理券として開放される場合あり"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
     },
     {
       "id": "edion-20261220",
@@ -150,67 +184,7 @@
         "ポケカはシュリンクなしで発送",
         "複数応募・転売目的は全応募無効"
       ],
-      "verified_at": "2026-12-04T17:20:00+09:00"
-    },
-    {
-      "id": "gundambase-item-20261220",
-      "shop": "THE GUNDAM BASE（ガンダムベース）",
-      "shop_url": "https://www.gundam-base.net/",
-      "entry_url": "https://www.gundam-base.net/admission-limit/83202.html",
-      "category": "gunpla",
-      "title": "アイテム抽選：RG 1/144 ガンダムベース限定 RX-78-2 ガンダム Ver.2.0［クリアカラー］／MG 1/100 ガンダムベース限定 ガンダムヴィダール［クリアカラー］（渋谷店）",
-      "price_jpy": [
-        4180,
-        6930
-      ],
-      "apply_start": "2026-12-14T18:00+09:00",
-      "apply_end": "2026-12-20T23:59+09:00",
-      "result_at": null,
-      "result_note": "2026年12月21日(月)より順次（メール・申込履歴）",
-      "purchase_end": null,
-      "purchase_start": "2026-12-26T00:00+09:00",
-      "ship_note": "店頭受け取り（12/26(土)・12/27(日)の当選日時）",
-      "receipt": "店頭（渋谷店内ピックアップカウンター）",
-      "requirements": [
-        "Apple IDまたはGoogleアカウント（入店抽選システム）",
-        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
-      ],
-      "cautions": [
-        "アイテム抽選券に入店抽選券が含まれる（当選すれば入店・他の商品も購入可）",
-        "この抽選ではキャンセル整理券の運用なし",
-        "無断キャンセルは翌日から30日間、当選資格がなくなる",
-        "当選した日時に来店できないと当選は無効",
-        "対象店舗はガンダムベース渋谷店のみ"
-      ],
-      "verified_at": "2026-12-17T17:00:00+09:00"
-    },
-    {
-      "id": "gundambase-entry-1225-20261220",
-      "shop": "THE GUNDAM BASE（ガンダムベース）",
-      "shop_url": "https://www.gundam-base.net/satellite/23794.html",
-      "entry_url": "https://www.gundam-base-entry.net/login",
-      "category": "gunpla",
-      "title": "入店事前抽選（12/25(金)・26(土)入店分／サテライト名古屋・京都・仙台・広島・金沢ほか）",
-      "price_jpy": null,
-      "apply_start": "2026-12-14T18:00+09:00",
-      "apply_end": "2026-12-20T23:59+09:00",
-      "result_at": null,
-      "result_note": "当選者にメール（@mail.gundam-base-entry.net）／申込履歴で確認",
-      "purchase_end": null,
-      "ship_note": "指定された日時に来店",
-      "receipt": "店頭入店（商品の購入権ではない）",
-      "requirements": [
-        "Apple IDまたはGoogleアカウント（入店事前抽選システム）",
-        "マイナンバーカードまたはパスポート（提示を求められる場合あり）"
-      ],
-      "cautions": [
-        "商品の購入権ではなく「入店の整理券」",
-        "各店の営業案内の日程が正（12/14 18:00〜12/20 23:59は予定）",
-        "申込者本人のみ入店可（代理入店不可）",
-        "無断キャンセルは翌日から30日間、当選資格がなくなる",
-        "キャンセル枠は当日、WEB整理券として開放される場合あり"
-      ],
-      "verified_at": "2026-12-15T17:00:00+09:00"
+      "verified_at": "2026-12-19T17:00:00+09:00"
     },
     {
       "id": "tsurumai-saihan-20261221",
@@ -218,15 +192,10 @@
       "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
       "entry_url": "https://tsurumai-hobby.jp/category/lottery.html",
       "category": "gunpla",
-      "title": "ガンプラ再販抽選（11キット：HG モビルジン／カオスガンダム／ケルベロス・バクゥハウンド／ストライクノワール／MG ウイングガンダムゼロEW Ver.Ka／RE/100 バウ／RG GP01Fb フルバーニアンほか）",
+      "title": "ガンプラ再販抽選（HG モビルジン／HG カオスガンダム／MG ウイングガンダムゼロEW Ver.Ka／MG サザビーVer.Ka ほか全37点）",
       "price_jpy": [
-        1430,
-        2090,
-        1980,
-        6050,
-        4290,
-        3080,
-        2200
+        1320,
+        12540
       ],
       "apply_start": null,
       "apply_end": "2026-12-21T14:00+09:00",
@@ -239,13 +208,13 @@
         "ツルマイ模型の無料会員（ログインして応募）"
       ],
       "cautions": [
-        "12/15時点で受付中。受付開始日は各商品ページの抽選詳細で確認",
+        "12/19時点の対象は37点。締切は商品ごとに異なる（HG モビルジンなどは12/21 14:00）",
         "先着順ではない（締切後にプログラムでランダム抽選）",
         "同一住所・電話番号からの複数応募は無効",
         "1商品につき1回まで",
         "当選メールの購入URLの有効期限を過ぎると当選が無効"
       ],
-      "verified_at": "2026-12-15T17:00:00+09:00"
+      "verified_at": "2026-12-19T17:00:00+09:00"
     },
     {
       "id": "pbandai-liberty-mg-20261221",
@@ -327,7 +296,90 @@
         "商品ページに別カラー（408452-102 22,330円／ja1091-100 26,730円）の記載あり",
         "発送は12/26〜12/31。年末の受け取りになる"
       ],
-      "verified_at": "2026-12-17T17:20:00+09:00"
+      "verified_at": "2026-12-19T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-aj4prm-20261224",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/",
+      "entry_url": "https://www.atmos-tokyo.com/raffles/1k2n3jj5",
+      "category": "sneaker",
+      "title": "JORDAN BRAND AIR JORDAN 4 RETRO OG PRM",
+      "price_jpy": [
+        52030
+      ],
+      "apply_start": "2026-12-18T19:00+09:00",
+      "apply_end": "2026-12-24T08:59+09:00",
+      "result_at": "2026-12-26T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026年12月26日(土)〜12月31日(木)に発送",
+      "receipt": "自宅発送（12/26〜12/31）",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "当選メールは届かず、マイページの抽選応募履歴で確認する方式",
+        "送料無料。フルグレインレザーとテキスタイルのOG PRM仕様",
+        "支払いはクレジットカード・楽天ペイ・あと払いペイディ"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-convict-kinnikuman-20261225",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/",
+      "entry_url": "https://www.atmos-tokyo.com/lp/convict-kinnikuman-robin-meat-atmos",
+      "category": "figure",
+      "title": "CONVICT × atmos キン肉マンChildhood Series “BLACK＆SILVER” ロビンマスク／ミート（atmos別注カラー）",
+      "price_jpy": [
+        10500,
+        7300
+      ],
+      "apply_start": "2026-12-19T10:00+09:00",
+      "apply_end": "2026-12-25T08:59+09:00",
+      "result_at": "2026-12-26T09:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2026年12月26日(土)〜2027年1月6日(水)に発送（公式表記は「2026年1月6日」）",
+      "receipt": "自宅発送（12/26〜1/6）",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "幼少期ロビンマスク 10,500円／乳幼児ミート 7,300円（各 atmos EXCLUSIVE）",
+        "応募先が商品ごとに分かれている（ロビンマスクとミートで別フォーム）",
+        "当選メールは届かず、マイページの抽選応募履歴で確認する方式",
+        "発送日の公式表記は「2026年1月6日」で年が誤っている可能性あり（1月6日までの発送として案内）"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
+    },
+    {
+      "id": "atmos-nb-lunar-20261230",
+      "shop": "atmos",
+      "shop_url": "https://www.atmos-tokyo.com/",
+      "entry_url": "https://www.atmos-tokyo.com/lp/newbalance-u18901xh",
+      "category": "sneaker",
+      "title": "New Balance LUNAR NEW YEAR 2027 U18901XH",
+      "price_jpy": [
+        29920
+      ],
+      "apply_start": "2026-12-18T10:00+09:00",
+      "apply_end": "2026-12-30T08:59+09:00",
+      "result_at": "2027-01-01T00:00+09:00",
+      "purchase_end": null,
+      "ship_note": "2027年1月4日(月)〜1月11日(月)に発送",
+      "receipt": "自宅発送（2027/1/4〜1/11）",
+      "requirements": [
+        "atmos会員（無料）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "2027年の干支「ひつじ」をテーマにしたLunar New Yearコレクションの1足",
+        "当選発表は2027年1月1日の0時（マイページの抽選応募履歴）",
+        "対象商品の購入者には20%OFFクーポンの抽選キャンペーンあり（別企画）"
+      ],
+      "verified_at": "2026-12-19T17:00:00+09:00"
     },
     {
       "id": "tamashii-20270103",
