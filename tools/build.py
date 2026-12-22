@@ -536,6 +536,102 @@ DETAIL = {
         need=["ツルマイ模型の無料会員"],
         note="12/21 14:00締切（キットごとに締切が違います）。対象は37点まで増えました。",
     ),
+    "namco-op18-20261222": dict(
+        short="ワンピカード 神の支配 OP-18（店頭購入権）",
+        price="240円／1パック（1BOX 5,760円）", price_min=240,
+        result="12/25(金) 17:00頃（当選者のみ）", purchase="店頭 2027/1/3〜1/6（店舗の指定日時）",
+        receipt="店頭（公式ショップ／デクスタ）",
+        need=["ナムコパークス会員", "本人確認書類", "来店店舗・日時を選択"],
+        note="1人1回・1店舗まで。1/3〜6の店舗指定日時に本人が来店して購入します（郵送なし）。",
+    ),
+    "aeon-eb06-20261223": dict(
+        short="ワンピカード EAST BLUE【EB-06】24パックセット",
+        price="5,232円（税込5,755.20円）", price_min=5232,
+        result="2027/1/13(水) 12:00頃（当選メール）", purchase="注文 1/13 12:00〜1/14 23:59",
+        receipt="自宅発送（2027/1/29以降）",
+        need=["イオンスタイル会員", "イオンカード（同一名義）"],
+        note="イオンマークのカードがないと応募できません。1人1回限り、1/29以降の出荷です。",
+    ),
+    "gangi-blackflame-20261223": dict(
+        short="ガンギ ポケカ「黒炎の支配者」30パックBOX",
+        price="5,400円＋送料", price_min=5400,
+        result="締切後に当選メール", purchase="当選メールの専用ページで注文",
+        receipt="自宅発送（送料別）",
+        need=["ガンギ会員", "Xフォロー＋リポスト"],
+        note="会員＋公式Xのフォローとリポストが条件。締切は12/23 23:59です。",
+    ),
+    "clabo-hiroshima-20261223": dict(
+        short="カードラボ広島 ポケカ30th CELEBRATION",
+        price="7,200円", price_min=7200,
+        result="12/24〜25（XのDM）", purchase="購入 12/26〜12/31 店頭",
+        receipt="店頭購入（カードラボ広島店）",
+        need=["Xアカウント（フォロー＋RP）", "顔写真付き本人確認書類"],
+        note="当選DMはXに届きます。1BOX（20パック）まで・バラパックでのお渡し、店頭一般販売はありません。",
+    ),
+    "girafull-30th-20261223": dict(
+        short="GIRAFULL各店 ポケカ30th CELEBRATION",
+        price="7,200円", price_min=7200,
+        result="12/25(金)までに当選通知", purchase="購入 12/27〜12/29 店頭",
+        receipt="店頭購入（応募した店舗）",
+        need=["LivePocket会員", "写真付き身分証明書"],
+        note="オタロード・なんば・京都・広島・名古屋大須の5店舗。お一人様1回、各店1回まで応募できます。",
+    ),
+    "tsurumai-20261224": dict(
+        short="ツルマイ模型 再販抽選（32点）",
+        price="1,320〜10,340円", price_min=1320,
+        result="締切後に当選メール", purchase="当選メールのURLから購入",
+        receipt="通販（送料730円〜）",
+        need=["ツルマイ模型の無料会員"],
+        note="12/24 14:00締切。HG スターゲイザー・MG サザビーVer.Ka・HG アビスなど32点です。",
+    ),
+    "pbandai-murasame-20261225": dict(
+        short="HG 1/144 ムラサメ改(初期生産型)",
+        price="2,970円", price_min=2970,
+        result="12月下旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年1月）",
+        need=["プレバン会員"],
+        note="『SEED FREEDOM ZERO』のHGキット。1人1個まで、締切は12/25 15:59です。",
+    ),
+    "gundambase-fukubukuro-20261227": dict(
+        short="ガンダムベース お楽しみ袋2027（アイテム抽選）",
+        price="7,700円", price_min=7700,
+        result="12/28(月)より順次", purchase="店頭 2027/1/1（店舗の指定時間）",
+        receipt="店頭（福岡・新千歳・SIDE-F）",
+        need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
+        note="ガンプラ4個＋雑貨・ぬいぐるみの福袋。東京店は店頭販売のみで、1/1・1/2は入店抽選です。",
+    ),
+    "gundambase-entry-0101-20261227": dict(
+        short="ガンダムベース 入店事前抽選（1/1・1/2・東京店）",
+        price="無料（入店の整理券）", price_min=None,
+        result="当選者にメール", purchase="指定の日時に来店",
+        receipt="店頭入店（購入権ではない）",
+        need=["Apple ID／Googleアカウント", "身分証（提示の場合あり）"],
+        note="元日の東京店は終日事前抽選。申込は12/27 23:59までです。",
+    ),
+    "gangi-rg-sazabi-20270103": dict(
+        short="ガンギ RG 1/144 サザビー",
+        price="4,950円＋送料", price_min=4950,
+        result="締切後に当選メール", purchase="当選メールの専用ページで注文",
+        receipt="自宅発送（送料別）",
+        need=["ガンギ会員", "Xフォロー＋リポスト"],
+        note="12/22から受付開始。会員＋公式Xのフォローとリポストが条件です。",
+    ),
+    "tamashii-rising-20270110": dict(
+        short="S.H.Figuarts クウガ ライジングマイティ 55th",
+        price="9,900円", price_min=9900,
+        result="2027年1月中旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年7月）",
+        need=["プレバン会員"],
+        note="12/18 16:00から全員抽選販売。2027年7月発送予定、1/10 23:00までです。",
+    ),
+    "tamashii-beatchaser-20270110": dict(
+        short="S.H.Figuarts ビートチェイサー2000 55th",
+        price="9,900円", price_min=9900,
+        result="2027年1月中旬（当選者のみ）", purchase="当選案内に従って注文",
+        receipt="自宅発送（2027年8月）",
+        need=["プレバン会員"],
+        note="12/18 16:00から全員抽選販売。2027年8月発送予定、1/10 23:00までです。",
+    ),
 }
 
 CATS = {
@@ -576,6 +672,11 @@ SHOP_SHORT = {
     "TSUTAYA TRADING CARD錦糸町": "TSUTAYA錦糸町",
     "しまむらパーク": "しまむらパーク",
     "楽天ブックス": "楽天ブックス",
+    "ツルマイ模型": "ツルマイ模型",
+    "カードラボ（広島店）": "カードラボ広島",
+    "GIRAFULL（ジラフル）各店": "GIRAFULL",
+    "ONE PIECEカードゲーム 公式ショップ／デクスタ": "公式ショップ・デクスタ",
+    "THE GUNDAM BASE（福岡・新千歳・GUNDAM SIDE-F）": "ガンダムベース（福岡・新千歳・SIDE-F）",
 }
 
 # 比較表に出す「必要なもの」の短縮表記
@@ -641,6 +742,18 @@ NEED_TABLE = {
     "atmos-aj4prm-20261224": "atmos会員（無料）",
     "atmos-convict-kinnikuman-20261225": "atmos会員（無料）",
     "atmos-nb-lunar-20261230": "atmos会員（無料）",
+    "namco-op18-20261222": "ナムコパークス会員／本人確認書類",
+    "aeon-eb06-20261223": "イオンスタイル会員／イオンカード（同一名義）",
+    "gangi-blackflame-20261223": "ガンギ会員／Xフォロー＋RP",
+    "clabo-hiroshima-20261223": "Xアカウント（フォロー＋RP）／本人確認",
+    "girafull-30th-20261223": "LivePocket会員／身分証明書",
+    "tsurumai-20261224": "ツルマイ模型の会員（無料）",
+    "pbandai-murasame-20261225": "プレバン会員（バンダイナムコID）",
+    "gundambase-fukubukuro-20261227": "Apple ID／Googleアカウント",
+    "gundambase-entry-0101-20261227": "Apple ID／Googleアカウント",
+    "gangi-rg-sazabi-20270103": "ガンギ会員／Xフォロー＋RP",
+    "tamashii-rising-20270110": "プレバン会員（バンダイナムコID）",
+    "tamashii-beatchaser-20270110": "プレバン会員（バンダイナムコID）",
 }
 
 # 必要なもの早見表（店舗 × アカウント × 本人確認 × 受け取り）
@@ -714,6 +827,18 @@ NEED_MATRIX = [
     ("楽天ブックス", "楽天会員＋お届け先の住所登録（1世帯1名まで）",
      "なし（会員情報のみ）", "自宅発送（宅配・ポスト投函のみ）",
      "住所未登録・過去に購入済み・複数アカウントは無効", "heavy"),
+    ("カードラボ（広島店）", "Xアカウント（店舗アカウントをフォロー＋対象ポストをリポスト）",
+     "顔写真付きの本人確認書類（購入時）", "店頭購入のみ（広島店）",
+     "当選連絡はXのDM。DMを受信できる設定に", "warn"),
+    ("GIRAFULL（ジラフル）各店", "LivePocket会員（事前登録）",
+     "顔写真付きの身分証明書（免許証・学生証・マイナンバーカード等）", "店頭購入（応募した店舗）",
+     "各店1回まで・お一人様1回のみ", "warn"),
+    ("ONE PIECEカードゲーム 公式ショップ／デクスタ", "ナムコパークス会員（バンダイナムコID）",
+     "本人確認書類＋顔認証（販売時）", "店頭販売のみ（指定日時）",
+     "1人1回・1店舗まで／1BOX24パックまで", "heavy"),
+    ("THE GUNDAM BASE（福岡・新千歳・GUNDAM SIDE-F）", "Apple IDまたはGoogleアカウント（入店抽選システム）",
+     "マイナンバーカードまたはパスポート（提示を求められる場合あり）", "店頭（2027/1/1の指定時間）",
+     "お楽しみ袋は1人1つまで・中身は選べない", "warn"),
 ]
 
 
@@ -845,7 +970,7 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/19更新）</a></li>
+          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/22更新）</a></li>
           <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">12月15日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">12月12日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
@@ -1150,13 +1275,13 @@ def index_main():
       <a class="article-card" href="articles/latest.html">
         <div class="article-thumb" aria-hidden="true">
           <span class="ym">2026 / 12</span>
-          <span class="day">19</span>
+          <span class="day">22</span>
           <span class="num">全{total}件</span>
         </div>
         <div class="article-body">
           <span class="flag">最新まとめ（毎回更新）</span>
-          <h3>最新の抽選まとめ｜2026年12月19日更新：受付終了3件を整理し、ホビステのハドウシーカー再販・ホビーサーチのプラモ抽選・atmosの3足を追加。週末は12/20〜21の締切が集中</h3>
-          <p>固定URLの最新まとめページです。更新のたびにこのページを上書きし、本文の先頭に「2026-12-19更新：…」と今回の変更を1行で残しています。今日は12/20（ホビステ・ホビーサーチ・ガンダムベース・エディオン・プレバン）と12/21（ツルマイ模型・プレバン2点）に締切が集中します。</p>
+          <h3>最新の抽選まとめ｜2026年12月22日更新：受付終了9件を整理し、プレバン ムラサメ改・魂ウェブのクウガ ライジングマイティとビートチェイサー・ガンダムベースお楽しみ袋2027・ポケカ30th再販など12件を追加。年末年始の締切は12/23〜1/10</h3>
+          <p>固定URLの最新まとめページです。更新のたびにこのページを上書きし、本文の先頭に「2026-12-22更新：…」と今回の変更を1行で残しています。今日12/22は公式ショップ／デクスタのワンピOP-18（23:59）、明日12/23は30th CELEBRATION再販（カードラボ広島・GIRAFULL）やイオンEB-06・ガンギ黒炎が締切です。</p>
           <span class="more">最新まとめを読む →</span>
         </div>
       </a>
@@ -1310,6 +1435,8 @@ def index_main():
         更新情報
       </h2>
       <ul class="update-list">
+        <li><time datetime="2026-12-22">12/22</time><span>新着12件を追加（プレバン HG ムラサメ改・魂ウェブ クウガ ライジングマイティ／ビートチェイサー2000・ガンダムベースお楽しみ袋2027と東京店1/1・2入店抽選・ガンギ2件・ツルマイ模型32点・30th CELEBRATION再販のカードラボ広島店／GIRAFULL・イオン ワンピEB-06・公式ショップ／デクスタ 神の支配OP-18）。受付終了9件を整理し、掲載は{total}件に</span></li>
+        <li><time datetime="2026-12-22">12/22</time><span>最新まとめを12/22版へ上書き更新（更新行を本文先頭に明記）</span></li>
         <li><time datetime="2026-12-19">12/19</time><span>新着5件を追加（ホビステのポケカ「ハドウシーカー」再販・ホビーサーチのプラモ抽選37点・atmosのAJ4 OG PRM／キン肉マン別注／NB Lunar New Year）。受付終了3件を整理し、掲載は{total}件に</span></li>
         <li><time datetime="2026-12-19">12/19</time><span>最新まとめを12/19版へ上書き更新（更新行を本文先頭に明記）</span></li>
         <li><time datetime="2026-12-17">12/17</time><span>新着1件を追加（atmosのNIKE AIR DT PROTO '92・12/24 8:59締切）。受付終了8件を整理し、掲載は14件に</span></li>
@@ -1387,8 +1514,8 @@ def build_fragment_pages():
     pages = [
         # (fragment, out, title, desc, prefix, og_type, active)
         ("articles/latest.html", "articles/latest.html",
-         "最新の抽選まとめ（2026年12月19日更新）｜抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
-         "2026年12月19日更新：受付を終えた3件を整理し、ホビステのポケカ「ハドウシーカー」再販・ホビーサーチのプラモ抽選37点・atmosの3足を追加。応募できる抽選は16件です。12/20〜21の締切と、当選後に迫る注文・購入期限をまとめています。このページは固定URLで毎回上書き更新しています。",
+         "最新の抽選まとめ（2026年12月22日更新）｜抽選ノート｜限定品・新作ホビーの抽選＆再販カレンダー",
+         "2026年12月22日更新：受付を終えた9件を整理し、プレバン HG ムラサメ改・魂ウェブのクウガ ライジングマイティ／ビートチェイサー2000・ガンダムベースお楽しみ袋2027・ポケカ30th CELEBRATION再販（カードラボ広島店／GIRAFULL）・イオン ワンピEB-06など12件を追加。応募できる抽選は19件です。12/23〜27の締切と、年をまたぐ1/10までの抽選、当選後の注文・購入期限をまとめています。このページは固定URLで毎回上書き更新しています。",
          "../", "article", ""),
         ("about.html", "about.html",
          f"サイトについて・編集方針｜{SITE}",
