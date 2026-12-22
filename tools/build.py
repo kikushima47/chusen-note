@@ -563,7 +563,7 @@ DETAIL = {
     "clabo-hiroshima-20261223": dict(
         short="カードラボ広島 ポケカ30th CELEBRATION",
         price="7,200円", price_min=7200,
-        result="12/24〜25（XのDM）", purchase="購入 12/26〜12/31 店頭",
+        result="12/24〜25（XのDM）", purchase="12/26〜12/31 店頭",
         receipt="店頭購入（カードラボ広島店）",
         need=["Xアカウント（フォロー＋RP）", "顔写真付き本人確認書類"],
         note="当選DMはXに届きます。1BOX（20パック）まで・バラパックでのお渡し、店頭一般販売はありません。",
@@ -571,7 +571,7 @@ DETAIL = {
     "girafull-30th-20261223": dict(
         short="GIRAFULL各店 ポケカ30th CELEBRATION",
         price="7,200円", price_min=7200,
-        result="12/25(金)までに当選通知", purchase="購入 12/27〜12/29 店頭",
+        result="12/25(金)までに当選通知", purchase="12/27〜12/29 店頭",
         receipt="店頭購入（応募した店舗）",
         need=["LivePocket会員", "写真付き身分証明書"],
         note="オタロード・なんば・京都・広島・名古屋大須の5店舗。お一人様1回、各店1回まで応募できます。",
