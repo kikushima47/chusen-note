@@ -1,66 +1,8 @@
 {
   "site": "抽選ノート",
-  "generated_at": "2026-12-24T17:10:00+09:00",
+  "generated_at": "2026-12-26T17:00:00+09:00",
   "note": "公式ページで確認できた抽選のみ。確認できない日時・価格は null にし、記事では「未発表」と書く。",
   "lotteries": [
-    {
-      "id": "atmos-convict-kinnikuman-20261225",
-      "shop": "atmos",
-      "shop_url": "https://www.atmos-tokyo.com/",
-      "entry_url": "https://www.atmos-tokyo.com/lp/convict-kinnikuman-robin-meat-atmos",
-      "category": "figure",
-      "title": "CONVICT × atmos キン肉マンChildhood Series “BLACK＆SILVER” ロビンマスク／ミート（atmos別注カラー）",
-      "price_jpy": [
-        10500,
-        7300
-      ],
-      "apply_start": "2026-12-19T10:00+09:00",
-      "apply_end": "2026-12-25T08:59+09:00",
-      "result_at": "2026-12-26T09:00+09:00",
-      "purchase_end": null,
-      "ship_note": "2026年12月26日(土)〜2027年1月6日(水)に発送（公式表記は「2026年1月6日」）",
-      "receipt": "自宅発送（12/26〜1/6）",
-      "requirements": [
-        "atmos会員（無料）",
-        "日本国内在住"
-      ],
-      "cautions": [
-        "幼少期ロビンマスク 10,500円／乳幼児ミート 7,300円（各 atmos EXCLUSIVE）",
-        "応募先が商品ごとに分かれている（ロビンマスクとミートで別フォーム）",
-        "当選メールは届かず、マイページの抽選応募履歴で確認する方式",
-        "発送日の公式表記は「2026年1月6日」で年が誤っている可能性あり（1月6日までの発送として案内）"
-      ],
-      "verified_at": "2026-12-19T17:00:00+09:00"
-    },
-    {
-      "id": "pbandai-murasame-20261225",
-      "shop": "プレミアムバンダイ（ガンダムベースオンラインショップ）",
-      "shop_url": "https://p-bandai.jp/gundambase/a0001/",
-      "entry_url": "https://p-bandai.jp/item/item-1000262338/",
-      "category": "gunpla",
-      "title": "HG 1/144 ムラサメ改(初期生産型)（抽選販売・2027年1月発送分）",
-      "price_jpy": [
-        2970
-      ],
-      "apply_start": "2026-12-21T12:00+09:00",
-      "apply_end": "2026-12-25T15:59+09:00",
-      "result_at": null,
-      "result_note": "2026年12月下旬（当選者のみ通知）",
-      "purchase_end": null,
-      "ship_note": "2027年1月発送予定",
-      "receipt": "自宅発送（2027年1月）",
-      "requirements": [
-        "プレミアムバンダイ会員（バンダイナムコID）"
-      ],
-      "cautions": [
-        "1人1個まで",
-        "『機動戦士ガンダムSEED FREEDOM ZERO』に登場するHG ムラサメ改（初期生産型）",
-        "限定アイテムではなく一般店頭でも販売",
-        "決済はクレジットカード前払い・プレバンPay（応募時払い）・ペイディ",
-        "締切は12/25(金) 15:59（ガンダム公式サイトの表記）"
-      ],
-      "verified_at": "2026-12-22T17:00:00+09:00"
-    },
     {
       "id": "gundambase-fukubukuro-20261227",
       "shop": "THE GUNDAM BASE（福岡・新千歳・GUNDAM SIDE-F）",
@@ -413,37 +355,6 @@
       "verified_at": "2026-12-24T17:10:00+09:00"
     },
     {
-      "id": "gangi-sao10th-20261224",
-      "shop": "ガンギ HOBBYSHOP",
-      "shop_url": "https://www.gangi.co.jp/",
-      "entry_url": "https://www.gangi.co.jp/blog/drawsale-733",
-      "category": "tcg-other",
-      "title": "ヴァイスシュヴァルツ ブースターパック アニメ ソードアート・オンライン 10th Anniversary 16パック入りBOX（抽選販売）",
-      "price_jpy": [
-        7040
-      ],
-      "apply_start": "2026-12-18T00:00+09:00",
-      "apply_end": "2026-12-24T23:59+09:00",
-      "result_at": null,
-      "result_note": "抽選参加締切日以降に当選者のみメール",
-      "purchase_start": null,
-      "purchase_end": null,
-      "ship_note": "当選メールの専用販売ページから注文（送料別）",
-      "receipt": "自宅発送（送料別）",
-      "requirements": [
-        "ガンギ HOBBYSHOP会員",
-        "公式X（@MS_GANGI）フォロー＋対象ポストのリポスト"
-      ],
-      "cautions": [
-        "お一人様1BOXまで",
-        "送料が別途かかる",
-        "当選メール送付後、期日内に注文がない場合はキャンセル・次回以降の抽選対象外",
-        "キャリアメール・iCloud等はメールが届かない場合がある",
-        "受付開始は12/18（時刻の記載なし）"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
       "id": "fullcomp-30th-20270103",
       "shop": "フルコンプ（8店舗）",
       "shop_url": "https://livepocket.jp/e/h_s-u",
@@ -474,161 +385,6 @@
         "LivePocketの氏名はマイナンバーカードと同じ文字で登録する",
         "締切は案内本文は11:59、チケット欄は12:00の表記。早い11:59に合わせる",
         "1BOX 税込7,200円"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
-      "id": "aeon-style-storm-20261225",
-      "shop": "イオンスタイルオンライン",
-      "shop_url": "https://aeonretail.com/",
-      "entry_url": "https://aeonretail.com/Page/k-lottery_oneitem.aspx",
-      "category": "pokemon-card",
-      "title": "ポケモンカードゲーム 拡張パック「ストームエメラルダ」60パックセット（抽選販売）",
-      "price_jpy": [
-        11946
-      ],
-      "apply_start": "2026-12-24T11:00+09:00",
-      "apply_end": "2026-12-25T23:59+09:00",
-      "result_at": "2027-01-13T12:00+09:00",
-      "result_note": "2027年1月13日(水) 12:00頃（当選者のみメール）",
-      "purchase_start": "2027-01-13T12:00+09:00",
-      "purchase_end": "2027-01-14T23:59+09:00",
-      "ship_note": "2027年1月29日(金)以降順次出荷（配送料1点550円・店舗受取は無料）",
-      "receipt": "自宅発送（2027/1/29以降）",
-      "requirements": [
-        "イオンスタイルオンライン会員",
-        "応募者と同一名義のイオンマークのクレジットカード"
-      ],
-      "cautions": [
-        "応募は1商品につき1人・1世帯・同一住所1回まで",
-        "支払いはイオンマークのクレジットカードのみ",
-        "60パックセット（2BOX分・お一人さま1点限り）、税込11,946円",
-        "配送料は1点あたり550円（店頭受取は無料）"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
-      "id": "snkrs-kobe6-coals-20261225",
-      "shop": "Nike SNKRS",
-      "shop_url": "https://www.nike.com/jp/",
-      "entry_url": "https://www.nike.com/jp/launch",
-      "category": "sneaker",
-      "title": "Nike Kobe 6 Protro “Black and Venom Green”（Coals）",
-      "price_jpy": [
-        26950,
-        14850
-      ],
-      "apply_start": "2026-12-25T09:00+09:00",
-      "apply_end": "2026-12-25T09:10+09:00",
-      "result_at": null,
-      "result_note": "SNKRSアプリ内（当選者のみ）",
-      "purchase_start": null,
-      "purchase_end": null,
-      "ship_note": "当選案内に従って購入",
-      "receipt": "自宅発送",
-      "requirements": [
-        "Nikeアカウント（SNKRSアプリ）",
-        "日本国内在住"
-      ],
-      "cautions": [
-        "受付は12/25 9:00〜9:10の10分間だけ（DAN・完全抽選）",
-        "メンズ26,950円／ジュニア（GS）14,850円",
-        "UNDEFEATEDのアプリ抽選は12/24 11:00〜14:00で終了",
-        "1人1点まで"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
-      "id": "dmmyca-fukubukuro-20261224",
-      "shop": "DMMマイカ",
-      "shop_url": "https://myca.dmm.com/",
-      "entry_url": "https://myca.dmm.com/campaign/fukubukuro-pokemon2026",
-      "category": "fukubukuro",
-      "title": "DMMマイカ 2027新春 ポケモンカード福袋セット（30th CELEBRATION BOX・ストームエメラルダBOX・逆鱗シールド3点／30名限定）",
-      "price_jpy": [
-        13000
-      ],
-      "apply_start": "2026-12-18T17:00+09:00",
-      "apply_end": "2026-12-24T23:59+09:00",
-      "result_at": null,
-      "result_note": "2026年12月25日(金)中（当選者のみメール）",
-      "purchase_start": "2026-12-25T00:00+09:00",
-      "purchase_end": "2026-12-27T23:59+09:00",
-      "ship_note": "決済確認後に順次発送",
-      "receipt": "自宅発送",
-      "requirements": [
-        "DMMマイカ会員",
-        "2026年1月1日〜12月24日にDMMマイカモールで税込5,000円以上の購入履歴"
-      ],
-      "cautions": [
-        "30名限定・税込13,000円、当選者1人1点まで",
-        "30th CELEBRATION BOX（20パック）とストームエメラルダBOX（30パック）、逆鱗シールド3点のセット",
-        "当選後の購入期限は12月27日23:59",
-        "購入履歴はマイカモール分のみが対象"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
-      "id": "cardlabo-30th-20261224",
-      "shop": "カードラボ（4店舗）",
-      "shop_url": "https://www.c-labo.jp/blog/",
-      "entry_url": "https://www.c-labo.jp/shop/tennouji/blog/634547/",
-      "category": "pokemon-card",
-      "title": "ポケモンカードゲーム「30th CELEBRATION」再販抽選（カードラボ 天王寺店・博多マルイ店・福岡天神店・姫路店）",
-      "price_jpy": [
-        7200
-      ],
-      "apply_start": "2026-12-22T00:00+09:00",
-      "apply_end": "2026-12-24T23:59+09:00",
-      "result_at": "2026-12-25T00:00+09:00",
-      "result_note": "2026年12月25日(金)（当選者のみXのDM）",
-      "purchase_start": "2026-12-25T00:00+09:00",
-      "purchase_end": "2026-12-31T23:59+09:00",
-      "ship_note": "店頭購入（天王寺店は12/25〜31、他の3店は12/26〜31）",
-      "receipt": "店頭購入（応募した店舗）",
-      "requirements": [
-        "X（旧Twitter）アカウント（店舗アカウントをフォロー＋対象ツイートをリポスト）",
-        "顔写真付きの本人確認書類（姫路店は必須、他店は求められる場合あり）"
-      ],
-      "cautions": [
-        "天王寺店は購入期間12/25〜31、博多マルイ店・福岡天神店・姫路店は12/26〜31",
-        "お一人様1BOX（20パック）まで・シュリンクと箱を外したバラパックのお渡し",
-        "店頭一般販売なし・店頭で購入できる人のみ",
-        "当選連絡はXのDM（DMを受信できる設定が必要）",
-        "複数アカウントでの応募は無効の場合あり",
-        "公式案内に応募締切の時刻記載なし（12/24まで）"
-      ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
-    },
-    {
-      "id": "kiddyland-30th-20261224",
-      "shop": "キデイランド（吉祥寺店・二子玉川店）",
-      "shop_url": "https://www.kiddyland.co.jp/",
-      "entry_url": "https://livepocket.jp/e/h8sjx",
-      "category": "pokemon-card",
-      "title": "ポケモンカードゲーム 拡張パック「30th CELEBRATION」（再販）購入整理券抽選（キデイランド 吉祥寺店・二子玉川店）",
-      "price_jpy": [
-        7200
-      ],
-      "apply_start": "2026-12-22T10:00+09:00",
-      "apply_end": "2026-12-24T23:59+09:00",
-      "result_at": null,
-      "result_note": "2026年12月25日(金)〜12月30日(水)18:00頃まで（登録メールアドレスへ）",
-      "purchase_start": "2027-01-03T00:00+09:00",
-      "purchase_end": "2027-01-05T23:59+09:00",
-      "ship_note": "店頭購入（2027年1月3日〜5日）",
-      "receipt": "店頭購入（応募した店舗）",
-      "requirements": [
-        "LivePocket会員（本名・正しい生年月日で登録）",
-        "氏名・生年月日が確認できる身分証（購入時）"
-      ],
-      "cautions": [
-        "1パック360円・当選すると20パック（1BOX・7,200円）購入可",
-        "販売時にBOXのシュリンクを外す",
-        "1人1回限り・店舗ごとに応募可（再販は他店との重複応募も可）",
-        "代理・同伴者の購入不可",
-        "当選QRコードチケットと身分証を売場レジで提示",
-        "二子玉川店は別のLivePocketページから応募"
       ],
       "verified_at": "2026-12-24T17:10:00+09:00"
     },
@@ -664,64 +420,385 @@
       "verified_at": "2026-12-24T17:10:00+09:00"
     },
     {
-      "id": "tamtam-okayama-alice-20261224",
-      "shop": "ホビーショップタムタム岡山店",
-      "shop_url": "https://ameblo.jp/tamtam-okayama/",
-      "entry_url": "https://ameblo.jp/tamtam-okayama/",
+      "id": "tsurumai-20270114",
+      "shop": "ツルマイ模型",
+      "shop_url": "https://tsurumai-hobby.jp/category/lottery.html",
+      "entry_url": "https://tsurumai-hobby.jp/category/lottery.html",
       "category": "gunpla",
-      "title": "30MP アリス（メイド）プラモデル（抽選販売・店頭受付）",
+      "title": "ガンプラ再販抽選（HG 1/144 スサノオ／HG 1/144 ガンダムヘリックス／MG 1/100 シャア専用ズゴック／HG 1/144 ガンダムヴァサーゴ ほか）",
       "price_jpy": [
-        6050
+        1870,
+        3960
       ],
-      "apply_start": null,
-      "apply_end": "2026-12-24T23:59+09:00",
+      "apply_start": "2026-12-25T14:00+09:00",
+      "apply_end": "2027-01-14T14:00+09:00",
       "result_at": null,
-      "result_note": "発売日前日（12/25）までに発表",
-      "purchase_start": "2026-12-26T00:00+09:00",
-      "purchase_end": "2026-12-26T20:00+09:00",
-      "ship_note": "店頭購入（12月26日閉店20時まで）",
-      "receipt": "店頭（タムタム岡山店）",
+      "result_note": "締切後に抽選、当選者のみメール（マイページでも確認可）",
+      "purchase_end": null,
+      "ship_note": "当選メールの購入URLから注文（通販・自宅発送）",
+      "receipt": "通販（自宅発送）",
       "requirements": [
-        "タムカ会員（タムタムの会員カード）",
-        "店頭レジ横のサービスカウンターで申込"
+        "ツルマイ模型の無料会員（ログインして応募）"
       ],
       "cautions": [
-        "店頭でのみ受付（入荷数上限に達した場合は終了）",
-        "過去に当選後未購入の人は対象外",
-        "12月26日(土)発売・当日閉店20時までに購入"
+        "受付フォームで期間を確認できたのは HG スサノオ（1,870円）・HG ガンダムヘリックス（2,750円）・MG シャア専用ズゴック（3,960円）・HG ガンダムヴァサーゴ（3,190円）の4点。受付は12/25 14:00〜1/14 14:00",
+        "カテゴリ一覧には HG 1/144 マスラオ（1,650円）・30MS 七草にちか/七草はづき（2,750円）なども掲載。締切は各商品のページで確認",
+        "先着順ではない（締切後に抽選）",
+        "同一住所・電話番号からの複数応募は無効",
+        "1商品につき1回まで",
+        "当選メールの購入URLの有効期限を過ぎると当選が無効"
       ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
+      "verified_at": "2026-12-26T17:00:00+09:00"
     },
     {
-      "id": "cardbox-hiroshima-30th-20261224",
-      "shop": "カードボックス広島店",
-      "shop_url": "https://www.cardbox.co.jp/",
-      "entry_url": "https://shoplottery.e-starbox.com/lottery/entry?code=ywOlHsh2mz",
+      "id": "cardlabo-30th-20261226",
+      "shop": "カードラボ（大宮店・池袋店・水戸店）",
+      "shop_url": "https://www.c-labo.jp/blog/",
+      "entry_url": "https://www.c-labo.jp/shop/ikebukuro/blog/634628/",
       "category": "pokemon-card",
-      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX（カードボックス広島店・会員抽選）",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」（再販）抽選販売（カードラボ 大宮店・池袋店・水戸店）",
       "price_jpy": [
         7200
       ],
-      "apply_start": "2026-12-21T21:00+09:00",
-      "apply_end": "2026-12-24T23:59+09:00",
+      "apply_start": "2026-12-24T00:00+09:00",
+      "apply_end": "2026-12-26T23:59+09:00",
       "result_at": null,
-      "result_note": "2026年12月25日(金)（抽選ロトボックスの結果確認ページ・通知なし）",
-      "purchase_start": "2026-12-26T00:00+09:00",
-      "purchase_end": "2026-12-30T23:59+09:00",
-      "ship_note": "店頭購入（2026年12月26日〜30日 営業終了まで）",
-      "receipt": "店頭購入（カードボックス広島店）",
+      "result_note": "2026年12月27日(日)（水戸・大宮）〜28日(月)（池袋）（当選者のみXのDM）",
+      "purchase_start": "2026-12-28T00:00+09:00",
+      "purchase_end": "2026-12-31T23:59+09:00",
+      "ship_note": "店頭購入（池袋店は12/29〜31、水戸店は12/28〜31 18:30、大宮店は12/28〜31）",
+      "receipt": "店頭購入（応募した店舗）",
       "requirements": [
-        "CARD BOX／NextOne メンバーズカード（対象10店の会員番号）",
+        "X（旧Twitter）アカウント（店舗アカウントをフォロー＋対象ツイートをリポスト）",
+        "本人確認書類（購入時・提示を求められる場合あり）"
+      ],
+      "cautions": [
+        "対象は大宮店・池袋店・水戸店の3店舗。応募は各店のXアカウントをフォロー＋リポスト",
+        "池袋店の販売期間は12/29(火)〜31(木)、水戸店は12/28(月)〜31(金) 18:30まで、大宮店は12/28(月)〜31(木)",
+        "お一人様1BOX分（20パック）7,200円まで",
+        "シュリンクと外箱を外してパックのみ渡し",
+        "当選連絡はXのDM（DMを受け取れる設定が必要）",
+        "抽選販売のみで店頭での一般販売予定なし",
+        "池袋店の公式ブログ・大宮店の告知に締切時刻の記載がなく、一覧では23:59として扱う（水戸店は23:59と明記）"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "cardlabo-kofu-30th-20261227",
+      "shop": "カードラボ（甲府店）",
+      "shop_url": "https://www.c-labo.jp/blog/",
+      "entry_url": "https://www.c-labo.jp/shop/koufu/blog/634706/",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」（再販）抽選販売（カードラボ甲府店）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-26T00:00+09:00",
+      "apply_end": "2026-12-27T23:59+09:00",
+      "result_at": "2026-12-28T00:00+09:00",
+      "result_note": "2026年12月28日(月)（当選者のみXのDM）",
+      "purchase_start": "2026-12-28T00:00+09:00",
+      "purchase_end": "2026-12-31T23:59+09:00",
+      "ship_note": "店頭購入（2026年12月28日〜31日）",
+      "receipt": "店頭購入（カードラボ甲府店）",
+      "requirements": [
+        "X（旧Twitter）アカウント（甲府店アカウントをフォロー＋対象ポストをリポスト）",
+        "本人確認書類（購入時）"
+      ],
+      "cautions": [
+        "公式ブログの表記は「応募期間：12月26日〜12月27日」（時刻の記載なし）。一覧では23:59として扱う",
+        "お一人様20パック（1BOX分・7,200円）まで。シュリンク・外箱なしでパック渡し",
+        "販売期間は12月28日(月)〜31日(木)",
+        "店頭での購入が可能な方のみ。代理購入不可",
+        "複数アカウントでの応募は当選無効の場合あり",
+        "追加抽選・繰上げ当選なし"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "cardbox-kyoto-30th-20261226",
+      "shop": "カードボックス京都店",
+      "shop_url": "https://www.cardbox.co.jp/",
+      "entry_url": "https://x.com/CARDBOX_KYOTO/status/2135564868199866607",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX（カードボックス京都店・会員抽選）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-23T00:00+09:00",
+      "apply_end": "2026-12-26T20:00+09:00",
+      "result_at": "2026-12-26T20:00+09:00",
+      "result_note": "2026年12月26日(土)予定（応募結果確認ページ・個別通知なし）",
+      "purchase_start": "2026-12-27T10:00+09:00",
+      "purchase_end": "2026-12-31T18:00+09:00",
+      "ship_note": "店頭購入（2026年12月27日10:00〜12月31日18:00）",
+      "receipt": "店頭購入（カードボックス京都店）",
+      "requirements": [
+        "CARD BOX／NextOne メンバーズカード（会員番号）",
         "本人確認書類",
         "当選画面（スクリーンショット不可）"
       ],
       "cautions": [
-        "1人1口・同一端末での複数応募不可",
-        "応募時に会員番号・電話番号を入力",
-        "当選結果は12/25に抽選ページで発表・個別通知なし",
-        "代理・期間延長不可"
+        "1人1口。同名義での複数応募・代理購入は不可",
+        "抽選ロトボックス（Web）からの会員抽選",
+        "当選結果は12/26に応募結果確認ページで確認（個別通知なし）",
+        "会員情報と本人確認書類の内容が一致しない場合は購入不可",
+        "取り置き・期間延長なし"
       ],
-      "verified_at": "2026-12-24T17:10:00+09:00"
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "furuichi-atsuta-30th-20261226",
+      "shop": "ふるいち イオンモール熱田店",
+      "shop_url": "https://livepocket.jp/e/3gfyl",
+      "entry_url": "https://livepocket.jp/e/3gfyl",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX 抽選販売（ふるいち イオンモール熱田店）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-24T10:19+09:00",
+      "apply_end": "2026-12-26T21:01+09:00",
+      "result_at": null,
+      "result_note": "2026年12月27日(日)〜29日(火)（期間中に発表）",
+      "purchase_start": "2026-12-30T00:00+09:00",
+      "purchase_end": "2026-12-31T20:00+09:00",
+      "ship_note": "店頭購入（12月30日〜31日・31日は20時閉店）",
+      "receipt": "店頭購入（ふるいち イオンモール熱田店）",
+      "requirements": [
+        "ふるいちポイントアプリの登録会員番号（一般会員・VIP会員。ゲスト会員不可）",
+        "LivePocket会員",
+        "現住所記載の顔写真付き本人確認書類"
+      ],
+      "cautions": [
+        "本文の締切表記は21:00、LivePocketの受付欄は21:01。早い21:00に合わせる",
+        "1BOX 7,200円・1人1回。代理購入・重複応募は無効",
+        "購入時に当選の2次元バーコード・ふるいちアプリの会員番号・顔写真付き本人確認書類が必要（スクリーンショット不可）",
+        "本人の立会いの下でシュリンクを外して渡し",
+        "販売期間は12月30日(水)〜31日(木)。31日は20時閉店"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "furuichi-sendai-30th-20261226",
+      "shop": "ふるいち イオンタウン仙台泉大沢店",
+      "shop_url": "https://livepocket.jp/e/36wpy",
+      "entry_url": "https://livepocket.jp/e/36wpy",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX 抽選販売（ふるいち イオンタウン仙台泉大沢店）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-25T09:00+09:00",
+      "apply_end": "2026-12-26T21:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月27日(日)〜28日(月)（期間中に発表）",
+      "purchase_start": "2026-12-31T00:00+09:00",
+      "purchase_end": "2026-12-31T23:59+09:00",
+      "ship_note": "店頭購入（2026年12月31日のみ・時刻の記載なし）",
+      "receipt": "店頭購入（ふるいち イオンタウン仙台泉大沢店）",
+      "requirements": [
+        "LivePocket会員",
+        "シリアルコード（入力が必要）",
+        "現住所記載の顔写真付き本人確認書類（5種）"
+      ],
+      "cautions": [
+        "シリアルコードの入力が必要",
+        "1BOX 7,200円・1人1回",
+        "シュリンクを開封して渡し",
+        "代理購入不可・同一商品の複数店舗応募は無効",
+        "購入は12月31日(木)のみ（時刻の記載なし）"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "furuichi-kofu-showa-30th-20261227",
+      "shop": "ふるいち イオンモール甲府昭和店",
+      "shop_url": "https://livepocket.jp/e/9tk4h",
+      "entry_url": "https://livepocket.jp/e/9tk4h",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX 抽選販売（ふるいち イオンモール甲府昭和店）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-25T10:00+09:00",
+      "apply_end": "2026-12-27T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月28日(月)〜29日(火)（期間中に発表）",
+      "purchase_start": "2027-01-01T00:00+09:00",
+      "purchase_end": "2027-01-03T23:59+09:00",
+      "ship_note": "店頭購入（2027年1月1日〜3日・営業時間内）",
+      "receipt": "店頭購入（ふるいち イオンモール甲府昭和店）",
+      "requirements": [
+        "LivePocket会員",
+        "現住所記載の顔写真付き本人確認書類（6種）"
+      ],
+      "cautions": [
+        "1BOX 7,200円・1人1回",
+        "重複応募は無効・代理購入不可",
+        "購入は2027年1月1日(金)〜3日(日)の営業時間内",
+        "当選後に購入しなかった場合は今後の抽選で優先的に落選対象",
+        "当選確認はマイページの2次元バーコード"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "wellplayed-saidaiji-espeon-20261228",
+      "shop": "ウェルプレイド 天満屋ハピーズ西大寺モール店（岡山県）",
+      "shop_url": "https://livepocket.jp/e/pjdqq",
+      "entry_url": "https://livepocket.jp/e/pjdqq",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」抽選販売",
+      "price_jpy": [
+        6200
+      ],
+      "apply_start": "2026-12-23T16:13+09:00",
+      "apply_end": "2026-12-28T23:59+09:00",
+      "result_at": "2026-12-31T00:00+09:00",
+      "result_note": "2026年12月31日(木)予定",
+      "purchase_start": "2027-01-01T09:30+09:00",
+      "purchase_end": "2027-01-03T21:00+09:00",
+      "ship_note": "店頭購入（2027年1月1日〜3日 各日9:30〜21:00）",
+      "receipt": "店頭購入（ウェルプレイド 天満屋ハピーズ西大寺モール店）",
+      "requirements": [
+        "店舗ポイントカード会員（会員番号の入力が必要）",
+        "公式Xのフォロー",
+        "LivePocket会員",
+        "本人確認書類＋店舗会員証（購入時）"
+      ],
+      "cautions": [
+        "応募は店舗ポイントカード会員のみ・1人1回",
+        "申込上限に達すると早期終了の場合あり",
+        "代理購入不可・重複応募は無効",
+        "店頭での通常販売なし",
+        "購入は2027年1月1日(金)〜3日(日) 9:30〜21:00"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "mint-kichijoji-newyear-20261228",
+      "shop": "ミント吉祥寺店（吉祥寺パルコ5F）",
+      "shop_url": "https://ameblo.jp/mintkichijoji/",
+      "entry_url": "https://docs.google.com/forms/d/e/1FAIpQLScLUEUUETDMn_xBkJEO3xNgSJiYTC57fibIgVr7TeM1MyYyVw/viewform",
+      "category": "pokemon-card",
+      "title": "【新春ポケカ抽選】ポケカ「30th CELEBRATION」1BOX または「テラスタルフェスex」1BOX（ミント吉祥寺店）",
+      "price_jpy": [
+        5500,
+        7200
+      ],
+      "apply_start": null,
+      "apply_end": "2026-12-28T23:59+09:00",
+      "result_at": null,
+      "result_note": "締切翌日を予定（当選者のみメール）",
+      "purchase_start": "2027-01-02T10:00+09:00",
+      "purchase_end": "2027-01-04T20:00+09:00",
+      "ship_note": "店頭購入（2027年1月2日〜4日。2日は18:00までの短縮営業）",
+      "receipt": "店頭購入（ミント吉祥寺店・吉祥寺パルコ5F）",
+      "requirements": [
+        "Googleフォームで応募（希望商品を選択）",
+        "身分証明書（運転免許証・マイナンバーカードなど）",
+        "当選メール"
+      ],
+      "cautions": [
+        "お一人様1回のみ",
+        "価格は30th CELEBRATION 7,200円／テラスタルフェスex 5,500円",
+        "応募時に希望商品をいずれか1点選択",
+        "中学生以下は購入時に保護者同伴",
+        "応募時の住所・氏名・生年月日と身分証が一致しない場合は販売不可",
+        "受取は吉祥寺パルコ5Fの店頭（1/2は10:00〜18:00、1/3・1/4は20:00まで）"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "fukufuku-30th-20261227",
+      "shop": "福福トレカ 通販店",
+      "shop_url": "https://pokemon.fukufukutoreka.com/lottery/36",
+      "entry_url": "https://pokemon.fukufukutoreka.com/lottery/36",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX 抽選販売（福福トレカ 通販店）",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-21T00:00+09:00",
+      "apply_end": "2026-12-27T23:59+09:00",
+      "result_at": "2026-12-28T00:00+09:00",
+      "result_note": "2026年12月28日(月)頃予定（抽選日）",
+      "purchase_end": "2026-12-31T23:59+09:00",
+      "ship_note": "当選者は12月31日23:59までに通販で注文（送料別・自宅発送）",
+      "receipt": "自宅発送（送料別）",
+      "requirements": [
+        "福福トレカ ポケモンカード通販店の会員ログイン",
+        "福福トレカ ポケモンカード通販店での購入履歴1回以上"
+      ],
+      "cautions": [
+        "購入履歴は福福トレカ ポケモンカード通販店のみが対象（他サイトは対象外）",
+        "初めての人は商品購入・発送完了後から抽選に参加できる",
+        "同一住所・同一名義・本人以外の注文はキャンセル",
+        "送料は別途",
+        "同時購入不可・返品交換不可",
+        "応募ページに価格の記載なし（定価7,200円）"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "dmmyca-30th-20261229",
+      "shop": "DMMマイカ",
+      "shop_url": "https://myca.dmm.com/",
+      "entry_url": "https://myca.dmm.com/",
+      "category": "pokemon-card",
+      "title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」1BOX 定価抽選販売【本人確認枠】",
+      "price_jpy": [
+        7200
+      ],
+      "apply_start": "2026-12-23T17:00+09:00",
+      "apply_end": "2026-12-29T23:59+09:00",
+      "result_at": null,
+      "result_note": "2026年12月30日(水)以降順次（当選者のみメール・プッシュ通知）",
+      "purchase_end": "2027-01-08T23:59+09:00",
+      "ship_note": "2027年1月4日(月)以降順次発送（購入期限 2027年1月8日23:59）",
+      "receipt": "自宅発送",
+      "requirements": [
+        "DMMマイカ会員",
+        "本人確認（eKYC）の完了（マイナンバーカード）"
+      ],
+      "cautions": [
+        "購入履歴などの条件なし",
+        "1人1回・1BOX（7,200円）まで",
+        "応募と本人確認（eKYC）の両方を12/29 23:59までに完了する必要がある",
+        "本人確認はDMMマイカアプリから（マイナンバーカード）",
+        "応募後の変更・取消は不可",
+        "当選発表は12/30以降順次、購入期限は2027/1/8 23:59、発送は1/4以降順次"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
+    },
+    {
+      "id": "snkrs-corteiz-shox-20261230",
+      "shop": "Nike SNKRS",
+      "shop_url": "https://www.nike.com/jp/launch",
+      "entry_url": "https://www.nike.com/jp/launch/t/shox-r419-corteiz-black-and-university-red",
+      "category": "sneaker",
+      "title": "Nike Shox R419 x Corteiz “Black and University Red”（IQ9951-002）",
+      "price_jpy": [
+        31350
+      ],
+      "apply_start": "2026-12-30T09:00+09:00",
+      "apply_end": "2026-12-30T09:10+09:00",
+      "result_at": null,
+      "result_note": "SNKRSアプリ内（当選者のみ）",
+      "purchase_end": null,
+      "ship_note": "当選案内に従って購入・自宅発送",
+      "receipt": "自宅発送",
+      "requirements": [
+        "Nikeアカウント（SNKRSアプリ）",
+        "日本国内在住"
+      ],
+      "cautions": [
+        "Nike公式ページの表示は「12/30 0:00より販売開始」",
+        "SNKRSの抽選受付は12/30 9:00〜9:10（スニーカー情報サイトの案内）。正確な受付時間はSNKRSアプリで確認",
+        "お一人様1点まで・31,350円（税込）",
+        "10日間返品ポリシー適用"
+      ],
+      "verified_at": "2026-12-26T17:00:00+09:00"
     }
   ]
 }
