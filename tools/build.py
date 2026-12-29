@@ -1229,9 +1229,9 @@ NEED_MATRIX = [
     ("カードボックス広島店", "CARD BOX／NextOne メンバーズカード（対象10店）",
      "本人確認書類＋応募に使った会員カード＋当選画面（スクショ不可）", "店頭購入（広島店）",
      "1人1口・当選結果の個別通知なし", "heavy"),
-    ("DMMマイカ", "DMMマイカ会員＋マイカモールで5,000円以上の購入履歴",
-     "なし（会員情報・購入履歴で判定）", "自宅発送",
-     "30名限定・当選後の購入期限は12/27 23:59", "warn"),
+    ("DMMマイカ", "DMMマイカ会員＋本人確認（eKYC・マイナンバーカード）",
+     "本人確認（eKYC・マイナンバーカード）", "自宅発送",
+     "購入履歴の条件なし。1人1回・1BOX・7,200円", "warn"),
     ("ホビーショップタムタム岡山店", "タムカ会員（タムタムの会員カード）",
      "会員カード（店頭受付のため本人確認あり）", "店頭購入（12/26閉店20時まで）",
      "店頭受付のみ・上限到達で終了", "warn"),
@@ -1384,7 +1384,7 @@ def footer(prefix=""):
           <li><a href="{prefix}index.html#list">抽選一覧</a></li>
           <li><a href="{prefix}index.html#compare">比較表</a></li>
           <li><a href="{prefix}index.html#needs">必要なもの早見表</a></li>
-          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/26更新）</a></li>
+          <li><a href="{prefix}articles/latest.html">最新のまとめ記事（12/29更新）</a></li>
           <li><a href="{prefix}articles/2026-12-15-lottery-summary.html">12月15日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-12-lottery-summary.html">12月12日のまとめ記事</a></li>
           <li><a href="{prefix}articles/2026-12-10-lottery-summary.html">12月10日のまとめ記事</a></li>
